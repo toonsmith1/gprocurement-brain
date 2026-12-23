@@ -19,7 +19,6 @@ needs_review: false
 override_applied: false
 topics:
 - '[[การขึ้นทะเบียนผู้ประกอบการ]]'
-- '[[พัสดุที่รัฐต้องการส่งเสริมหรือสนับสนุน]]'
 cites_sections:
 - '[[มาตรา_5|มาตรา 5]]'
 - '[[มาตรา_51|มาตรา 51]]'
@@ -45,7 +44,6 @@ tags:
 - type/กฎกระทรวง
 - lang/en
 - topic/การขึ้นทะเบียนผู้ประกอบการ
-- topic/พัสดุที่รัฐต้องการส่งเสริมหรือสนับสนุน
 ai_enriched: true
 ai_model: typhoon-v2.5-30b-a3b-instruct
 ---
@@ -72,7 +70,7 @@ ai_model: typhoon-v2.5-30b-a3b-instruct
 ## ความเชื่อมโยงทางกฎหมาย (Neuro Synapses)
 
 - **จุดศูนย์กลางสมอง:** [[BRAIN_MAP|🧠 แผนที่สมอง (BRAIN_MAP)]]
-- **หัวข้อ (Topics):** [[การขึ้นทะเบียนผู้ประกอบการ]], [[พัสดุที่รัฐต้องการส่งเสริมหรือสนับสนุน]]
+- **หัวข้อ (Topics):** [[การขึ้นทะเบียนผู้ประกอบการ]]
 - **อาศัยอำนาจ / อ้างถึง พ.ร.บ. 2560:** [[มาตรา_5|มาตรา 5]], [[มาตรา_51|มาตรา 51]], [[มาตรา_52|มาตรา 52]], [[มาตรา_53|มาตรา 53]], [[มาตรา_64|มาตรา 64]], [[มาตรา_106|มาตรา 106]], [[มาตรา_109|มาตรา 109]]
 - **เอกสารที่เกี่ยวข้อง / ฉบับแปล (Related):** [[พระราชบัญญัติการจัดซื้อจัดจ้างและการบริ พ.ศ. 2560 [f764ee]]], [[Ministerial Regulation Prescribing of Criteria, Procedures and Conditions for Registration as Consultants B.E. 2560 (A.D. 2017)]], [[กฎกระทรวงกำหนดวงเงินการจัดซื้อจัดจ้างพั พ.ศ. 2560 [876c8a]]], [[กฎกระทรวง กำหนดกรณีการจัดซื้อจัดจ้างพัส พ.ศ. 2561 [c7b623]]], [[กฎกระทรวงกำหนดพัสดุที่รัฐต้องการ พ.ศ. 2560 (ยกเลิก) [acbdfb]]], [[กฎกระทรวงกำหนดหลักเกณฑ์เกี่ยวกับผู้ที่ม พ.ศ. 2560 [e85d3f]]], [[กฎกระทรวงกำหนดหลักเกณฑ์เกี่ยวก (ฉบับที่ 2) พ.ศ. 2569 [26042f]]]
 - **ลิงก์ PDF ต้นฉบับ:** [เปิดไฟล์จาก gprocurement.go.th](https://www.gprocurement.go.th/wps/wcm/connect/3d313a56-ff50-4c22-b4bf-e2d3a02e298d/3_Ministerial+Regulation_Prescribing+of+Criteria+Concerning+Persons+Eligible+for+Registration+of+Business+Operators.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-3d313a56-ff50-4c22-b4bf-e2d3a02e298d-mvAyFha)
