@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "built_at": "2026-12-23T14:32:40+00:00",
+  "built_at": "2026-12-23T14:37:20+00:00",
   "meta": {
-    "total_neurons": 204,
-    "ai_enriched_count": 32,
-    "total_synapses": 1407,
+    "total_neurons": 203,
+    "ai_enriched_count": 31,
+    "total_synapses": 1421,
     "topic_hubs_count": 18,
     "section_hubs_count": 132,
     "year_hubs_count": 14,
@@ -12,12 +12,12 @@
     "override_count": 0,
     "status_counts": {
       "active": 164,
-      "amended": 9,
+      "amended": 8,
       "superseded": 2,
       "cancelled": 29
     },
     "type_counts": {
-      "กฎกระทรวง": 31,
+      "กฎกระทรวง": 30,
       "หนังสือเวียน": 165,
       "ระเบียบ": 6,
       "พ.ร.บ.": 2
@@ -209,8 +209,7 @@
           "CIR-2560-55e14d40",
           "CIR-2560-593e3f12",
           "CIR-2535-b831d827",
-          "MR-2561-7db31401",
-          "MR-2560-3dc318be"
+          "MR-2561-7db31401"
         ],
         "inactive": [
           "MR-2560-876c8a8a",
@@ -349,7 +348,6 @@
           "CIR-2522-e4aed613",
           "MR-2561-7db31401",
           "MR-2561-d82c2984",
-          "MR-2560-3dc318be",
           "MR-2560-4c716756"
         ],
         "inactive": [
@@ -359,33 +357,6 @@
           "MR-2560-088e6f93",
           "CIR-0000-572d16b8",
           "CIR-0000-0e9c5543"
-        ]
-      },
-      "พัสดุที่รัฐต้องการส่งเสริมหรือสนับสนุน": {
-        "active": [
-          "MR-2566-cc8d4abd",
-          "CIR-2566-0c3c8ce9",
-          "MR-2564-d15ba78a",
-          "MR-2563-fea11f2b",
-          "MR-2563-2ed2d1bb",
-          "CIR-2563-f68f4f92",
-          "CIR-2563-ce75a659",
-          "CIR-2563-396b9333",
-          "MR-2561-c7b6239c",
-          "CIR-2560-06aadca7",
-          "CIR-2560-bb6d0c14",
-          "CIR-2560-e6ae7d23",
-          "CIR-2560-731a95cc",
-          "MR-2561-7db31401",
-          "MR-2561-d82c2984",
-          "MR-2560-3dc318be",
-          "MR-2560-3d313a56",
-          "MR-2560-4c716756"
-        ],
-        "inactive": [
-          "CIR-2563-21af55a3",
-          "MR-2561-c27ba3a5",
-          "MR-2560-acbdfb43"
         ]
       },
       "การขึ้นทะเบียนผู้ประกอบการ": {
@@ -434,6 +405,32 @@
           "MR-2560-876c8a8a"
         ]
       },
+      "พัสดุที่รัฐต้องการส่งเสริมหรือสนับสนุน": {
+        "active": [
+          "MR-2566-cc8d4abd",
+          "CIR-2566-0c3c8ce9",
+          "MR-2564-d15ba78a",
+          "MR-2563-fea11f2b",
+          "MR-2563-2ed2d1bb",
+          "CIR-2563-f68f4f92",
+          "CIR-2563-ce75a659",
+          "CIR-2563-396b9333",
+          "MR-2561-c7b6239c",
+          "CIR-2560-06aadca7",
+          "CIR-2560-bb6d0c14",
+          "CIR-2560-e6ae7d23",
+          "CIR-2560-731a95cc",
+          "MR-2561-7db31401",
+          "MR-2561-d82c2984",
+          "MR-2560-3d313a56",
+          "MR-2560-4c716756"
+        ],
+        "inactive": [
+          "CIR-2563-21af55a3",
+          "MR-2561-c27ba3a5",
+          "MR-2560-acbdfb43"
+        ]
+      },
       "งานจ้างออกแบบและควบคุมงานก่อสร้าง": {
         "active": [
           "CIR-2569-163614f4",
@@ -464,8 +461,7 @@
           "CIR-2560-bfc2161a",
           "CIR-2560-614fb67f",
           "CIR-2560-b6b60092",
-          "CIR-2560-59082d4c",
-          "MR-2560-3dc318be"
+          "CIR-2560-59082d4c"
         ],
         "inactive": [
           "MR-2560-876c8a8a"
@@ -643,7 +639,6 @@
           "REG-2560-04245445",
           "MR-2561-7db31401",
           "MR-2561-d82c2984",
-          "MR-2560-3dc318be",
           "MR-2560-3d313a56",
           "MR-2560-3c1ec767",
           "MR-2560-fd4dbd64",
@@ -1284,7 +1279,6 @@
           "CIR-2522-e4aed613",
           "MR-2561-7db31401",
           "MR-2561-d82c2984",
-          "MR-2560-3dc318be",
           "MR-2560-4c716756",
           "ACT-2560-cb6ae8e9",
           "REG-2560-eda28405"
@@ -1439,7 +1433,6 @@
           "CIR-2560-647d2347",
           "CIR-2560-474fc8a5",
           "MR-2561-d82c2984",
-          "MR-2560-3dc318be",
           "MR-2560-4c716756",
           "ACT-2560-cb6ae8e9",
           "REG-2560-eda28405"
@@ -1556,7 +1549,6 @@
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
           "CIR-2560-474fc8a5",
-          "MR-2560-3dc318be",
           "ACT-2560-cb6ae8e9",
           "REG-2560-eda28405"
         ],
@@ -1687,7 +1679,6 @@
           "REG-2560-04245445",
           "CIR-2560-647d2347",
           "CIR-2560-474fc8a5",
-          "MR-2560-3dc318be",
           "ACT-2560-cb6ae8e9",
           "REG-2560-eda28405"
         ],
@@ -1730,7 +1721,6 @@
           "CIR-2566-0e69abff",
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
-          "MR-2560-3dc318be",
           "ACT-2560-cb6ae8e9",
           "REG-2560-eda28405"
         ],
@@ -2247,7 +2237,6 @@
           "CIR-2560-f577b56c",
           "CIR-2560-785995bd",
           "CIR-2560-593e3f12",
-          "MR-2560-3dc318be",
           "MR-2560-3d313a56",
           "MR-2560-3c1ec767",
           "MR-2560-fd4dbd64",
@@ -2426,26 +2415,6 @@
             "id": "MR-2569-26042fa2",
             "title": "กฎกระทรวงกำหนดหลักเกณฑ์เกี่ยวกับผู้ที่มีสิทธิขอขึ้นทะเบียนผู้ประกอบการ (ฉบับที่ 2) พ.ศ. 2569",
             "year_be": 2569,
-            "effective_date": "",
-            "amendment_details": []
-          }
-        ]
-      },
-      {
-        "base_id": "MR-2560-3dc318be",
-        "base_title": "Ministerial Regulation Prescribing of Budget for Procurement for the Specific Method; Budget that is not settled into a Written Agreement; and Budget for Appointment of Supply Assessment Officer for Acceptance B.E. 2560 (A.D. 2017)",
-        "amended_by": [
-          {
-            "id": "MR-2560-4c716756",
-            "title": "Ministerial Regulation Prescribing of Supplies that the State needs to Promote or Support and Prescribing of Procurement Method by the Selection and Specific Methods B.E. 2560 (A.D. 2017)",
-            "year_be": 2560,
-            "effective_date": "",
-            "amendment_details": []
-          },
-          {
-            "id": "MR-2561-7db31401",
-            "title": "Ministerial Regulation Prescribing of Procurement Cases by the Specific Methods B.E. 2561 (A.D. 2018)",
-            "year_be": 2561,
             "effective_date": "",
             "amendment_details": []
           }
@@ -2697,7 +2666,7 @@
       "supersedes": [],
       "superseded_by": [],
       "related": [
-        "MR-2560-3dc318be",
+        "ACT-2560-f764eeef",
         "MR-2560-876c8a8a",
         "REG-2569-2498d07c"
       ],
@@ -2759,7 +2728,7 @@
       "supersedes": [],
       "superseded_by": [],
       "related": [
-        "MR-2560-3dc318be",
+        "ACT-2560-f764eeef",
         "MR-2560-3d313a56",
         "MR-2560-3c1ec767",
         "REG-2569-2498d07c"
@@ -3374,7 +3343,8 @@
       "superseded_by": [],
       "related": [
         "MR-2567-32393af7",
-        "MR-2566-cc8d4abd"
+        "MR-2566-cc8d4abd",
+        "ACT-2560-f764eeef"
       ],
       "ai_enriched": true,
       "ai_model": "typhoon-v2.5-30b-a3b-instruct"
@@ -3434,7 +3404,7 @@
       "supersedes": [],
       "superseded_by": [],
       "related": [
-        "MR-2560-3dc318be",
+        "ACT-2560-f764eeef",
         "MR-2560-876c8a8a",
         "MR-2561-c7b6239c",
         "MR-2561-234b4d8e",
@@ -4019,7 +3989,8 @@
       "superseded_by": [],
       "related": [
         "MR-2567-32393af7",
-        "MR-2566-cc8d4abd"
+        "MR-2566-cc8d4abd",
+        "ACT-2560-f764eeef"
       ],
       "ai_enriched": true,
       "ai_model": "typhoon-v2.5-30b-a3b-instruct"
@@ -4077,7 +4048,8 @@
       "related": [
         "MR-2567-e0532186",
         "MR-2568-0f14b3e2",
-        "MR-2566-cc8d4abd"
+        "MR-2566-cc8d4abd",
+        "ACT-2560-f764eeef"
       ],
       "ai_enriched": true,
       "ai_model": "typhoon-v2.5-30b-a3b-instruct"
@@ -4301,7 +4273,8 @@
         "MR-2567-32393af7",
         "MR-2568-0f14b3e2",
         "MR-2564-d15ba78a",
-        "MR-2560-4c716756"
+        "MR-2560-4c716756",
+        "ACT-2560-f764eeef"
       ],
       "ai_enriched": true,
       "ai_model": "typhoon-v2.5-30b-a3b-instruct"
@@ -4760,7 +4733,7 @@
       "supersedes": [],
       "superseded_by": [],
       "related": [
-        "MR-2560-3dc318be",
+        "ACT-2560-f764eeef",
         "MR-2561-7db31401",
         "MR-2566-cc8d4abd"
       ],
@@ -4824,7 +4797,8 @@
       "superseded_by": [],
       "related": [
         "MR-2566-cc8d4abd",
-        "MR-2561-d82c2984"
+        "MR-2561-d82c2984",
+        "ACT-2560-f764eeef"
       ],
       "ai_enriched": true,
       "ai_model": "typhoon-v2.5-30b-a3b-instruct"
@@ -5151,7 +5125,8 @@
       "superseded_by": [],
       "related": [
         "MR-2566-cc8d4abd",
-        "MR-2564-d15ba78a"
+        "MR-2564-d15ba78a",
+        "ACT-2560-f764eeef"
       ],
       "ai_enriched": true,
       "ai_model": "typhoon-v2.5-30b-a3b-instruct"
@@ -5409,7 +5384,8 @@
         "MR-2566-cc8d4abd",
         "MR-2564-d15ba78a",
         "MR-2560-4c716756",
-        "MR-2561-d82c2984"
+        "MR-2561-d82c2984",
+        "ACT-2560-f764eeef"
       ],
       "ai_enriched": true,
       "ai_model": "typhoon-v2.5-30b-a3b-instruct"
@@ -5859,7 +5835,9 @@
         "MR-2560-ace11d1c"
       ],
       "superseded_by": [],
-      "related": [],
+      "related": [
+        "ACT-2560-f764eeef"
+      ],
       "ai_enriched": true,
       "ai_model": "typhoon-v2.5-30b-a3b-instruct"
     },
@@ -6164,7 +6142,8 @@
       "related": [
         "MR-2561-d82c2984",
         "MR-2561-7db31401",
-        "MR-2568-a6241762"
+        "MR-2568-a6241762",
+        "ACT-2560-f764eeef"
       ],
       "ai_enriched": true,
       "ai_model": "typhoon-v2.5-30b-a3b-instruct"
@@ -6229,7 +6208,8 @@
         "MR-2561-d82c2984",
         "MR-2560-4c716756",
         "MR-2568-a6241762",
-        "MR-2560-3d313a56"
+        "MR-2560-3d313a56",
+        "ACT-2560-f764eeef"
       ],
       "ai_enriched": true,
       "ai_model": "typhoon-v2.5-30b-a3b-instruct"
@@ -6375,7 +6355,7 @@
         "MR-2561-c7b6239c"
       ],
       "related": [
-        "MR-2560-3dc318be",
+        "ACT-2560-f764eeef",
         "MR-2560-3d313a56",
         "MR-2560-3c1ec767",
         "MR-2560-fd4dbd64",
@@ -6444,7 +6424,8 @@
       "related": [
         "MR-2560-3c1ec767",
         "MR-2560-876c8a8a",
-        "MR-2560-e85d3ff9"
+        "MR-2560-e85d3ff9",
+        "ACT-2560-f764eeef"
       ],
       "ai_enriched": true,
       "ai_model": "typhoon-v2.5-30b-a3b-instruct"
@@ -6507,9 +6488,9 @@
       "supersedes": [],
       "superseded_by": [],
       "related": [
+        "ACT-2560-f764eeef",
         "MR-2560-3c1ec767",
         "MR-2560-adbbb1f2",
-        "MR-2560-3dc318be",
         "MR-2560-3d313a56",
         "MR-2560-876c8a8a"
       ],
@@ -6623,7 +6604,8 @@
       "supersedes": [],
       "superseded_by": [],
       "related": [
-        "MR-2560-7da89597"
+        "MR-2560-7da89597",
+        "ACT-2560-f764eeef"
       ],
       "ai_enriched": true,
       "ai_model": "typhoon-v2.5-30b-a3b-instruct"
@@ -9193,10 +9175,31 @@
       "related": [
         "ACT-2560-cb6ae8e9",
         "REG-2560-04245445",
+        "MR-2560-876c8a8a",
+        "MR-2569-5fa2c834",
+        "MR-2569-26042fa2",
         "REG-2569-2498d07c",
+        "MR-2568-a6241762",
         "REG-2567-b7661fee",
+        "MR-2564-423fb4a0",
         "REG-2564-30b2077c",
-        "REG-2562-9361e1a3"
+        "REG-2562-9361e1a3",
+        "MR-2560-e85d3ff9",
+        "MR-2561-7db31401",
+        "MR-2560-3d313a56",
+        "MR-2560-4c716756",
+        "MR-2568-0f14b3e2",
+        "MR-2567-e0532186",
+        "MR-2567-32393af7",
+        "MR-2566-cc8d4abd",
+        "MR-2564-d15ba78a",
+        "MR-2563-fea11f2b",
+        "MR-2563-2ed2d1bb",
+        "MR-2562-4f0d4b1f",
+        "MR-2561-234b4d8e",
+        "MR-2561-c7b6239c",
+        "MR-2560-adbbb1f2",
+        "MR-2560-bec6a911"
       ],
       "ai_enriched": true,
       "ai_model": "antigravity-direct"
@@ -11366,13 +11369,12 @@
       ],
       "cites_clauses": [],
       "cites_circulars": [],
-      "amends": [
-        "MR-2560-3dc318be"
-      ],
+      "amends": [],
       "amended_by": [],
       "supersedes": [],
       "superseded_by": [],
       "related": [
+        "ACT-2560-f764eeef",
         "MR-2561-234b4d8e",
         "MR-2561-d82c2984",
         "MR-2561-c27ba3a5",
@@ -11446,75 +11448,6 @@
       "ai_enriched": true,
       "ai_model": "typhoon-v2.5-30b-a3b-instruct"
     },
-    "MR-2560-3dc318be": {
-      "id": "MR-2560-3dc318be",
-      "uuid": "3dc318be-ef5d-4f48-a43d-b0977f7671c5",
-      "note_name": "Ministerial Regulation Prescribing of Budget for Procurement for the Specific Method; Budget that is not settled into a W B.E. 2560 [3dc318]",
-      "title": "Ministerial Regulation Prescribing of Budget for Procurement for the Specific Method; Budget that is not settled into a Written Agreement; and Budget for Appointment of Supply Assessment Officer for Acceptance B.E. 2560 (A.D. 2017)",
-      "vault_path": "01_เอกสาร/ministerial_regulations/Ministerial Regulation Prescribing of Budget for Procurement for the Specific Method; Budget that is not settled into a W B.E. 2560 [3dc318].md",
-      "category": "ministerial_regulations",
-      "doc_type": "กฎกระทรวง",
-      "lang": "en",
-      "status": "amended",
-      "doc_no": "",
-      "doc_date": "2017-08-23",
-      "effective_date": "",
-      "year_be": 2560,
-      "edition": null,
-      "pages": 3,
-      "source_url": "https://www.gprocurement.go.th/wps/wcm/connect/3dc318be-ef5d-4f48-a43d-b0977f7671c5/6_Ministerial+Regulation_Prescribing+of+Budget+for+Procurement+for+the+Specific+Method.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-3dc318be-ef5d-4f48-a43d-b0977f7671c5-mvAAZwF",
-      "summary_1line": "กฎกระทรวงฉบับนี้กำหนดวงเงินการจัดซื้อจัดจ้างด้วยวิธีเฉพาะเจาะจง วงเงินที่ไม่ต้องทำข้อตกลงเป็นหนังสือ และวงเงินในการแต่งตั้งผู้ตรวจรับพัสดุ",
-      "key_points": [
-        "การจัดซื้อจัดจ้างที่มีวงเงินไม่เกิน 500,000 บาท ใช้วิธีเฉพาะเจาะจง",
-        "งานที่ปรึกษาที่มีวงเงินไม่เกิน 500,000 บาท หรือมีผู้เชี่ยวชาญจำกัดไม่เกิน 5,000,000 บาท ใช้วิธีเฉพาะเจาะจง",
-        "งานควบคุมงานก่อสร้างที่มีวงเงินไม่เกิน 500,000 บาท ใช้วิธีเฉพาะเจาะจง",
-        "การจัดซื้อจัดจ้างที่มีวงเงินไม่เกิน 100,000 บาท ไม่ต้องทำข้อตกลงเป็นหนังสือ แต่ต้องมีหลักฐาน",
-        "การจัดซื้อจัดจ้างที่มีวงเงินไม่เกิน 100,000 บาท สามารถแต่งตั้งผู้ตรวจรับพัสดุได้ทุกคน"
-      ],
-      "practical_notes": [
-        "การจัดซื้อจัดจ้างที่ไม่เกิน 100,000 บาท แม้ไม่ต้องทำหนังสือสัญญา ต้องมีหลักฐานการดำเนินการเพื่อความโปร่งใส",
-        "การแต่งตั้งผู้ตรวจรับพัสดุในกรณีวงเงินต่ำ ต้องพิจารณาความเหมาะสมและศักยภาพของผู้ที่ได้รับการแต่งตั้ง"
-      ],
-      "amendment_details": [],
-      "cancelled_reason": "",
-      "override_applied": false,
-      "override_reason": "",
-      "stale_warnings": [],
-      "topics": [
-        "วิธีเฉพาะเจาะจง",
-        "วงเงินจัดซื้อจัดจ้าง",
-        "การตรวจรับพัสดุและผู้ตรวจรับ",
-        "พัสดุที่รัฐต้องการส่งเสริมหรือสนับสนุน"
-      ],
-      "cites_sections": [
-        "มาตรา 5",
-        "มาตรา 56",
-        "มาตรา 70",
-        "มาตรา 82",
-        "มาตรา 96",
-        "มาตรา 100"
-      ],
-      "cites_clauses": [],
-      "cites_circulars": [],
-      "amends": [],
-      "amended_by": [
-        "MR-2560-4c716756",
-        "MR-2561-7db31401"
-      ],
-      "supersedes": [],
-      "superseded_by": [],
-      "related": [
-        "MR-2560-876c8a8a",
-        "MR-2569-5fa2c834",
-        "MR-2569-26042fa2",
-        "MR-2568-a6241762",
-        "MR-2564-423fb4a0",
-        "MR-2560-e85d3ff9",
-        "MR-2560-3d313a56"
-      ],
-      "ai_enriched": true,
-      "ai_model": "typhoon-v2.5-30b-a3b-instruct"
-    },
     "MR-2560-3d313a56": {
       "id": "MR-2560-3d313a56",
       "uuid": "3d313a56-ff50-4c22-b4bf-e2d3a02e298d",
@@ -11569,7 +11502,7 @@
       "supersedes": [],
       "superseded_by": [],
       "related": [
-        "MR-2560-3dc318be",
+        "ACT-2560-f764eeef",
         "MR-2560-3c1ec767",
         "MR-2560-876c8a8a",
         "MR-2561-c7b6239c",
@@ -11744,15 +11677,14 @@
       ],
       "cites_clauses": [],
       "cites_circulars": [],
-      "amends": [
-        "MR-2560-3dc318be"
-      ],
+      "amends": [],
       "amended_by": [
         "MR-2561-d82c2984"
       ],
       "supersedes": [],
       "superseded_by": [],
       "related": [
+        "ACT-2560-f764eeef",
         "MR-2561-d82c2984",
         "MR-2566-cc8d4abd",
         "MR-2560-acbdfb43",

@@ -25,12 +25,12 @@ topics:
 cites_sections:
 - '[[มาตรา_5|มาตรา 5]]'
 - '[[มาตรา_56|มาตรา 56]]'
-amends:
-- '[[Ministerial Regulation Prescribing of Budget for Procurement for the Specific Method; Budget that is not settled into a W B.E. 2560 [3dc318]]]'
+amends: []
 amended_by: []
 supersedes: []
 superseded_by: []
 related:
+- '[[พระราชบัญญัติการจัดซื้อจัดจ้างและการบริ พ.ศ. 2560 [f764ee]]]'
 - '[[กฎกระทรวง กำหนดกรณีการจัดซื้อจั (ฉบับที่ 2) พ.ศ. 2561 [234b4d]]]'
 - '[[Ministerial Regulation Prescribing of Supplies that the State Needs to Promote or Support and Prescribing of Proc (No. 2) B.E. 2561 [d82c29]]]'
 - '[[กฎกระทรวง กำหนดพัสดุที่ร (ฉบับที่ 2) พ.ศ. 2561 (ยกเลิก) [c27ba3]]]'
@@ -71,8 +71,7 @@ ai_model: typhoon-v2.5-30b-a3b-instruct
 - **จุดศูนย์กลางสมอง:** [[BRAIN_MAP|🧠 แผนที่สมอง (BRAIN_MAP)]]
 - **หัวข้อ (Topics):** [[วิธีเฉพาะเจาะจง]], [[พัสดุที่รัฐต้องการส่งเสริมหรือสนับสนุน]], [[วงเงินจัดซื้อจัดจ้าง]], [[หน่วยงานของรัฐและขอบเขตบังคับใช้]]
 - **อาศัยอำนาจ / อ้างถึง พ.ร.บ. 2560:** [[มาตรา_5|มาตรา 5]], [[มาตรา_56|มาตรา 56]]
-- **แก้ไขเพิ่มเติมฉบับเดิม (Amends):** [[Ministerial Regulation Prescribing of Budget for Procurement for the Specific Method; Budget that is not settled into a W B.E. 2560 [3dc318]]]
-- **เอกสารที่เกี่ยวข้อง / ฉบับแปล (Related):** [[กฎกระทรวง กำหนดกรณีการจัดซื้อจั (ฉบับที่ 2) พ.ศ. 2561 [234b4d]]], [[Ministerial Regulation Prescribing of Supplies that the State Needs to Promote or Support and Prescribing of Proc (No. 2) B.E. 2561 [d82c29]]], [[กฎกระทรวง กำหนดพัสดุที่ร (ฉบับที่ 2) พ.ศ. 2561 (ยกเลิก) [c27ba3]]], [[กฎกระทรวงกำหนดกรณีการจัดซื้อจั (ฉบับที่ 3) พ.ศ. 2564 [423fb4]]]
+- **เอกสารที่เกี่ยวข้อง / ฉบับแปล (Related):** [[พระราชบัญญัติการจัดซื้อจัดจ้างและการบริ พ.ศ. 2560 [f764ee]]], [[กฎกระทรวง กำหนดกรณีการจัดซื้อจั (ฉบับที่ 2) พ.ศ. 2561 [234b4d]]], [[Ministerial Regulation Prescribing of Supplies that the State Needs to Promote or Support and Prescribing of Proc (No. 2) B.E. 2561 [d82c29]]], [[กฎกระทรวง กำหนดพัสดุที่ร (ฉบับที่ 2) พ.ศ. 2561 (ยกเลิก) [c27ba3]]], [[กฎกระทรวงกำหนดกรณีการจัดซื้อจั (ฉบับที่ 3) พ.ศ. 2564 [423fb4]]]
 - **ลิงก์ PDF ต้นฉบับ:** [เปิดไฟล์จาก gprocurement.go.th](https://www.gprocurement.go.th/wps/wcm/connect/7db31401-0d45-4fe7-80e0-83377ea9c874/10_Ministerial+Regulation_Prescribing+of+Procurement+Cases+by+the+Specific+Methods.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-7db31401-0d45-4fe7-80e0-83377ea9c874-mvADoLb)
 
 <!-- AUTO_SYNAPSE_END -->
