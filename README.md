@@ -1,0 +1,16 @@
+# 🧠 gprocurement-brain — Neuro-Link Legal Brain & Obsidian Vault
+
+คลังสมองกฎหมายจัดซื้อจัดจ้างภาครัฐของไทย (พ.ร.บ. พ.ศ. 2560 · กฎกระทรวง · ระเบียบกระทรวงการคลัง · หนังสือเวียน กวจ.) สร้างและอัปเดตอัตโนมัติทุกเช้า 07:00 น. (`Asia/Bangkok`)
+
+## 🔬 เปิดเครื่องสแกนสมองทันที (ไม่ต้องติดตั้งโปรแกรม)
+- **Web Brain X-Ray Scanner:** https://toonsmith1.github.io/gprocurement-brain/
+
+## 🗂️ เปิดเป็น Obsidian Vault (ไม่ต้องใช้ Google Drive for Desktop)
+1. โคลนด้วย Git (`git clone https://github.com/toonsmith1/gprocurement-brain.git`) หรือกด **Code → Download ZIP**
+2. เปิดแอป **Obsidian** → **Open folder as vault** → เลือกโฟลเดอร์ `gprocurement-brain`
+3. เริ่มจากบุ๊กมาร์ก `00_MOC/BRAIN_MAP.md` หรือกด `Ctrl+G` / `Cmd+G` ดู Graph View (ตั้งค่าสี 6 กลุ่มและ Bookmarks ไว้ให้แล้ว)
+
+## สถานะสมองล่าสุด
+- อัปเดต: `2026-12-23T09:26:17+00:00`
+- นิวรอนทั้งหมด: **77** ฉบับ (🟢 Active: **61** · 🟡 Amended: **9** · 🔴 Superseded: **2** · 🔴 Cancelled: **5**)
+- ไซแนปส์รวม: **940** เส้น · แจ้งเตือนผลกระทบลูกโซ่: **2** ฉบับ

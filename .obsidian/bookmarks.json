@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "type": "file",
+      "ctime": 1766448000000,
+      "path": "00_MOC/BRAIN_MAP.md",
+      "title": "🧠 ศูนย์กลางสมอง (BRAIN_MAP)"
+    },
+    {
+      "type": "file",
+      "ctime": 1766448000001,
+      "path": "00_MOC/LEGAL_CHANGELOG.md",
+      "title": "📜 ประวัติเปลี่ยนแปลงกฎหมาย"
+    },
+    {
+      "type": "file",
+      "ctime": 1766448000002,
+      "path": "00_MOC/CANCELLED_INDEX.md",
+      "title": "🚫 เอกสารยกเลิก / ถูกแทนที่"
+    },
+    {
+      "type": "file",
+      "ctime": 1766448000003,
+      "path": "99_System/BRAIN_HEALTH.md",
+      "title": "🩺 สุขภาพสมอง & Cascade Alert"
+    },
+    {
+      "type": "folder",
+      "ctime": 1766448000004,
+      "path": "99_System/Daily_Digest",
+      "title": "🗞️ สรุปสมองรายวัน (07:00 น.)"
+    },
+    {
+      "type": "file",
+      "ctime": 1766448000005,
+      "path": "00_MOC/OBSIDIAN_XRAY_GUIDE.md",
+      "title": "🔬 คู่มือสแกนสมอง Obsidian"
+    }
+  ]
+}

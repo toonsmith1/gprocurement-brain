@@ -1,0 +1,63 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:00_MOC",
+      "color": {
+        "a": 1,
+        "rgb": 2450155
+      }
+    },
+    {
+      "query": "tag:#review/needs-check",
+      "color": {
+        "a": 1,
+        "rgb": 16347926
+      }
+    },
+    {
+      "query": "tag:#status/superseded OR tag:#status/cancelled",
+      "color": {
+        "a": 1,
+        "rgb": 14431557
+      }
+    },
+    {
+      "query": "tag:#status/amended",
+      "color": {
+        "a": 1,
+        "rgb": 14329120
+      }
+    },
+    {
+      "query": "tag:#status/active",
+      "color": {
+        "a": 1,
+        "rgb": 1482068
+      }
+    },
+    {
+      "query": "path:99_System/Daily_Digest",
+      "color": {
+        "a": 1,
+        "rgb": 9646826
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": true,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1.15,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": false,
+  "centerStrength": 0.45,
+  "repelStrength": 14,
+  "linkStrength": 0.8,
+  "linkDistance": 240
+}
