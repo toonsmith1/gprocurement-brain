@@ -63,7 +63,7 @@ ai_model: typhoon-v2.5-30b-a3b-instruct
 
 - **จุดศูนย์กลางสมอง:** [[BRAIN_MAP|🧠 แผนที่สมอง (BRAIN_MAP)]]
 - **หัวข้อ (Topics):** [[งานจ้างออกแบบและควบคุมงานก่อสร้าง]], [[ราคากลางและงานก่อสร้าง]]
-- **อาศัยอำนาจ / อ้างถึงมาตรา:** [[มาตรา_5|มาตรา 5]], [[มาตรา_90|มาตรา 90]]
+- **อาศัยอำนาจ / อ้างถึง พ.ร.บ. 2560:** [[มาตรา_5|มาตรา 5]], [[มาตรา_90|มาตรา 90]]
 - **เอกสารที่เกี่ยวข้อง / ฉบับแปล (Related):** [[กฎกระทรวงกำหนดอัตราค่าจ้างผู้ให้บริการง พ.ศ. 2560 [ace11d]]], [[กฎกระทรวงกำหนดวงเงินการจัดซื้อจัดจ้างพั พ.ศ. 2560 [876c8a]]]
 - **ลิงก์ PDF ต้นฉบับ:** [เปิดไฟล์จาก gprocurement.go.th](https://www.gprocurement.go.th/wps/wcm/connect/fd4dbd64-7051-4e23-a838-337e0c0e0f2e/8_Ministerial+Regulation_Prescribing+of+Fees+for+Design+or+Construction+Work+Supervision.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-fd4dbd64-7051-4e23-a838-337e0c0e0f2e-mvACslb)
 
