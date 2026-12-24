@@ -73,7 +73,7 @@ ai_model: typhoon-v2.5-30b-a3b-instruct
 
 - **จุดศูนย์กลางสมอง:** [[BRAIN_MAP|🧠 แผนที่สมอง (BRAIN_MAP)]]
 - **หัวข้อ (Topics):** [[พัสดุที่รัฐต้องการส่งเสริมหรือสนับสนุน]], [[วิธีเฉพาะเจาะจง]], [[วิธีคัดเลือกและเชิญชวนทั่วไป]]
-- **อาศัยอำนาจ / อ้างถึง พ.ร.บ. 2560:** [[มาตรา_5|มาตรา 5]], [[มาตรา_56|มาตรา 56]], [[มาตรา_65|มาตรา 65]], [[มาตรา_70|มาตรา 70]], [[มาตรา_75|มาตรา 75]]
+- **อาศัยอำนาจ / อ้างถึงมาตรา:** [[มาตรา_5|มาตรา 5]], [[มาตรา_56|มาตรา 56]], [[มาตรา_65|มาตรา 65]], [[มาตรา_70|มาตรา 70]], [[มาตรา_75|มาตรา 75]]
 - **แก้ไขเพิ่มเติมฉบับเดิม (Amends):** [[Ministerial Regulation Prescribing of Supplies that the State needs to Promote or Support and Prescribing of Procurement B.E. 2560 [4c7167]]]
 - **เอกสารที่เกี่ยวข้อง / ฉบับแปล (Related):** [[กฎกระทรวง กำหนดพัสดุที่ร (ฉบับที่ 2) พ.ศ. 2561 (ยกเลิก) [c27ba3]]], [[กฎกระทรวงกำหนดพัสดุและวิธีการจ (ฉบับที่ 3) พ.ศ. 2564 [d15ba7]]], [[กำหนดพัสดุและวิธีการจัดซื้อจัดจ้างพัสดุ พ.ศ.2563 [2ed2d1]]], [[กฎกระทรวง กำหนดกรณีการจัดซื้อจั (ฉบับที่ 2) พ.ศ. 2561 [234b4d]]], [[กฎกระทรวง กำหนดกรณีการจัดซื้อจัดจ้างพัส พ.ศ. 2561 [c7b623]]], [[Ministerial Regulation Prescribing of Procurement Cases by the Specific Methods B.E. 2561 (A.D. 2018)]]
 - **ลิงก์ PDF ต้นฉบับ:** [เปิดไฟล์จาก gprocurement.go.th](https://www.gprocurement.go.th/wps/wcm/connect/d82c2984-109d-46f2-aa57-531ece028a0b/5_Ministerial+Regulation_Prescribing+of+Supplies+that+the+State+needs+to+Promote+or+Support+and+Prescribing+of+Procurement+Method+by+the+Selection+and+Specific+Methods2.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-d82c2984-109d-46f2-aa57-531ece028a0b-mvAA6rN)
