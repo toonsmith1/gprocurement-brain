@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "built_at": "2026-12-25T05:35:07+00:00",
+  "built_at": "2026-12-25T06:00:06+00:00",
   "meta": {
     "total_neurons": 229,
-    "ai_enriched_count": 70,
-    "total_synapses": 3742,
+    "ai_enriched_count": 76,
+    "total_synapses": 4078,
     "topic_hubs_count": 18,
     "section_hubs_count": 153,
     "year_hubs_count": 25,
-    "needs_review_count": 5,
+    "needs_review_count": 6,
     "override_count": 1,
     "status_counts": {
       "active": 176,
@@ -104,7 +104,6 @@
           "CIR-2560-0dacfde9",
           "CIR-2560-d940e300",
           "CIR-2560-500b348f",
-          "CIR-2560-f577b56c",
           "CIR-2560-593e3f12",
           "LAW-2542-4d8a60b2",
           "LAW-2539-3ddbf706",
@@ -183,7 +182,6 @@
           "CIR-2560-0dacfde9",
           "CIR-2560-55e14d40",
           "CIR-2560-500b348f",
-          "CIR-2560-f577b56c",
           "LAW-2548-08ae38be",
           "LAW-2540-31170404",
           "CIR-2535-10160ed3",
@@ -226,7 +224,6 @@
           "LAW-2561-c7cc2ea2",
           "CIR-2561-ba660ab0",
           "CIR-2560-a6c0a725",
-          "CIR-2560-3bf10d56",
           "CIR-2560-266b8012",
           "CIR-2560-8b4bdfa9",
           "CIR-2560-3ebfc395",
@@ -248,7 +245,6 @@
           "CIR-2560-55e14d40",
           "CIR-2560-4db2991b",
           "CIR-2560-d940e300",
-          "CIR-2560-f577b56c",
           "CIR-2560-785995bd",
           "LAW-2558-f3c390d1",
           "LAW-2555-e82e1857",
@@ -293,8 +289,6 @@
           "CIR-2562-047a8fa5",
           "CIR-2560-cf3fbd19",
           "CIR-2560-154f090e",
-          "CIR-2560-3bf10d56",
-          "CIR-2560-06aadca7",
           "CIR-2560-43adea42",
           "CIR-2560-081da21d",
           "CIR-2560-4d9df0cf",
@@ -311,7 +305,6 @@
           "CIR-2560-30fec475",
           "CIR-2560-474fc8a5",
           "CIR-2560-d940e300",
-          "CIR-2560-f577b56c",
           "CIR-2560-593e3f12",
           "LAW-2468-0bacc244"
         ],
@@ -341,7 +334,6 @@
           "CIR-2563-396b9333",
           "CIR-2560-154f090e",
           "CIR-2560-e2fab5a5",
-          "CIR-2560-06aadca7",
           "CIR-2560-dbccf1d6",
           "CIR-2560-175a472b",
           "CIR-2560-a5151075",
@@ -362,8 +354,7 @@
           "CIR-2560-e6ae7d23",
           "CIR-2560-731a95cc",
           "CIR-2560-785995bd",
-          "CIR-2560-593e3f12",
-          "CIR-2535-b831d827"
+          "CIR-2560-593e3f12"
         ],
         "inactive": [
           "CIR-2569-163614f4",
@@ -413,6 +404,7 @@
           "CIR-2560-55e14d40",
           "CIR-2560-e6ae7d23",
           "CIR-2560-731a95cc",
+          "CIR-2560-f577b56c",
           "CIR-2560-785995bd",
           "CIR-2535-b831d827",
           "CIR-2522-e4aed613"
@@ -2742,6 +2734,7 @@
   "health": {
     "orphan_neurons": [],
     "needs_review_neurons": [
+      "CIR-2563-f68f4f92",
       "CIR-2561-b7698d26",
       "CIR-2560-e2fab5a5",
       "CIR-2560-bb6d0c14",
@@ -2770,11 +2763,9 @@
       "CIR-2564-af99d306",
       "CIR-2563-3e6a6370",
       "CIR-2563-71dcd002",
-      "CIR-2563-07a49497",
       "CIR-2563-76afdd76",
       "CIR-2563-40846d6c",
       "CIR-2563-551f4e01",
-      "CIR-2563-f68f4f92",
       "CIR-2563-ce75a659",
       "CIR-2563-2356b392",
       "CIR-2563-1be81304",
@@ -2791,9 +2782,7 @@
       "CIR-2560-a6c0a725",
       "CIR-2560-e2fab5a5",
       "CIR-2560-e6eb42de",
-      "CIR-2560-3bf10d56",
       "CIR-2560-82b7e60f",
-      "CIR-2560-06aadca7",
       "CIR-2560-f65aa856",
       "CIR-2560-921feb8c",
       "CIR-2560-dbccf1d6",
@@ -2862,12 +2851,10 @@
       "CIR-2560-4db2991b",
       "CIR-2560-d940e300",
       "CIR-2560-500b348f",
-      "CIR-2560-f577b56c",
       "CIR-2560-785995bd",
       "CIR-2560-593e3f12",
       "CIR-2549-79c0e049",
       "CIR-2535-10160ed3",
-      "CIR-2535-b831d827",
       "CIR-2535-aa6e6cb3",
       "CIR-2522-e4aed613",
       "CIR-2505-78467b9e"
@@ -2927,8 +2914,10 @@
       "related": [
         "ACT-2560-f764eeef",
         "MR-2563-fea11f2b",
+        "MR-2566-cc8d4abd",
         "CIR-2563-ce75a659",
-        "CIR-2564-e5c2719e"
+        "CIR-2564-e5c2719e",
+        "CIR-2560-82b7e60f"
       ],
       "ai_enriched": true,
       "ai_model": "antigravity-direct"
@@ -3314,7 +3303,12 @@
         "LAW-2468-3e087b6b",
         "CIR-2563-40846d6c",
         "CIR-2563-2356b392",
-        "CIR-2562-037537ff"
+        "CIR-2562-037537ff",
+        "LAW-2468-0bacc244",
+        "LAW-2468-1b991d3c",
+        "LAW-2468-a18fd9e9",
+        "LAW-2468-e380bdb7",
+        "CIR-2568-64ee47be"
       ],
       "ai_enriched": false,
       "ai_model": ""
@@ -3495,7 +3489,12 @@
         "LAW-2539-9fe2014d",
         "CIR-2564-e5c2719e",
         "CIR-2560-307eeddd",
-        "LAW-2468-1b991d3c"
+        "LAW-2468-1b991d3c",
+        "LAW-2468-0bacc244",
+        "LAW-2468-3e087b6b",
+        "LAW-2468-7eb8f050",
+        "LAW-2468-a18fd9e9",
+        "LAW-2468-e380bdb7"
       ],
       "ai_enriched": false,
       "ai_model": ""
@@ -4003,6 +4002,7 @@
         "REG-2560-04245445",
         "ACT-2560-f764eeef",
         "CIR-2569-37db7ba9",
+        "CIR-2560-474fc8a5",
         "CIR-2569-25e31f92"
       ],
       "ai_enriched": true,
@@ -4063,6 +4063,7 @@
         "REG-2560-04245445",
         "REG-2569-2498d07c",
         "CIR-2568-69a11f1d",
+        "ACT-2560-f764eeef",
         "CIR-2569-4930c9a1"
       ],
       "ai_enriched": true,
@@ -4341,7 +4342,12 @@
       "amended_by": [],
       "supersedes": [],
       "superseded_by": [],
-      "related": [],
+      "related": [
+        "ACT-2560-f764eeef",
+        "REG-2560-04245445",
+        "LAW-2468-7eb8f050",
+        "GUIDE-CONTRACT-INSPECTION-2569"
+      ],
       "ai_enriched": true,
       "ai_model": "antigravity-direct"
     },
@@ -4562,7 +4568,8 @@
       "supersedes": [],
       "superseded_by": [],
       "related": [
-        "CIR-2560-21d05135"
+        "CIR-2560-21d05135",
+        "ACT-2560-f764eeef"
       ],
       "ai_enriched": false,
       "ai_model": ""
@@ -4970,6 +4977,7 @@
       "superseded_by": [],
       "related": [
         "CIR-2566-0e69abff",
+        "ACT-2560-f764eeef",
         "CIR-2568-69a11f1d",
         "CIR-2568-84a4876e"
       ],
@@ -5036,7 +5044,13 @@
         "MR-2567-32393af7",
         "MR-2568-0f14b3e2",
         "MR-2560-acbdfb43",
+        "CIR-2593-8f91b939",
+        "CIR-2566-0c3c8ce9",
         "MR-2564-d15ba78a",
+        "CIR-2563-f68f4f92",
+        "CIR-2563-ce75a659",
+        "CIR-2563-396b9333",
+        "CIR-2560-06aadca7",
         "ACT-2560-f764eeef"
       ],
       "ai_enriched": true,
@@ -5084,7 +5098,9 @@
       "amended_by": [],
       "supersedes": [],
       "superseded_by": [],
-      "related": [],
+      "related": [
+        "ACT-2560-f764eeef"
+      ],
       "ai_enriched": false,
       "ai_model": ""
     },
@@ -5134,7 +5150,8 @@
       "supersedes": [],
       "superseded_by": [],
       "related": [
-        "ACT-2560-f764eeef"
+        "ACT-2560-f764eeef",
+        "CIR-2560-e2fab5a5"
       ],
       "ai_enriched": false,
       "ai_model": ""
@@ -5189,7 +5206,10 @@
       "superseded_by": [],
       "related": [
         "CIR-2563-ce75a659",
-        "CIR-2568-69a11f1d"
+        "MR-2566-cc8d4abd",
+        "ACT-2560-f764eeef",
+        "CIR-2568-69a11f1d",
+        "CIR-2563-f68f4f92"
       ],
       "ai_enriched": false,
       "ai_model": ""
@@ -5254,9 +5274,12 @@
         "ACT-2560-f764eeef",
         "CIR-2560-614fb67f",
         "CIR-2565-d7b9d557",
+        "CIR-2560-474fc8a5",
+        "CIR-2560-ef3321d1",
         "CIR-2568-69a11f1d",
         "CIR-2568-84a4876e",
-        "CIR-2567-9a815606"
+        "CIR-2567-9a815606",
+        "CIR-2560-a4eee901"
       ],
       "ai_enriched": false,
       "ai_model": ""
@@ -5319,7 +5342,8 @@
         "CIR-2560-a6c0a725",
         "REG-2560-04245445",
         "ACT-2560-f764eeef",
-        "CIR-2566-0e69abff"
+        "CIR-2566-0e69abff",
+        "CIR-2560-474fc8a5"
       ],
       "ai_enriched": false,
       "ai_model": ""
@@ -5417,7 +5441,8 @@
       "supersedes": [],
       "superseded_by": [],
       "related": [
-        "REG-2560-04245445"
+        "REG-2560-04245445",
+        "ACT-2560-f764eeef"
       ],
       "ai_enriched": false,
       "ai_model": ""
@@ -5600,7 +5625,8 @@
         "CIR-2560-307eeddd",
         "CIR-2560-614fb67f",
         "REG-2560-04245445",
-        "CIR-2535-10160ed3"
+        "CIR-2535-10160ed3",
+        "CIR-2535-aa6e6cb3"
       ],
       "ai_enriched": false,
       "ai_model": ""
@@ -5824,6 +5850,7 @@
       "superseded_by": [],
       "related": [
         "REG-2560-04245445",
+        "ACT-2560-f764eeef",
         "CIR-2560-307eeddd",
         "CIR-2593-8f91b939",
         "GUIDE-COMMITTEES-RULES-2569",
@@ -5890,7 +5917,8 @@
         "CIR-2560-45f6c0f9",
         "CIR-2560-170edbf7",
         "REG-2560-04245445",
-        "ACT-2560-f764eeef"
+        "ACT-2560-f764eeef",
+        "CIR-2563-1be81304"
       ],
       "ai_enriched": false,
       "ai_model": ""
@@ -5956,6 +5984,7 @@
         "MR-2566-cc8d4abd",
         "MR-2564-d15ba78a",
         "CIR-2593-8f91b939",
+        "CIR-2563-f68f4f92",
         "ACT-2560-f764eeef"
       ],
       "ai_enriched": true,
@@ -6065,6 +6094,7 @@
       "supersedes": [],
       "superseded_by": [],
       "related": [
+        "ACT-2560-f764eeef",
         "CIR-2568-69a11f1d"
       ],
       "ai_enriched": false,
@@ -6087,9 +6117,15 @@
       "edition": null,
       "pages": 4,
       "source_url": "https://www.gprocurement.go.th/wps/wcm/connect/07a49497-2bad-4949-bc10-6e6572c21601/%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%87%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B9%80%E0%B8%A7%E0%B8%B5%E0%B8%A2%E0%B8%99+%E0%B8%A7+225+%2B%E0%B9%80%E0%B8%AD%E0%B8%81%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%99%E0%B8%9A.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-07a49497-2bad-4949-bc10-6e6572c21601-n9g8QdR",
-      "summary_1line": "",
-      "key_points": [],
-      "practical_notes": [],
+      "summary_1line": "กรมบัญชีกลางแจ้งเตือนและวางแนวทางตรวจสอบกรรมสิทธิ์พันธบัตรที่ผู้ประกอบการนำมาวางเป็นหลักประกันการเสนอราคาและหลักประกันสัญญา หลัง ธปท. พบกรณีพันธบัตรปลอมแปลง",
+      "key_points": [
+        "ธนาคารแห่งประเทศไทย (ธปท.) ตรวจพบการนำใบพันธบัตรหรือรูปถ่ายใบพันธบัตรที่มีลักษณะปลอมแปลงมาขอตรวจสอบกรรมสิทธิ์เพื่อวางเป็นหลักประกันงานประมูลภาครัฐ",
+        "กรมบัญชีกลางจึงแจ้งเวียนแนวทางให้หน่วยงานของรัฐตรวจสอบความถูกต้องและกรรมสิทธิ์ของพันธบัตรกับ ธปท. หรือหน่วยงานผู้ออกพันธบัตรอย่างรอบคอบก่อนรับไว้เป็นหลักประกัน",
+        "ครอบคลุมทั้งหลักประกันการเสนอราคาและหลักประกันสัญญาตามระเบียบกระทรวงการคลัง พ.ศ. 2560"
+      ],
+      "practical_notes": [
+        "หน่วยงานไม่ควรรับเพียงภาพถ่ายใบพันธบัตรเป็นหลักประกัน ต้องตรวจสอบความถูกต้องกับ ธปท. ตามขั้นตอนที่กำหนดก่อนทำสัญญาหรือคืนหลักประกัน"
+      ],
       "amendment_details": [],
       "cancelled_reason": "",
       "override_applied": false,
@@ -6107,9 +6143,14 @@
       "amended_by": [],
       "supersedes": [],
       "superseded_by": [],
-      "related": [],
-      "ai_enriched": false,
-      "ai_model": ""
+      "related": [
+        "REG-2560-04245445",
+        "CIR-2560-3bf10d56",
+        "CIR-2560-593e3f12",
+        "CIR-2560-bff55e28"
+      ],
+      "ai_enriched": true,
+      "ai_model": "antigravity-direct"
     },
     "CIR-2563-76afdd76": {
       "id": "CIR-2563-76afdd76",
@@ -6163,6 +6204,7 @@
       "superseded_by": [],
       "related": [
         "ACT-2560-f764eeef",
+        "CIR-2560-9e8191d6",
         "CIR-2568-69a11f1d"
       ],
       "ai_enriched": false,
@@ -6229,6 +6271,7 @@
         "MR-2561-c27ba3a5",
         "MR-2566-cc8d4abd",
         "MR-2564-d15ba78a",
+        "CIR-2563-f68f4f92",
         "ACT-2560-f764eeef"
       ],
       "ai_enriched": true,
@@ -6278,8 +6321,10 @@
       "superseded_by": [],
       "related": [
         "ACT-2560-f764eeef",
-        "GUIDE-CONTRACT-INSPECTION-2569",
+        "CIR-2560-474fc8a5",
         "CIR-2566-0e69abff",
+        "CIR-2560-89d76459",
+        "GUIDE-CONTRACT-INSPECTION-2569",
         "CIR-2565-d7b9d557",
         "CIR-2563-551f4e01"
       ],
@@ -6337,9 +6382,16 @@
         "ACT-2560-f764eeef",
         "CIR-2560-05b1b94e",
         "CIR-2560-cf3fbd19",
+        "CIR-2560-474fc8a5",
+        "LAW-2468-0bacc244",
+        "LAW-2468-1b991d3c",
+        "LAW-2468-3e087b6b",
         "LAW-2468-7eb8f050",
+        "LAW-2468-a18fd9e9",
+        "LAW-2468-e380bdb7",
         "CIR-2564-34d1b9f5",
-        "CIR-2563-2356b392"
+        "CIR-2563-2356b392",
+        "CIR-2560-fe3f4076"
       ],
       "ai_enriched": false,
       "ai_model": ""
@@ -6416,14 +6468,49 @@
       "edition": 2,
       "pages": 3,
       "source_url": "https://www.gprocurement.go.th/wps/wcm/connect/f68f4f92-4f02-44df-9506-9402b0ac8356/%E0%B8%A7332.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-f68f4f92-4f02-44df-9506-9402b0ac8356-nDGI4IB",
-      "summary_1line": "",
-      "key_points": [],
-      "practical_notes": [],
+      "summary_1line": "กวจ. อาศัยมาตรา 29 (4) อนุมัติผ่อนผันการไม่ปฏิบัติตามกฎกระทรวงพัสดุที่รัฐต้องการส่งเสริมหรือสนับสนุน (ฉบับที่ 2) พ.ศ. 2563 และหนังสือเวียน กวจ. ว 89/2564 ในกรณีจำเป็นเฉพาะเรื่อง",
+      "key_points": [
+        "อาศัยอำนาจตามมาตรา 29 (4) แห่ง พ.ร.บ. จัดซื้อจัดจ้างฯ พ.ศ. 2560 อนุมัติผ่อนผันการปฏิบัติตามกฎกระทรวงกำหนดพัสดุและวิธีการจัดซื้อจัดจ้างพัสดุที่รัฐต้องการส่งเสริมหรือสนับสนุน (ฉบับที่ 2) พ.ศ. 2563",
+        "เชื่อมโยงและผ่อนผันแนวทางปฏิบัติตามหนังสือ กวจ. ด่วนที่สุด ที่ กค (กวจ) 0405.2/ว 89 ลงวันที่ 18 กุมภาพันธ์ 2564 (มาตรการส่งเสริมสินค้า Made in Thailand / SME)",
+        "ช่วยลดอุปสรรคในช่วงเปลี่ยนผ่านของหน่วยงานของรัฐที่จัดซื้อจัดจ้างตามกฎกระทรวงส่งเสริมฯ ฉบับที่ 2"
+      ],
+      "practical_notes": [
+        "ต้องตรวจสอบเงื่อนไขและกรอบเวลาการผ่อนผันควบคู่กับกฎกระทรวงฉบับแก้ไขเพิ่มเติมล่าสุด (ฉบับที่ 3 พ.ศ. 2564 และฉบับที่ 4 พ.ศ. 2566)"
+      ],
       "amendment_details": [],
       "cancelled_reason": "",
       "override_applied": false,
       "override_reason": "",
-      "stale_warnings": [],
+      "stale_warnings": [
+        {
+          "law_id": "MR-2563-fea11f2b",
+          "law_title": "กฎกระทรวงกำหนดพัสดุและวิธีการจัดซื้อจัดจ้างพัสดุที่รัฐต้องการส่งเสริมหรือสนับสนุน (ฉบับที่ 2) พ.ศ.2563",
+          "changer_id": "MR-2564-d15ba78a",
+          "changer_title": "กฎกระทรวงกำหนดพัสดุและวิธีการจัดซื้อจัดจ้างพัสดุที่รัฐต้องการส่งเสริมหรือสนับสนุน (ฉบับที่ 3) พ.ศ. 2564",
+          "reason": "อ้างอิงกฎหมายแม่บทที่มีการแก้ไขเพิ่มเติมภายหลังในหัวข้อเดียวกัน"
+        },
+        {
+          "law_id": "MR-2563-fea11f2b",
+          "law_title": "กฎกระทรวงกำหนดพัสดุและวิธีการจัดซื้อจัดจ้างพัสดุที่รัฐต้องการส่งเสริมหรือสนับสนุน (ฉบับที่ 2) พ.ศ.2563",
+          "changer_id": "MR-2566-cc8d4abd",
+          "changer_title": "กฎกระทรวงกำหนดพัสดุและวิธีการจัดซื้อจัดจ้างพัสดุที่รัฐต้องการส่งเสริมหรือสนับสนุน (ฉบับที่ 4) พ.ศ. 2566",
+          "reason": "อ้างอิงกฎหมายแม่บทที่มีการแก้ไขเพิ่มเติมภายหลังในหัวข้อเดียวกัน"
+        },
+        {
+          "law_id": "MR-2563-2ed2d1bb",
+          "law_title": "กำหนดพัสดุและวิธีการจัดซื้อจัดจ้างพัสดุที่รัฐต้องการส่งเสริมหรือสนับสนุน พ.ศ.2563",
+          "changer_id": "MR-2564-d15ba78a",
+          "changer_title": "กฎกระทรวงกำหนดพัสดุและวิธีการจัดซื้อจัดจ้างพัสดุที่รัฐต้องการส่งเสริมหรือสนับสนุน (ฉบับที่ 3) พ.ศ. 2564",
+          "reason": "อ้างอิงกฎหมายแม่บทที่มีการแก้ไขเพิ่มเติมภายหลังในหัวข้อเดียวกัน"
+        },
+        {
+          "law_id": "MR-2563-2ed2d1bb",
+          "law_title": "กำหนดพัสดุและวิธีการจัดซื้อจัดจ้างพัสดุที่รัฐต้องการส่งเสริมหรือสนับสนุน พ.ศ.2563",
+          "changer_id": "MR-2566-cc8d4abd",
+          "changer_title": "กฎกระทรวงกำหนดพัสดุและวิธีการจัดซื้อจัดจ้างพัสดุที่รัฐต้องการส่งเสริมหรือสนับสนุน (ฉบับที่ 4) พ.ศ. 2566",
+          "reason": "อ้างอิงกฎหมายแม่บทที่มีการแก้ไขเพิ่มเติมภายหลังในหัวข้อเดียวกัน"
+        }
+      ],
       "topics": [
         "พัสดุที่รัฐต้องการส่งเสริมหรือสนับสนุน"
       ],
@@ -6438,9 +6525,16 @@
       "amended_by": [],
       "supersedes": [],
       "superseded_by": [],
-      "related": [],
-      "ai_enriched": false,
-      "ai_model": ""
+      "related": [
+        "ACT-2560-f764eeef",
+        "MR-2563-2ed2d1bb",
+        "MR-2563-fea11f2b",
+        "MR-2566-cc8d4abd",
+        "CIR-2563-ce75a659",
+        "CIR-2566-0c3c8ce9"
+      ],
+      "ai_enriched": true,
+      "ai_model": "antigravity-direct"
     },
     "CIR-2563-ce75a659": {
       "id": "CIR-2563-ce75a659",
@@ -6496,11 +6590,13 @@
       "supersedes": [],
       "superseded_by": [],
       "related": [
+        "MR-2566-cc8d4abd",
         "ACT-2560-f764eeef",
         "CIR-2560-081da21d",
         "CIR-2593-8f91b939",
         "CIR-2568-69a11f1d",
-        "CIR-2566-0c3c8ce9"
+        "CIR-2566-0c3c8ce9",
+        "CIR-2563-f68f4f92"
       ],
       "ai_enriched": false,
       "ai_model": ""
@@ -6551,8 +6647,10 @@
       "related": [
         "CIR-2563-551f4e01",
         "REG-2560-04245445",
+        "ACT-2560-f764eeef",
         "CIR-2560-bfb9a7f1",
         "CIR-2560-eec68adc",
+        "CIR-2560-474fc8a5",
         "GUIDE-CONTRACT-INSPECTION-2569",
         "CIR-2564-34d1b9f5",
         "CIR-2560-b6b60092"
@@ -6610,7 +6708,12 @@
       "superseded_by": [],
       "related": [
         "CIR-2560-21d05135",
-        "ACT-2560-f764eeef"
+        "ACT-2560-f764eeef",
+        "CIR-2560-170edbf7",
+        "CIR-2560-474fc8a5",
+        "CIR-2560-647d2347",
+        "CIR-2564-af99d306",
+        "CIR-2560-82b7e60f"
       ],
       "ai_enriched": false,
       "ai_model": ""
@@ -6665,7 +6768,10 @@
       "supersedes": [],
       "superseded_by": [],
       "related": [
-        "ACT-2560-f764eeef"
+        "MR-2566-cc8d4abd",
+        "ACT-2560-f764eeef",
+        "CIR-2560-474fc8a5",
+        "CIR-2560-bb6d0c14"
       ],
       "ai_enriched": false,
       "ai_model": ""
@@ -6829,9 +6935,9 @@
         "ACT-2560-f764eeef",
         "REG-2560-04245445",
         "LAW-2539-3ddbf706",
-        "LAW-2562-cb7ae5f0",
-        "LAW-2561-c7cc2ea2",
         "LAW-2561-bbcada14",
+        "LAW-2561-c7cc2ea2",
+        "LAW-2562-cb7ae5f0",
         "LAW-2558-f3c390d1",
         "LAW-2555-e82e1857",
         "LAW-2552-253c38e1",
@@ -7001,6 +7107,11 @@
       "related": [
         "ACT-2560-f764eeef",
         "LAW-2468-a18fd9e9",
+        "LAW-2468-0bacc244",
+        "LAW-2468-1b991d3c",
+        "LAW-2468-3e087b6b",
+        "LAW-2468-7eb8f050",
+        "LAW-2468-e380bdb7",
         "GUIDE-ASSIGN-CLAIM-2562"
       ],
       "ai_enriched": true,
@@ -7053,6 +7164,7 @@
       "superseded_by": [],
       "related": [
         "REG-2560-04245445",
+        "ACT-2560-f764eeef",
         "CIR-2560-474fc8a5",
         "CIR-2560-647d2347",
         "CIR-2560-89d76459"
@@ -7104,6 +7216,7 @@
       "superseded_by": [],
       "related": [
         "REG-2560-04245445",
+        "ACT-2560-f764eeef",
         "GUIDE-CONTRACT-INSPECTION-2569"
       ],
       "ai_enriched": false,
@@ -7239,6 +7352,7 @@
         "CIR-2561-b7698d26",
         "CIR-2560-bb6d0c14",
         "CIR-2560-09718da3",
+        "CIR-2535-b831d827",
         "ACT-2560-f764eeef"
       ],
       "ai_enriched": true,
@@ -7369,21 +7483,26 @@
         "ACT-2560-f764eeef",
         "REG-2560-04245445",
         "LAW-2562-09aa22e9",
+        "LAW-2561-bbcada14",
         "GUIDE-PARCELS-MANAGE-2569",
         "CIR-2568-e1a334c3",
         "LAW-2563-739a0353",
         "REG-2562-9361e1a3",
         "LAW-2562-cb7ae5f0",
         "MR-2561-c7b6239c",
-        "LAW-2561-bbcada14",
         "MR-2560-bec6a911",
         "CIR-2560-833d3299",
+        "CIR-2560-4d9df0cf",
         "CIR-2560-da8b655a",
         "CIR-2560-09718da3",
+        "CIR-2560-ef3321d1",
         "CIR-2560-474fc8a5",
         "CIR-2560-20ddf489",
         "CIR-2560-0dacfde9",
-        "LAW-2558-f3c390d1"
+        "LAW-2558-f3c390d1",
+        "LAW-2555-e82e1857",
+        "LAW-2552-253c38e1",
+        "LAW-2549-e65da5a4"
       ],
       "ai_enriched": true,
       "ai_model": "antigravity-direct"
@@ -7486,6 +7605,7 @@
       "superseded_by": [],
       "related": [
         "REG-2560-04245445",
+        "LAW-2549-e65da5a4",
         "CIR-2563-3e6a6370"
       ],
       "ai_enriched": false,
@@ -7849,6 +7969,7 @@
       "superseded_by": [],
       "related": [
         "REG-2560-04245445",
+        "ACT-2560-f764eeef",
         "CIR-2560-bff55e28",
         "GUIDE-CONTRACT-INSPECTION-2569"
       ],
@@ -7904,6 +8025,7 @@
         "ACT-2560-f764eeef",
         "CIR-2560-05b1b94e",
         "CIR-2563-551f4e01",
+        "CIR-2560-474fc8a5",
         "GUIDE-CONTRACT-INSPECTION-2569"
       ],
       "ai_enriched": false,
@@ -7953,7 +8075,10 @@
       "supersedes": [],
       "superseded_by": [],
       "related": [
-        "REG-2560-04245445"
+        "REG-2560-04245445",
+        "ACT-2560-f764eeef",
+        "CIR-2560-98e2bd58",
+        "CIR-2560-500b348f"
       ],
       "ai_enriched": false,
       "ai_model": ""
@@ -8029,9 +8154,11 @@
       "superseded_by": [],
       "related": [
         "REG-2560-04245445",
+        "ACT-2560-f764eeef",
         "CIR-2560-474fc8a5",
         "CIR-2560-307eeddd",
         "CIR-2560-5fb6a299",
+        "CIR-2560-3bf10d56",
         "CIR-2560-da8b655a"
       ],
       "ai_enriched": false,
@@ -8082,6 +8209,7 @@
         "CIR-2566-0e69abff",
         "CIR-2560-614fb67f",
         "CIR-2565-d7b9d557",
+        "CIR-2560-474fc8a5",
         "GUIDE-CONTRACT-INSPECTION-2569"
       ],
       "ai_enriched": false,
@@ -8145,7 +8273,10 @@
       "related": [
         "REG-2560-04245445",
         "ACT-2560-f764eeef",
-        "CIR-2560-474fc8a5"
+        "CIR-2560-474fc8a5",
+        "CIR-2560-785995bd",
+        "CIR-2566-fe76d3c9",
+        "CIR-2560-6cfb6789"
       ],
       "ai_enriched": false,
       "ai_model": ""
@@ -8193,7 +8324,9 @@
       "supersedes": [],
       "superseded_by": [],
       "related": [
-        "REG-2560-04245445"
+        "REG-2560-04245445",
+        "ACT-2560-f764eeef",
+        "CIR-2560-21d05135"
       ],
       "ai_enriched": false,
       "ai_model": ""
@@ -8215,9 +8348,15 @@
       "edition": null,
       "pages": 1,
       "source_url": "https://www.gprocurement.go.th/wps/wcm/connect/3bf10d56-6d0a-47b8-9e2f-d6410f91aee7/%E0%B8%A7+947+%E0%B8%9B%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%9B%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A+e-GP+%E0%B8%A3%E0%B8%AD%E0%B8%87%E0%B8%A3%E0%B8%B1%E0%B8%9A+e-LG+.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-3bf10d56-6d0a-47b8-9e2f-d6410f91aee7-q8maucF",
-      "summary_1line": "",
-      "key_points": [],
-      "practical_notes": [],
+      "summary_1line": "กรมบัญชีกลางแจ้งปรับปรุงระบบ e-GP เพื่อรองรับการให้บริการหนังสือค้ำประกันทางอิเล็กทรอนิกส์ (e-LG) เพิ่มเติม สำหรับการยื่น คืน และริบหลักประกันทุกประเภทตามระเบียบ พ.ศ. 2560",
+      "key_points": [
+        "แจ้งการปรับปรุงและขยายฟังก์ชันระบบหนังสือค้ำประกันทางอิเล็กทรอนิกส์ (e-LG) ในระบบ e-GP สำหรับทั้งหน่วยงานของรัฐและผู้ค้ากับภาครัฐ",
+        "รองรับขั้นตอนการยื่น คืน และริบหลักประกันการเสนอราคา หลักประกันสัญญา หลักประกันการรับเงินล่วงหน้า และหลักประกันผลงานตามระเบียบ พ.ศ. 2560",
+        "แนบคู่มือการใช้งาน e-LG ผ่านระบบ e-GP เพื่อให้หน่วยงานและผู้ประกอบการลดการใช้เอกสารกระดาษและป้องกันหนังสือค้ำประกันปลอม"
+      ],
+      "practical_notes": [
+        "การใช้ e-LG ผ่านระบบ e-GP ช่วยยืนยันความถูกต้องของหนังสือค้ำประกันจากธนาคารโดยตรง ลดความเสี่ยงหนังสือค้ำประกันปลอมแปลงและเชื่อมโยงกับขั้นตอนคืน/ริบหลักประกันสัญญา"
+      ],
       "amendment_details": [],
       "cancelled_reason": "",
       "override_applied": false,
@@ -8225,9 +8364,7 @@
       "stale_warnings": [],
       "topics": [
         "ระบบ_e-GP_และวิธีการทางอิเล็กทรอนิกส์",
-        "สัญญาและการบริหารสัญญา",
-        "วงเงินจัดซื้อจัดจ้าง",
-        "ราคากลางและงานก่อสร้าง"
+        "สัญญาและการบริหารสัญญา"
       ],
       "cites_sections": [],
       "cites_clauses": [],
@@ -8238,9 +8375,16 @@
       "amended_by": [],
       "supersedes": [],
       "superseded_by": [],
-      "related": [],
-      "ai_enriched": false,
-      "ai_model": ""
+      "related": [
+        "REG-2560-04245445",
+        "CIR-2560-e55abee7",
+        "CIR-2563-07a49497",
+        "CIR-2560-bff55e28",
+        "CIR-2560-05a55599",
+        "LAW-2468-1b991d3c"
+      ],
+      "ai_enriched": true,
+      "ai_model": "antigravity-direct"
     },
     "CIR-2560-82b7e60f": {
       "id": "CIR-2560-82b7e60f",
@@ -8282,7 +8426,11 @@
       "amended_by": [],
       "supersedes": [],
       "superseded_by": [],
-      "related": [],
+      "related": [
+        "ACT-2560-f764eeef",
+        "CIR-2563-1be81304",
+        "CIR-2593-8f91b939"
+      ],
       "ai_enriched": false,
       "ai_model": ""
     },
@@ -8303,9 +8451,15 @@
       "edition": null,
       "pages": 2,
       "source_url": "https://www.gprocurement.go.th/wps/wcm/connect/06aadca7-80e8-4c41-8c43-97cb6c1673a6/mof%28DPMG%2904052_c398_12102560.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-06aadca7-80e8-4c41-8c43-97cb6c1673a6-msmec8u",
-      "summary_1line": "",
-      "key_points": [],
-      "practical_notes": [],
+      "summary_1line": "กวจ. อาศัยมาตรา 29 (4) ยกเว้นการปฏิบัติตามกฎกระทรวงพัสดุที่รัฐต้องการส่งเสริมหรือสนับสนุน หมวด 6 ข้อ 18–22 เพื่อกำหนดสัดส่วนการจัดซื้อยาชื่อสามัญและเวชภัณฑ์ที่มิใช่ยาให้ชัดเจน",
+      "key_points": [
+        "อาศัยอำนาจตามมาตรา 29 (4) แห่ง พ.ร.บ. จัดซื้อจัดจ้างฯ พ.ศ. 2560 ยกเว้นการปฏิบัติตามกฎกระทรวงพัสดุที่รัฐต้องการส่งเสริมหรือสนับสนุน หมวด 6 ข้อ 18–22",
+        "กำหนดให้ราชการส่วนกลางและส่วนภูมิภาคจัดซื้อยาตามชื่อสามัญ (generic name) ในบัญชียาหลักแห่งชาติไม่น้อยกว่าร้อยละ 60 ของงบประมาณจัดซื้อยา",
+        "กำหนดแนวทางจัดซื้อยาในบัญชียาหลักแห่งชาติหรือเวชภัณฑ์ที่มิใช่ยาซึ่งองค์การเภสัชกรรมหรือสภากาชาดไทยผลิตออกจำหน่ายโดยวิธีเฉพาะเจาะจง"
+      ],
+      "practical_notes": [
+        "ใช้ประกอบกับกฎกระทรวงกำหนดพัสดุและวิธีการจัดซื้อจัดจ้างพัสดุที่รัฐต้องการส่งเสริมหรือสนับสนุนฉบับแก้ไขเพิ่มเติมล่าสุดสำหรับหมวดพัสดุส่งเสริมสุขภาพและสาธารณสุข"
+      ],
       "amendment_details": [],
       "cancelled_reason": "",
       "override_applied": false,
@@ -8313,9 +8467,7 @@
       "stale_warnings": [],
       "topics": [
         "พัสดุที่รัฐต้องการส่งเสริมหรือสนับสนุน",
-        "วิธีคัดเลือกและเชิญชวนทั่วไป",
-        "วิธีเฉพาะเจาะจง",
-        "ราคากลางและงานก่อสร้าง"
+        "วิธีเฉพาะเจาะจง"
       ],
       "cites_sections": [
         "มาตรา 29"
@@ -8329,9 +8481,13 @@
       "amended_by": [],
       "supersedes": [],
       "superseded_by": [],
-      "related": [],
-      "ai_enriched": false,
-      "ai_model": ""
+      "related": [
+        "ACT-2560-f764eeef",
+        "MR-2566-cc8d4abd",
+        "CIR-2560-bb6d0c14"
+      ],
+      "ai_enriched": true,
+      "ai_model": "antigravity-direct"
     },
     "CIR-2560-f65aa856": {
       "id": "CIR-2560-f65aa856",
@@ -8546,7 +8702,11 @@
       "amended_by": [],
       "supersedes": [],
       "superseded_by": [],
-      "related": [],
+      "related": [
+        "REG-2560-04245445",
+        "ACT-2560-f764eeef",
+        "CIR-2560-e2fab5a5"
+      ],
       "ai_enriched": false,
       "ai_model": ""
     },
@@ -8601,6 +8761,7 @@
       "related": [
         "CIR-2568-69a11f1d",
         "REG-2560-04245445",
+        "ACT-2560-f764eeef",
         "CIR-2560-e55abee7",
         "CIR-2560-593e3f12"
       ],
@@ -9210,6 +9371,7 @@
       "supersedes": [],
       "superseded_by": [],
       "related": [
+        "ACT-2560-f764eeef",
         "CIR-2564-af99d306"
       ],
       "ai_enriched": false,
@@ -9352,9 +9514,12 @@
       "related": [
         "REG-2560-04245445",
         "MR-2561-c7b6239c",
+        "ACT-2560-f764eeef",
         "CIR-2560-bfc2161a",
         "CIR-2560-785995bd",
-        "CIR-2560-474fc8a5"
+        "CIR-2560-474fc8a5",
+        "CIR-2563-396b9333",
+        "CIR-2560-06aadca7"
       ],
       "ai_enriched": false,
       "ai_model": ""
@@ -9726,6 +9891,7 @@
       "superseded_by": [],
       "related": [
         "REG-2560-04245445",
+        "ACT-2560-f764eeef",
         "CIR-2560-05a55599",
         "CIR-2560-da8b655a",
         "CIR-2560-474fc8a5",
@@ -9780,7 +9946,10 @@
       "amended_by": [],
       "supersedes": [],
       "superseded_by": [],
-      "related": [],
+      "related": [
+        "ACT-2560-f764eeef",
+        "LAW-2561-c7cc2ea2"
+      ],
       "ai_enriched": false,
       "ai_model": ""
     },
@@ -9828,7 +9997,8 @@
       "supersedes": [],
       "superseded_by": [],
       "related": [
-        "REG-2560-04245445"
+        "REG-2560-04245445",
+        "ACT-2560-f764eeef"
       ],
       "ai_enriched": false,
       "ai_model": ""
@@ -9875,10 +10045,18 @@
       "superseded_by": [],
       "related": [
         "REG-2560-04245445",
+        "ACT-2560-f764eeef",
         "CIR-2560-bfb9a7f1",
         "CIR-2563-2356b392",
+        "CIR-2560-474fc8a5",
+        "LAW-2468-0bacc244",
+        "LAW-2468-1b991d3c",
+        "LAW-2468-3e087b6b",
         "LAW-2468-7eb8f050",
-        "GUIDE-CONTRACT-INSPECTION-2569"
+        "LAW-2468-a18fd9e9",
+        "LAW-2468-e380bdb7",
+        "GUIDE-CONTRACT-INSPECTION-2569",
+        "CIR-2560-614fb67f"
       ],
       "ai_enriched": false,
       "ai_model": ""
@@ -9935,6 +10113,7 @@
       "related": [
         "REG-2560-04245445",
         "MR-2560-876c8a8a",
+        "ACT-2560-f764eeef",
         "CIR-2560-bb6d0c14",
         "CIR-2560-474fc8a5",
         "CIR-2560-30fec475",
@@ -9987,7 +10166,8 @@
       "supersedes": [],
       "superseded_by": [],
       "related": [
-        "ACT-2560-f764eeef"
+        "ACT-2560-f764eeef",
+        "CIR-2563-76afdd76"
       ],
       "ai_enriched": false,
       "ai_model": ""
@@ -10044,9 +10224,11 @@
       "superseded_by": [],
       "related": [
         "REG-2560-04245445",
+        "ACT-2560-f764eeef",
         "CIR-2560-474fc8a5",
         "CIR-2562-047a8fa5",
         "CIR-2560-9ed92cc3",
+        "CIR-2563-40846d6c",
         "GUIDE-CONTRACT-INSPECTION-2569",
         "CIR-2560-f0cd2ffb"
       ],
@@ -10098,6 +10280,9 @@
       "superseded_by": [],
       "related": [
         "ACT-2560-f764eeef",
+        "CIR-2560-474fc8a5",
+        "CIR-2560-ef3321d1",
+        "CIR-2566-0e69abff",
         "GUIDE-CONTRACT-INSPECTION-2569"
       ],
       "ai_enriched": false,
@@ -10290,7 +10475,11 @@
       "amended_by": [],
       "supersedes": [],
       "superseded_by": [],
-      "related": [],
+      "related": [
+        "ACT-2560-f764eeef",
+        "CIR-2560-154f090e",
+        "CIR-2560-500b348f"
+      ],
       "ai_enriched": false,
       "ai_model": ""
     },
@@ -10341,8 +10530,10 @@
       "superseded_by": [],
       "related": [
         "REG-2560-04245445",
+        "ACT-2560-f764eeef",
         "CIR-2560-266b8012",
-        "CIR-2560-593e3f12"
+        "CIR-2560-593e3f12",
+        "CIR-2560-3bf10d56"
       ],
       "ai_enriched": false,
       "ai_model": ""
@@ -10552,21 +10743,32 @@
         "CIR-2569-1c38886d",
         "CIR-2569-57821ff4",
         "CIR-2569-4930c9a1",
+        "CIR-2569-37db7ba9",
         "MR-2568-a6241762",
         "CIR-2568-69a11f1d",
+        "CIR-2568-64ee47be",
+        "CIR-2568-e2c69f32",
         "CIR-2568-052de03f",
         "CIR-2568-0231868b",
         "REG-2567-b7661fee",
+        "CIR-2567-9a815606",
+        "CIR-2566-74c14331",
         "CIR-2566-fe76d3c9",
+        "CIR-2566-0c3c8ce9",
         "CIR-2566-0e69abff",
         "CIR-2565-d7b9d557",
+        "CIR-2565-201aa56e",
         "MR-2564-423fb4a0",
         "REG-2564-30b2077c",
+        "CIR-2564-e5c2719e",
         "CIR-2564-af99d306",
+        "CIR-2563-71dcd002",
         "CIR-2563-76afdd76",
         "CIR-2563-40846d6c",
         "CIR-2563-551f4e01",
+        "CIR-2563-f68f4f92",
         "CIR-2563-ce75a659",
+        "CIR-2563-2356b392",
         "CIR-2563-1be81304",
         "CIR-2563-396b9333",
         "GUIDE-ASSIGN-CLAIM-2562",
@@ -10574,38 +10776,73 @@
         "REG-2562-9361e1a3",
         "LAW-2562-cb7ae5f0",
         "CIR-2562-c3959e51",
+        "CIR-2562-047a8fa5",
+        "CIR-2562-037537ff",
         "LAW-2561-bbcada14",
         "MR-2560-e85d3ff9",
+        "CIR-2560-9927342b",
         "CIR-2560-cf3fbd19",
+        "CIR-2560-154f090e",
+        "CIR-2560-05a55599",
         "CIR-2560-e2fab5a5",
+        "CIR-2560-e6eb42de",
+        "CIR-2560-82b7e60f",
+        "CIR-2560-06aadca7",
+        "CIR-2560-6cfb6789",
+        "CIR-2560-266b8012",
         "CIR-2560-d89f6861",
         "CIR-2560-307eeddd",
+        "CIR-2560-45f6c0f9",
         "CIR-2560-43adea42",
+        "CIR-2560-bb6d0c14",
         "CIR-2560-833d3299",
+        "CIR-2560-5fb6a299",
+        "CIR-2560-4d9df0cf",
+        "CIR-2560-8809490c",
+        "CIR-2560-eec68adc",
+        "CIR-2560-bfc2161a",
         "CIR-2560-9e8191d6",
+        "CIR-2560-89d76459",
         "CIR-2560-a4eee901",
+        "CIR-2560-98e2bd58",
+        "CIR-2560-e55abee7",
+        "CIR-2560-614fb67f",
+        "CIR-2560-59082d4c",
+        "CIR-2560-da8b655a",
         "CIR-2560-b2a13f83",
+        "CIR-2560-d252d4bb",
         "CIR-2560-647d2347",
+        "CIR-2560-24efc51b",
+        "CIR-2560-21d05135",
         "CIR-2560-170edbf7",
         "CIR-2560-09718da3",
         "CIR-2560-05b1b94e",
         "CIR-2560-9356b935",
         "CIR-2560-bfb9a7f1",
+        "CIR-2560-7c06a5e4",
         "CIR-2560-ef3321d1",
         "CIR-2560-30fec475",
         "CIR-2560-474fc8a5",
         "CIR-2560-fe3f4076",
         "CIR-2560-bff55e28",
         "CIR-2560-20ddf489",
+        "CIR-2560-0dacfde9",
+        "CIR-2560-27f1550f",
+        "CIR-2560-55e14d40",
+        "CIR-2560-731a95cc",
         "CIR-2560-4db2991b",
         "CIR-2560-d940e300",
+        "CIR-2560-500b348f",
+        "CIR-2560-f577b56c",
         "CIR-2560-785995bd",
+        "CIR-2560-593e3f12",
         "LAW-2558-f3c390d1",
         "LAW-2549-e65da5a4",
         "LAW-2542-4d8a60b2",
         "LAW-2540-31170404",
         "LAW-2539-3ddbf706",
         "LAW-2539-9fe2014d",
+        "CIR-2535-b831d827",
         "LAW-2534-9c2fa598",
         "CIR-2569-163614f4",
         "MR-2568-0f14b3e2",
@@ -10670,9 +10907,13 @@
       "superseded_by": [],
       "related": [
         "REG-2560-04245445",
+        "ACT-2560-f764eeef",
         "CIR-2565-d7b9d557",
         "CIR-2566-0e69abff",
         "CIR-2560-a6c0a725",
+        "CIR-2560-474fc8a5",
+        "CIR-2560-bfb9a7f1",
+        "CIR-2560-eec68adc",
         "CIR-2564-34d1b9f5",
         "CIR-2560-b6b60092",
         "CIR-2535-10160ed3"
@@ -10781,6 +11022,7 @@
       "superseded_by": [],
       "related": [
         "REG-2560-04245445",
+        "ACT-2560-f764eeef",
         "CIR-2560-30fec475",
         "CIR-2522-e4aed613",
         "GUIDE-CONTRACT-INSPECTION-2569"
@@ -10888,6 +11130,7 @@
       "superseded_by": [],
       "related": [
         "ACT-2560-f764eeef",
+        "LAW-2539-9fe2014d",
         "CIR-2569-25e31f92",
         "GUIDE-PARCELS-MANAGE-2569",
         "GUIDE-CONTRACT-INSPECTION-2569",
@@ -10900,6 +11143,7 @@
         "CIR-2569-57821ff4",
         "CIR-2569-4930c9a1",
         "CIR-2569-37db7ba9",
+        "CIR-2568-64ee47be",
         "CIR-2568-bb6f4c74",
         "CIR-2568-e1a334c3",
         "CIR-2568-052de03f",
@@ -10911,6 +11155,7 @@
         "CIR-2564-e5c2719e",
         "CIR-2564-af99d306",
         "CIR-2563-3e6a6370",
+        "CIR-2563-07a49497",
         "CIR-2563-551f4e01",
         "LAW-2563-739a0353",
         "CIR-2563-2356b392",
@@ -10929,9 +11174,11 @@
         "CIR-2560-a6c0a725",
         "CIR-2560-e2fab5a5",
         "CIR-2560-e6eb42de",
+        "CIR-2560-3bf10d56",
         "CIR-2560-f65aa856",
         "CIR-2560-921feb8c",
         "CIR-2560-dbccf1d6",
+        "CIR-2560-6cfb6789",
         "CIR-2560-266b8012",
         "CIR-2560-d89f6861",
         "CIR-2560-175a472b",
@@ -10966,6 +11213,7 @@
         "CIR-2560-b2a13f83",
         "CIR-2560-d252d4bb",
         "CIR-2560-647d2347",
+        "CIR-2560-21d05135",
         "CIR-2560-170edbf7",
         "CIR-2560-09718da3",
         "CIR-2560-05b1b94e",
@@ -10983,6 +11231,7 @@
         "CIR-2560-e6ae7d23",
         "CIR-2560-4db2991b",
         "CIR-2560-d940e300",
+        "CIR-2560-f577b56c",
         "CIR-2560-785995bd",
         "CIR-2560-593e3f12",
         "LAW-2558-f3c390d1",
@@ -10990,8 +11239,8 @@
         "LAW-2542-4d8a60b2",
         "LAW-2540-31170404",
         "LAW-2539-3ddbf706",
-        "LAW-2539-9fe2014d",
         "CIR-2535-10160ed3",
+        "CIR-2535-b831d827",
         "CIR-2535-aa6e6cb3",
         "LAW-2534-9c2fa598",
         "LAW-2526-806a4795",
@@ -11104,6 +11353,7 @@
       "superseded_by": [],
       "related": [
         "REG-2560-04245445",
+        "ACT-2560-f764eeef",
         "CIR-2560-5fb6a299",
         "CIR-2560-05a55599",
         "CIR-2560-474fc8a5",
@@ -11253,6 +11503,7 @@
       "superseded_by": [],
       "related": [
         "REG-2560-04245445",
+        "ACT-2560-f764eeef",
         "CIR-2560-feb8607b",
         "CIR-2560-27f1550f",
         "CIR-2560-7c06a5e4",
@@ -11368,7 +11619,8 @@
         "ACT-2560-f764eeef",
         "CIR-2560-474fc8a5",
         "CIR-2562-047a8fa5",
-        "CIR-2560-8b4bdfa9"
+        "CIR-2560-8b4bdfa9",
+        "CIR-2563-1be81304"
       ],
       "ai_enriched": false,
       "ai_model": ""
@@ -11411,7 +11663,9 @@
       "amended_by": [],
       "supersedes": [],
       "superseded_by": [],
-      "related": [],
+      "related": [
+        "ACT-2560-f764eeef"
+      ],
       "ai_enriched": false,
       "ai_model": ""
     },
@@ -11454,6 +11708,9 @@
       "supersedes": [],
       "superseded_by": [],
       "related": [
+        "REG-2560-04245445",
+        "ACT-2560-f764eeef",
+        "CIR-2560-e6eb42de",
         "CIR-2568-69a11f1d",
         "CIR-2568-e2c69f32",
         "CIR-2563-1be81304",
@@ -11516,6 +11773,7 @@
         "CIR-2564-af99d306",
         "CIR-2569-25e599e9",
         "CIR-2560-081da21d",
+        "CIR-2563-1be81304",
         "CIR-2560-175a472b"
       ],
       "ai_enriched": false,
@@ -11570,6 +11828,8 @@
         "REG-2560-04245445",
         "MR-2561-c7b6239c",
         "ACT-2560-f764eeef",
+        "CIR-2560-785995bd",
+        "CIR-2560-474fc8a5",
         "LAW-2561-c7cc2ea2"
       ],
       "ai_enriched": false,
@@ -11628,7 +11888,8 @@
         "REG-2560-04245445",
         "ACT-2560-f764eeef",
         "CIR-2560-cf3fbd19",
-        "CIR-2563-551f4e01"
+        "CIR-2563-551f4e01",
+        "CIR-2560-474fc8a5"
       ],
       "ai_enriched": false,
       "ai_model": ""
@@ -11729,8 +11990,10 @@
         "ACT-2560-f764eeef",
         "CIR-2563-2356b392",
         "CIR-2560-eec68adc",
+        "CIR-2560-474fc8a5",
         "GUIDE-CONTRACT-INSPECTION-2569",
-        "CIR-2568-0231868b"
+        "CIR-2568-0231868b",
+        "CIR-2560-614fb67f"
       ],
       "ai_enriched": false,
       "ai_model": ""
@@ -11784,6 +12047,7 @@
       "related": [
         "CIR-2563-40c1b276",
         "REG-2560-04245445",
+        "ACT-2560-f764eeef",
         "CIR-2560-27f1550f",
         "CIR-2560-d252d4bb",
         "CIR-2560-feb8607b",
@@ -11847,7 +12111,16 @@
       "related": [
         "REG-2560-04245445",
         "ACT-2560-f764eeef",
+        "CIR-2560-474fc8a5",
+        "CIR-2566-0e69abff",
+        "CIR-2560-a4eee901",
+        "LAW-2468-0bacc244",
+        "LAW-2468-1b991d3c",
         "LAW-2468-3e087b6b",
+        "LAW-2468-7eb8f050",
+        "LAW-2468-a18fd9e9",
+        "LAW-2468-e380bdb7",
+        "LAW-2561-c7cc2ea2",
         "GUIDE-CONTRACT-INSPECTION-2569"
       ],
       "ai_enriched": false,
@@ -12037,23 +12310,48 @@
         "CIR-2560-647d2347",
         "CIR-2560-05a55599",
         "CIR-2560-785995bd",
-        "LAW-2561-c7cc2ea2",
-        "CIR-2568-3e10f320",
-        "CIR-2564-a4023515",
-        "CIR-2562-047a8fa5",
         "CIR-2560-e2fab5a5",
+        "CIR-2560-ef3321d1",
+        "LAW-2468-0bacc244",
+        "LAW-2468-1b991d3c",
+        "LAW-2468-3e087b6b",
+        "LAW-2468-7eb8f050",
+        "LAW-2468-a18fd9e9",
+        "LAW-2468-e380bdb7",
+        "LAW-2561-c7cc2ea2",
+        "CIR-2569-4930c9a1",
+        "CIR-2568-3e10f320",
+        "CIR-2566-0e69abff",
+        "CIR-2565-d7b9d557",
+        "CIR-2564-a4023515",
+        "CIR-2563-40846d6c",
+        "CIR-2563-551f4e01",
+        "CIR-2563-2356b392",
+        "CIR-2563-1be81304",
+        "CIR-2563-396b9333",
+        "CIR-2562-047a8fa5",
+        "CIR-2560-cf3fbd19",
+        "CIR-2560-a6c0a725",
         "CIR-2560-8b4bdfa9",
         "CIR-2560-792604aa",
         "CIR-2560-bb6d0c14",
         "CIR-2560-081da21d",
         "CIR-2560-5fb6a299",
+        "CIR-2560-eec68adc",
         "CIR-2560-bfc2161a",
         "CIR-2560-89d76459",
+        "CIR-2560-a4eee901",
         "CIR-2560-9ed92cc3",
         "CIR-2560-f0cd2ffb",
+        "CIR-2560-614fb67f",
         "CIR-2560-da8b655a",
+        "CIR-2560-09718da3",
+        "CIR-2560-05b1b94e",
+        "CIR-2560-bfb9a7f1",
         "CIR-2560-30fec475",
+        "CIR-2560-fe3f4076",
         "CIR-2560-20ddf489",
+        "CIR-2560-0dacfde9",
         "CIR-2560-55e14d40",
         "CIR-2560-d940e300"
       ],
@@ -12105,7 +12403,9 @@
       "supersedes": [],
       "superseded_by": [],
       "related": [
-        "ACT-2560-f764eeef"
+        "ACT-2560-f764eeef",
+        "CIR-2560-474fc8a5",
+        "CIR-2563-551f4e01"
       ],
       "ai_enriched": false,
       "ai_model": ""
@@ -12161,9 +12461,15 @@
         "CIR-2560-9927342b",
         "REG-2560-04245445",
         "ACT-2560-f764eeef",
+        "LAW-2468-0bacc244",
+        "LAW-2468-1b991d3c",
+        "LAW-2468-3e087b6b",
+        "LAW-2468-7eb8f050",
         "LAW-2468-a18fd9e9",
         "LAW-2468-e380bdb7",
-        "LAW-2561-bbcada14"
+        "LAW-2561-bbcada14",
+        "CIR-2563-07a49497",
+        "CIR-2560-3bf10d56"
       ],
       "ai_enriched": false,
       "ai_model": ""
@@ -12331,10 +12637,12 @@
       "superseded_by": [],
       "related": [
         "REG-2560-04245445",
+        "ACT-2560-f764eeef",
+        "CIR-2560-474fc8a5",
+        "CIR-2560-20ddf489",
         "LAW-2561-c7cc2ea2",
         "CIR-2560-25df62a9",
-        "CIR-2560-fa7b9802",
-        "CIR-2560-20ddf489"
+        "CIR-2560-fa7b9802"
       ],
       "ai_enriched": false,
       "ai_model": ""
@@ -12386,9 +12694,11 @@
       "superseded_by": [],
       "related": [
         "REG-2560-04245445",
+        "ACT-2560-f764eeef",
         "CIR-2569-f078e3c8",
         "CIR-2560-feb8607b",
         "CIR-2560-7c06a5e4",
+        "LAW-2539-3ddbf706",
         "GUIDE-PARCELS-MANAGE-2569",
         "CIR-2560-d252d4bb"
       ],
@@ -12447,6 +12757,7 @@
       "superseded_by": [],
       "related": [
         "REG-2560-04245445",
+        "ACT-2560-f764eeef",
         "CIR-2569-25e599e9",
         "CIR-2568-bb6f4c74",
         "CIR-2560-474fc8a5"
@@ -12557,6 +12868,7 @@
       "supersedes": [],
       "superseded_by": [],
       "related": [
+        "ACT-2560-f764eeef",
         "CIR-2563-3e6a6370"
       ],
       "ai_enriched": false,
@@ -12713,7 +13025,11 @@
       "amended_by": [],
       "supersedes": [],
       "superseded_by": [],
-      "related": [],
+      "related": [
+        "ACT-2560-f764eeef",
+        "CIR-2560-154f090e",
+        "CIR-2560-98e2bd58"
+      ],
       "ai_enriched": false,
       "ai_model": ""
     },
@@ -12734,19 +13050,22 @@
       "edition": null,
       "pages": 2,
       "source_url": "https://www.gprocurement.go.th/wps/wcm/connect/f577b56c-be3f-4403-8716-0290b258d295/%E0%B8%81%E0%B8%84+%28%E0%B8%81%E0%B8%A7%E0%B8%88%29+0405.2-%E0%B8%A7260.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-f577b56c-be3f-4403-8716-0290b258d295-mfiY5VC",
-      "summary_1line": "",
-      "key_points": [],
-      "practical_notes": [],
+      "summary_1line": "กวจ. กำหนดแนวทางปฏิบัติในการจัดหาผู้ให้บริการด้านสาธารณูปโภค (ไฟฟ้า ประปา โทรศัพท์ ไปรษณีย์ สื่อสารและโทรคมนาคม) โดยอ้างอิงนิยามพัสดุตามมาตรา 4 และหลักการจำแนกประเภทรายจ่ายตามงบประมาณ",
+      "key_points": [
+        "อ้างอิงนิยาม 'พัสดุ' และ 'สินค้า' ตามมาตรา 4 แห่ง พ.ร.บ. จัดซื้อจัดจ้างฯ พ.ศ. 2560 ควบคู่กับนิยาม 'ค่าสาธารณูปโภค' ตามหลักการจำแนกประเภทรายจ่ายตามงบประมาณของสำนักงบประมาณ",
+        "จำแนกรายการค่าสาธารณูปโภค 5 กลุ่มหลัก ได้แก่ ค่าไฟฟ้า ค่าประปา/น้ำบาดาล ค่าบริการโทรศัพท์ ค่าบริการไปรษณีย์ (รวมค่าธรรมเนียมโอนเงิน GFMIS) และค่าบริการสื่อสารและโทรคมนาคม (รวมอินเทอร์เน็ต/ดาวเทียม)",
+        "วางแนวทางปฏิบัติให้หน่วยงานของรัฐดำเนินการจัดหาผู้ให้บริการด้านสาธารณูปโภคได้อย่างถูกต้องตามกฎหมายจัดซื้อจัดจ้างและระเบียบงบประมาณ"
+      ],
+      "practical_notes": [
+        "เชื่อมโยงโดยตรงกับหมวด 1.2.4 ค่าสาธารณูปโภค ในหลักการจำแนกประเภทรายจ่ายตามงบประมาณ (LAW-2558-f3c390d1) เพื่อใช้แยกขอบเขตงานบริการสาธารณูปโภคออกจากการจัดซื้อจัดจ้างทั่วไป"
+      ],
       "amendment_details": [],
       "cancelled_reason": "",
       "override_applied": false,
       "override_reason": "",
       "stale_warnings": [],
       "topics": [
-        "วงเงินจัดซื้อจัดจ้าง",
-        "ราคากลางและงานก่อสร้าง",
-        "สัญญาและการบริหารสัญญา",
-        "ระบบ_e-GP_และวิธีการทางอิเล็กทรอนิกส์"
+        "วิธีเฉพาะเจาะจง"
       ],
       "cites_sections": [
         "มาตรา 4"
@@ -12757,9 +13076,13 @@
       "amended_by": [],
       "supersedes": [],
       "superseded_by": [],
-      "related": [],
-      "ai_enriched": false,
-      "ai_model": ""
+      "related": [
+        "ACT-2560-f764eeef",
+        "REG-2560-04245445",
+        "LAW-2558-f3c390d1"
+      ],
+      "ai_enriched": true,
+      "ai_model": "antigravity-direct"
     },
     "CIR-2560-785995bd": {
       "id": "CIR-2560-785995bd",
@@ -12823,6 +13146,8 @@
         "CIR-2560-474fc8a5",
         "CIR-2560-bb6d0c14",
         "CIR-2560-bfc2161a",
+        "CIR-2560-09718da3",
+        "CIR-2560-e2fab5a5",
         "CIR-2569-25e599e9",
         "CIR-2568-bb6f4c74",
         "CIR-2568-0231868b",
@@ -12878,8 +13203,10 @@
       "superseded_by": [],
       "related": [
         "REG-2560-04245445",
+        "ACT-2560-f764eeef",
         "CIR-2560-e55abee7",
-        "CIR-2560-266b8012"
+        "CIR-2560-266b8012",
+        "CIR-2563-07a49497"
       ],
       "ai_enriched": false,
       "ai_model": ""
@@ -12940,7 +13267,9 @@
         "LAW-2561-bbcada14",
         "LAW-2562-09aa22e9",
         "LAW-2562-cb7ae5f0",
-        "GUIDE-PARCELS-MANAGE-2569"
+        "GUIDE-PARCELS-MANAGE-2569",
+        "LAW-2534-9c2fa598",
+        "CIR-2560-f577b56c"
       ],
       "ai_enriched": true,
       "ai_model": "antigravity-direct"
@@ -12994,7 +13323,8 @@
       "superseded_by": [],
       "related": [
         "LAW-2552-253c38e1",
-        "LAW-2562-09aa22e9"
+        "LAW-2562-09aa22e9",
+        "LAW-2561-c7cc2ea2"
       ],
       "ai_enriched": true,
       "ai_model": "antigravity-direct"
@@ -13048,6 +13378,7 @@
       "superseded_by": [],
       "related": [
         "LAW-2562-09aa22e9",
+        "LAW-2561-c7cc2ea2",
         "LAW-2555-e82e1857"
       ],
       "ai_enriched": true,
@@ -13090,7 +13421,9 @@
       "amended_by": [],
       "supersedes": [],
       "superseded_by": [],
-      "related": [],
+      "related": [
+        "LAW-2549-e65da5a4"
+      ],
       "ai_enriched": false,
       "ai_model": ""
     },
@@ -13143,7 +13476,10 @@
       "related": [
         "ACT-2560-f764eeef",
         "REG-2560-04245445",
-        "LAW-2562-09aa22e9"
+        "LAW-2562-09aa22e9",
+        "LAW-2561-c7cc2ea2",
+        "CIR-2561-ba660ab0",
+        "CIR-2549-79c0e049"
       ],
       "ai_enriched": true,
       "ai_model": "antigravity-direct"
@@ -13353,8 +13689,15 @@
       "related": [
         "ACT-2560-f764eeef",
         "REG-2560-04245445",
+        "LAW-2468-0bacc244",
+        "LAW-2468-1b991d3c",
+        "LAW-2468-3e087b6b",
+        "LAW-2468-7eb8f050",
+        "LAW-2468-a18fd9e9",
+        "LAW-2468-e380bdb7",
         "GUIDE-PARCELS-MANAGE-2569",
-        "LAW-2562-09aa22e9"
+        "LAW-2562-09aa22e9",
+        "CIR-2560-27f1550f"
       ],
       "ai_enriched": true,
       "ai_model": "antigravity-direct"
@@ -13409,6 +13752,7 @@
       "related": [
         "ACT-2560-f764eeef",
         "REG-2560-04245445",
+        "LAW-2468-1b991d3c",
         "GUIDE-COMMITTEES-RULES-2569"
       ],
       "ai_enriched": true,
@@ -13485,14 +13829,55 @@
       "edition": null,
       "pages": 1,
       "source_url": "https://www.gprocurement.go.th/wps/wcm/connect/b831d827-5fa5-4381-8801-596db697d226/mof%28DPMG%2904052_c360_15092560.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-b831d827-5fa5-4381-8801-596db697d226-l-VyfG0",
-      "summary_1line": "",
-      "key_points": [],
-      "practical_notes": [],
+      "summary_1line": "กวจ. ซักซ้อมความเข้าใจมาตรการช่วยเหลือ ฟื้นฟู และพัฒนาเศรษฐกิจในเขตพัฒนาพิเศษเฉพาะกิจ (จังหวัดชายแดนภาคใต้) ให้จัดซื้อจัดจ้างโดยวิธีเฉพาะเจาะจงตามมาตรา 56 ภายใต้มติ ครม. ควบคู่ พ.ร.บ. 2560",
+      "key_points": [
+        "ซักซ้อมแนวทางปฏิบัติในพื้นที่จังหวัดชายแดนภาคใต้ (ยะลา ปัตตานี นราธิวาส สตูล และ 4 อำเภอของสงขลา) ตามมติ ครม. เพื่อให้สอดคล้องกับ พ.ร.บ. จัดซื้อจัดจ้างฯ พ.ศ. 2560",
+        "เชื่อมโยงหลักการเดิมของมาตรการวิธีพิเศษ (วงเงินจัดซื้อไม่เกิน 15 ล้านบาท / จัดจ้างไม่เกิน 30 ล้านบาท) เข้าสู่กรอบการจัดหาโดยวิธีเฉพาะเจาะจงตามมาตรา 56 แห่ง พ.ร.บ. 2560",
+        "ให้อำนาจหัวหน้าส่วนราชการหรือผู้ว่าราชการจังหวัดพิจารณาตามความเหมาะสมและประโยชน์ต่อทางราชการในพื้นที่เขตพัฒนาพิเศษเฉพาะกิจ"
+      ],
+      "practical_notes": [
+        "ใช้เป็นแนวทางสำหรับหน่วยงานของรัฐในพื้นที่เขตพัฒนาพิเศษเฉพาะกิจจังหวัดชายแดนภาคใต้ โดยต้องตรวจสอบระยะเวลาขยายมาตรการตามมติ ครม. ควบคู่กันด้วย"
+      ],
       "amendment_details": [],
       "cancelled_reason": "",
       "override_applied": false,
       "override_reason": "",
       "stale_warnings": [
+        {
+          "law_id": "MR-2561-c7b6239c",
+          "law_title": "กฎกระทรวง กำหนดกรณีการจัดซื้อจัดจ้างพัสดุโดยวิธีเฉพาะเจาะจง พ.ศ. 2561",
+          "changer_id": "MR-2561-234b4d8e",
+          "changer_title": "กฎกระทรวง กำหนดกรณีการจัดซื้อจัดจ้างพัสดุโดยวิธีเฉพาะเจาะจง (ฉบับที่ 2) พ.ศ. 2561",
+          "reason": "อ้างอิงกฎหมายแม่บทที่มีการแก้ไขเพิ่มเติมภายหลังในหัวข้อเดียวกัน"
+        },
+        {
+          "law_id": "MR-2561-c7b6239c",
+          "law_title": "กฎกระทรวง กำหนดกรณีการจัดซื้อจัดจ้างพัสดุโดยวิธีเฉพาะเจาะจง พ.ศ. 2561",
+          "changer_id": "MR-2564-423fb4a0",
+          "changer_title": "กฎกระทรวงกำหนดกรณีการจัดซื้อจัดจ้างพัสดุโดยวิธีเฉพาะเจาะจง (ฉบับที่ 3) พ.ศ. 2564",
+          "reason": "อ้างอิงกฎหมายแม่บทที่มีการแก้ไขเพิ่มเติมภายหลังในหัวข้อเดียวกัน"
+        },
+        {
+          "law_id": "MR-2561-c7b6239c",
+          "law_title": "กฎกระทรวง กำหนดกรณีการจัดซื้อจัดจ้างพัสดุโดยวิธีเฉพาะเจาะจง พ.ศ. 2561",
+          "changer_id": "MR-2567-e0532186",
+          "changer_title": "กฎกระทรวงกำหนดกรณีการจัดซื้อจัดจ้างพัสดุโดยวิธีเฉพาะเจาะจง (ฉบับที่ 4) พ.ศ. 2567",
+          "reason": "อ้างอิงกฎหมายแม่บทที่มีการแก้ไขเพิ่มเติมภายหลังในหัวข้อเดียวกัน"
+        },
+        {
+          "law_id": "MR-2561-c7b6239c",
+          "law_title": "กฎกระทรวง กำหนดกรณีการจัดซื้อจัดจ้างพัสดุโดยวิธีเฉพาะเจาะจง พ.ศ. 2561",
+          "changer_id": "MR-2567-32393af7",
+          "changer_title": "กฎกระทรวงกำหนดกรณีการจัดซื้อจัดจ้างพัสดุโดยวิธีเฉพาะเจาะจง (ฉบับที่ 5) พ.ศ. 2567",
+          "reason": "อ้างอิงกฎหมายแม่บทที่มีการแก้ไขเพิ่มเติมภายหลังในหัวข้อเดียวกัน"
+        },
+        {
+          "law_id": "MR-2561-c7b6239c",
+          "law_title": "กฎกระทรวง กำหนดกรณีการจัดซื้อจัดจ้างพัสดุโดยวิธีเฉพาะเจาะจง พ.ศ. 2561",
+          "changer_id": "MR-2568-0f14b3e2",
+          "changer_title": "กฎกระทรวงกำหนดกรณีการจัดซื้อจัดจ้างพัสดุโดยวิธ๊เฉพาะเจาะจง (ฉบับที่ 6) พ.ศ. 2568",
+          "reason": "อ้างอิงกฎหมายแม่บทที่มีการแก้ไขเพิ่มเติมภายหลังในหัวข้อเดียวกัน"
+        },
         {
           "law_id": "MR-2560-876c8a8a",
           "law_title": "กฎกระทรวงกำหนดวงเงินการจัดซื้อจัดจ้างพัสดุโดยวิธีเฉพาะเจาะจง วงเงินการจัดซื้อจัดจ้างที่ไม่ทำข้อตกลงเป็นหนังสือ และวงเงินการจัดซื้อจัดจ้างในการแต่งตั้งผู้ตรวจรับพัสดุ พ.ศ. 2560",
@@ -13502,9 +13887,8 @@
         }
       ],
       "topics": [
-        "วิธีคัดเลือกและเชิญชวนทั่วไป",
-        "วงเงินจัดซื้อจัดจ้าง",
-        "วิธีเฉพาะเจาะจง"
+        "วิธีเฉพาะเจาะจง",
+        "วงเงินจัดซื้อจัดจ้าง"
       ],
       "cites_sections": [
         "มาตรา 56"
@@ -13515,9 +13899,13 @@
       "amended_by": [],
       "supersedes": [],
       "superseded_by": [],
-      "related": [],
-      "ai_enriched": false,
-      "ai_model": ""
+      "related": [
+        "ACT-2560-f764eeef",
+        "REG-2560-04245445",
+        "MR-2561-c7b6239c"
+      ],
+      "ai_enriched": true,
+      "ai_model": "antigravity-direct"
     },
     "CIR-2535-aa6e6cb3": {
       "id": "CIR-2535-aa6e6cb3",
@@ -13564,6 +13952,7 @@
       "superseded_by": [],
       "related": [
         "REG-2560-04245445",
+        "CIR-2564-34d1b9f5",
         "LAW-2468-0bacc244",
         "LAW-2468-1b991d3c",
         "LAW-2468-3e087b6b",
@@ -13622,6 +14011,7 @@
         "REG-2560-04245445",
         "LAW-2564-c463cb60",
         "LAW-2560-beec6897",
+        "LAW-2558-f3c390d1",
         "LAW-2548-08ae38be",
         "LAW-2526-806a4795"
       ],
@@ -13853,11 +14243,18 @@
         "REG-2560-04245445",
         "GUIDE-PARCELS-MANAGE-2569",
         "GUIDE-CONTRACT-INSPECTION-2569",
+        "GUIDE-COMMITTEES-RULES-2569",
+        "CIR-2568-64ee47be",
         "CIR-2563-551f4e01",
         "GUIDE-ASSIGN-CLAIM-2562",
+        "CIR-2562-c3959e51",
         "CIR-2560-5fb6a299",
         "CIR-2560-eec68adc",
         "CIR-2560-9ed92cc3",
+        "CIR-2560-ef3321d1",
+        "CIR-2560-474fc8a5",
+        "CIR-2560-bff55e28",
+        "LAW-2539-3ddbf706",
         "CIR-2535-aa6e6cb3"
       ],
       "ai_enriched": true,
@@ -13918,10 +14315,17 @@
         "REG-2560-04245445",
         "GUIDE-PARCELS-MANAGE-2569",
         "GUIDE-CONTRACT-INSPECTION-2569",
+        "GUIDE-COMMITTEES-RULES-2569",
+        "CIR-2563-551f4e01",
         "GUIDE-ASSIGN-CLAIM-2562",
+        "CIR-2562-c3959e51",
         "CIR-2560-5fb6a299",
+        "CIR-2560-eec68adc",
         "CIR-2560-9ed92cc3",
         "CIR-2560-ef3321d1",
+        "CIR-2560-474fc8a5",
+        "CIR-2560-bff55e28",
+        "LAW-2539-3ddbf706",
         "CIR-2535-aa6e6cb3"
       ],
       "ai_enriched": true,
@@ -13984,11 +14388,18 @@
         "ACT-2560-f764eeef",
         "REG-2560-04245445",
         "GUIDE-PARCELS-MANAGE-2569",
+        "GUIDE-CONTRACT-INSPECTION-2569",
+        "GUIDE-COMMITTEES-RULES-2569",
+        "CIR-2563-551f4e01",
         "GUIDE-ASSIGN-CLAIM-2562",
         "CIR-2562-c3959e51",
         "CIR-2560-5fb6a299",
+        "CIR-2560-eec68adc",
         "CIR-2560-9ed92cc3",
+        "CIR-2560-ef3321d1",
+        "CIR-2560-474fc8a5",
         "CIR-2560-bff55e28",
+        "LAW-2539-3ddbf706",
         "CIR-2535-aa6e6cb3"
       ],
       "ai_enriched": true,
@@ -14047,10 +14458,20 @@
         "ACT-2560-f764eeef",
         "REG-2560-04245445",
         "GUIDE-PARCELS-MANAGE-2569",
+        "GUIDE-CONTRACT-INSPECTION-2569",
         "GUIDE-COMMITTEES-RULES-2569",
+        "CIR-2563-551f4e01",
         "GUIDE-ASSIGN-CLAIM-2562",
+        "CIR-2562-c3959e51",
+        "CIR-2560-3bf10d56",
         "CIR-2560-5fb6a299",
+        "CIR-2560-eec68adc",
         "CIR-2560-9ed92cc3",
+        "CIR-2560-ef3321d1",
+        "CIR-2560-474fc8a5",
+        "CIR-2560-bff55e28",
+        "LAW-2539-3ddbf706",
+        "LAW-2539-9fe2014d",
         "CIR-2535-aa6e6cb3"
       ],
       "ai_enriched": true,
@@ -14108,9 +14529,18 @@
         "ACT-2560-f764eeef",
         "REG-2560-04245445",
         "GUIDE-PARCELS-MANAGE-2569",
+        "GUIDE-CONTRACT-INSPECTION-2569",
+        "GUIDE-COMMITTEES-RULES-2569",
+        "CIR-2563-551f4e01",
         "GUIDE-ASSIGN-CLAIM-2562",
+        "CIR-2562-c3959e51",
         "CIR-2560-5fb6a299",
+        "CIR-2560-eec68adc",
         "CIR-2560-9ed92cc3",
+        "CIR-2560-ef3321d1",
+        "CIR-2560-474fc8a5",
+        "CIR-2560-bff55e28",
+        "LAW-2539-3ddbf706",
         "CIR-2535-aa6e6cb3"
       ],
       "ai_enriched": true,
@@ -14167,11 +14597,19 @@
         "ACT-2560-f764eeef",
         "REG-2560-04245445",
         "GUIDE-PARCELS-MANAGE-2569",
+        "GUIDE-CONTRACT-INSPECTION-2569",
+        "GUIDE-COMMITTEES-RULES-2569",
+        "CIR-2563-551f4e01",
         "GUIDE-ASSIGN-CLAIM-2562",
+        "CIR-2562-c3959e51",
         "CIR-2560-5fb6a299",
+        "CIR-2560-eec68adc",
         "CIR-2560-9ed92cc3",
         "CIR-2560-7c06a5e4",
+        "CIR-2560-ef3321d1",
+        "CIR-2560-474fc8a5",
         "CIR-2560-bff55e28",
+        "LAW-2539-3ddbf706",
         "CIR-2535-aa6e6cb3"
       ],
       "ai_enriched": true,
