@@ -1,17 +1,17 @@
 {
   "version": 2,
-  "built_at": "2026-12-25T03:34:01+00:00",
+  "built_at": "2026-12-25T03:37:16+00:00",
   "meta": {
-    "total_neurons": 235,
+    "total_neurons": 234,
     "ai_enriched_count": 74,
-    "total_synapses": 3885,
+    "total_synapses": 3835,
     "topic_hubs_count": 18,
     "section_hubs_count": 153,
     "year_hubs_count": 24,
     "needs_review_count": 5,
     "override_count": 1,
     "status_counts": {
-      "active": 182,
+      "active": 181,
       "amended": 12,
       "superseded": 3,
       "cancelled": 38
@@ -20,7 +20,7 @@
       "หนังสือเวียน": 171,
       "กฎกระทรวง": 30,
       "บทวิเคราะห์และคู่มือ": 5,
-      "ระเบียบ": 6,
+      "ระเบียบ": 5,
       "กฎหมายที่เกี่ยวข้อง": 21,
       "พ.ร.บ.": 2
     }
@@ -645,8 +645,7 @@
           "CIR-2560-fec01355",
           "LAW-2560-beec6897",
           "CIR-2549-79c0e049",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": [
           "CIR-2563-02733ac5",
@@ -738,8 +737,7 @@
           "MR-2560-fd4dbd64",
           "MR-2560-4c716756",
           "MR-2560-7da89597",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": [
           "MR-2560-876c8a8a",
@@ -797,8 +795,7 @@
           "CIR-2560-09718da3",
           "CIR-2560-474fc8a5",
           "CIR-2560-785995bd",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -807,8 +804,7 @@
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
           "CIR-2560-20ddf489",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -832,8 +828,7 @@
         "active": [
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -976,8 +971,7 @@
           "CIR-2560-d89f6861",
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1112,8 +1106,7 @@
           "CIR-2560-d940e300",
           "CIR-2560-593e3f12",
           "CIR-2505-78467b9e",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": [
           "CIR-2569-163614f4",
@@ -1222,8 +1215,7 @@
         "active": [
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1256,8 +1248,7 @@
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
           "CIR-2560-d252d4bb",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1380,8 +1371,7 @@
           "MR-2561-7db31401",
           "MR-2561-d82c2984",
           "MR-2560-4c716756",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": [
           "MR-2560-876c8a8a"
@@ -1391,8 +1381,7 @@
         "active": [
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1400,8 +1389,7 @@
         "active": [
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1409,8 +1397,7 @@
         "active": [
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1418,8 +1405,7 @@
         "active": [
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1427,8 +1413,7 @@
         "active": [
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1436,8 +1421,7 @@
         "active": [
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1474,8 +1458,7 @@
           "CIR-2560-d940e300",
           "MR-2561-d82c2984",
           "MR-2560-4c716756",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1488,8 +1471,7 @@
           "CIR-2560-20ddf489",
           "CIR-2560-0dacfde9",
           "CIR-2560-785995bd",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": [
           "CIR-2567-244cba03",
@@ -1502,8 +1484,7 @@
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
           "CIR-2560-21d05135",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1513,8 +1494,7 @@
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
           "CIR-2560-474fc8a5",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1535,8 +1515,7 @@
           "CIR-2560-474fc8a5",
           "MR-2561-d82c2984",
           "MR-2560-4c716756",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": [
           "MR-2560-876c8a8a"
@@ -1546,8 +1525,7 @@
         "active": [
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1555,8 +1533,7 @@
         "active": [
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1573,8 +1550,7 @@
         "active": [
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1596,8 +1572,7 @@
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
           "CIR-2560-647d2347",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1605,8 +1580,7 @@
         "active": [
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1617,8 +1591,7 @@
           "REG-2560-04245445",
           "CIR-2560-647d2347",
           "CIR-2560-474fc8a5",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1640,8 +1613,7 @@
         "active": [
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1650,8 +1622,7 @@
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
           "CIR-2560-474fc8a5",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": [
           "MR-2560-876c8a8a"
@@ -1668,8 +1639,7 @@
         "active": [
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1677,8 +1647,7 @@
         "active": [
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1686,8 +1655,7 @@
         "active": [
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1703,8 +1671,7 @@
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
           "CIR-2560-05b1b94e",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1712,8 +1679,7 @@
         "active": [
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1723,8 +1689,7 @@
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
           "MR-2560-fd4dbd64",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": [
           "MR-2560-ace11d1c"
@@ -1734,8 +1699,7 @@
         "active": [
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1744,8 +1708,7 @@
           "REG-2564-30b2077c",
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1781,8 +1744,7 @@
           "REG-2560-04245445",
           "CIR-2560-647d2347",
           "CIR-2560-474fc8a5",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": [
           "MR-2560-876c8a8a"
@@ -1798,8 +1760,7 @@
           "REG-2560-04245445",
           "CIR-2560-647d2347",
           "CIR-2560-474fc8a5",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1814,8 +1775,7 @@
         "active": [
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1826,8 +1786,7 @@
           "CIR-2566-0e69abff",
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": [
           "MR-2560-876c8a8a"
@@ -1837,8 +1796,7 @@
         "active": [
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1855,8 +1813,7 @@
           "CIR-2560-647d2347",
           "CIR-2560-bfb9a7f1",
           "CIR-2560-474fc8a5",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1876,8 +1833,7 @@
           "CIR-2560-647d2347",
           "CIR-2560-ef3321d1",
           "CIR-2560-474fc8a5",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1893,8 +1849,7 @@
           "REG-2564-30b2077c",
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1912,8 +1867,7 @@
           "CIR-2560-474fc8a5",
           "MR-2560-3d313a56",
           "MR-2560-3c1ec767",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1931,8 +1885,7 @@
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
           "MR-2560-3c1ec767",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1952,8 +1905,7 @@
           "CIR-2560-474fc8a5",
           "CIR-2560-fe3f4076",
           "MR-2560-3d313a56",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1962,8 +1914,7 @@
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
           "CIR-2560-b2a13f83",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -1985,8 +1936,7 @@
         "active": [
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": []
       },
@@ -2530,8 +2480,7 @@
           "MR-2560-fd4dbd64",
           "MR-2560-4c716756",
           "MR-2560-7da89597",
-          "ACT-2560-cb6ae8e9",
-          "REG-2560-eda28405"
+          "ACT-2560-cb6ae8e9"
         ],
         "inactive": [
           "MR-2560-876c8a8a",
@@ -3088,8 +3037,7 @@
       "CIR-2535-aa6e6cb3",
       "CIR-2522-e4aed613",
       "CIR-2505-78467b9e",
-      "ACT-2560-cb6ae8e9",
-      "REG-2560-eda28405"
+      "ACT-2560-cb6ae8e9"
     ]
   },
   "nodes": {
@@ -14815,95 +14763,6 @@
       "related": [
         "ACT-2560-f764eeef"
       ],
-      "ai_enriched": false,
-      "ai_model": ""
-    },
-    "REG-2560-eda28405": {
-      "id": "REG-2560-eda28405",
-      "uuid": "eda28405-bf05-4684-91db-3daa2c859b2f",
-      "note_name": "Regulation of the Ministry of Finance On Public Procurement and Supplies Administration B.E. 2560 (A.D. 2017)",
-      "title": "Regulation of the Ministry of Finance On Public Procurement and Supplies Administration B.E. 2560 (A.D. 2017)",
-      "vault_path": "01_เอกสาร/ระเบียบ/Regulation of the Ministry of Finance On Public Procurement and Supplies Administration B.E. 2560 (A.D. 2017).md",
-      "category": "ระเบียบ",
-      "doc_type": "ระเบียบ",
-      "lang": "en",
-      "status": "active",
-      "doc_no": "",
-      "doc_date": "2017-08-23",
-      "effective_date": "",
-      "year_be": 2560,
-      "edition": null,
-      "pages": 73,
-      "source_url": "https://www.gprocurement.go.th/wps/wcm/connect/eda28405-bf05-4684-91db-3daa2c859b2f/1_Regulation+of+the+Ministry+of+Finance_on+Public+Procurement+and+Supplies+Administration+%281%29.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-eda28405-bf05-4684-91db-3daa2c859b2f-mvEFIoZ",
-      "summary_1line": "",
-      "key_points": [],
-      "practical_notes": [],
-      "amendment_details": [],
-      "cancelled_reason": "",
-      "override_applied": false,
-      "override_reason": "",
-      "stale_warnings": [],
-      "topics": [
-        "แนวทางปฏิบัติและข้อหารือทั่วไป"
-      ],
-      "cites_sections": [
-        "มาตรา 5",
-        "มาตรา 11",
-        "มาตรา 12",
-        "มาตรา 15",
-        "มาตรา 25",
-        "มาตรา 29",
-        "มาตรา 43",
-        "มาตรา 47",
-        "มาตรา 56",
-        "มาตรา 57",
-        "มาตรา 58",
-        "มาตรา 59",
-        "มาตรา 60",
-        "มาตรา 61",
-        "มาตรา 62",
-        "มาตรา 65",
-        "มาตรา 66",
-        "มาตรา 67",
-        "มาตรา 68",
-        "มาตรา 70",
-        "มาตรา 71",
-        "มาตรา 72",
-        "มาตรา 74",
-        "มาตรา 76",
-        "มาตรา 77",
-        "มาตรา 78",
-        "มาตรา 81",
-        "มาตรา 82",
-        "มาตรา 84",
-        "มาตรา 85",
-        "มาตรา 86",
-        "มาตรา 88",
-        "มาตรา 89",
-        "มาตรา 90",
-        "มาตรา 91",
-        "มาตรา 92",
-        "มาตรา 96",
-        "มาตรา 97",
-        "มาตรา 99",
-        "มาตรา 100",
-        "มาตรา 101",
-        "มาตรา 102",
-        "มาตรา 103",
-        "มาตรา 105",
-        "มาตรา 106",
-        "มาตรา 108",
-        "มาตรา 109",
-        "มาตรา 110",
-        "มาตรา 113"
-      ],
-      "cites_clauses": [],
-      "cites_circulars": [],
-      "amends": [],
-      "amended_by": [],
-      "supersedes": [],
-      "superseded_by": [],
-      "related": [],
       "ai_enriched": false,
       "ai_model": ""
     },
