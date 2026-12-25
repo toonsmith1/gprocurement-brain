@@ -1,28 +1,28 @@
 {
   "version": 2,
-  "built_at": "2026-12-25T03:37:16+00:00",
+  "built_at": "2026-12-25T03:40:50+00:00",
   "meta": {
-    "total_neurons": 234,
-    "ai_enriched_count": 74,
-    "total_synapses": 3835,
+    "total_neurons": 226,
+    "ai_enriched_count": 67,
+    "total_synapses": 3612,
     "topic_hubs_count": 18,
     "section_hubs_count": 153,
     "year_hubs_count": 24,
     "needs_review_count": 5,
     "override_count": 1,
     "status_counts": {
-      "active": 181,
-      "amended": 12,
+      "active": 174,
+      "amended": 11,
       "superseded": 3,
       "cancelled": 38
     },
     "type_counts": {
       "หนังสือเวียน": 171,
-      "กฎกระทรวง": 30,
+      "กฎกระทรวง": 23,
       "บทวิเคราะห์และคู่มือ": 5,
       "ระเบียบ": 5,
       "กฎหมายที่เกี่ยวข้อง": 21,
-      "พ.ร.บ.": 2
+      "พ.ร.บ.": 1
     }
   },
   "hubs": {
@@ -252,8 +252,7 @@
           "LAW-2555-e82e1857",
           "LAW-2552-253c38e1",
           "LAW-2549-e65da5a4",
-          "CIR-2535-b831d827",
-          "MR-2561-7db31401"
+          "CIR-2535-b831d827"
         ],
         "inactive": [
           "MR-2560-876c8a8a",
@@ -312,8 +311,7 @@
           "CIR-2560-d940e300",
           "CIR-2560-f577b56c",
           "CIR-2560-593e3f12",
-          "LAW-2468-0bacc244",
-          "MR-2560-fd4dbd64"
+          "LAW-2468-0bacc244"
         ],
         "inactive": [
           "MR-2560-ace11d1c",
@@ -363,9 +361,7 @@
           "CIR-2560-731a95cc",
           "CIR-2560-785995bd",
           "CIR-2560-593e3f12",
-          "CIR-2535-b831d827",
-          "MR-2561-d82c2984",
-          "MR-2560-4c716756"
+          "CIR-2535-b831d827"
         ],
         "inactive": [
           "CIR-2569-163614f4",
@@ -417,10 +413,7 @@
           "CIR-2560-731a95cc",
           "CIR-2560-785995bd",
           "CIR-2535-b831d827",
-          "CIR-2522-e4aed613",
-          "MR-2561-7db31401",
-          "MR-2561-d82c2984",
-          "MR-2560-4c716756"
+          "CIR-2522-e4aed613"
         ],
         "inactive": [
           "MR-2560-876c8a8a",
@@ -457,53 +450,6 @@
           "MR-2560-876c8a8a"
         ]
       },
-      "พัสดุที่รัฐต้องการส่งเสริมหรือสนับสนุน": {
-        "active": [
-          "CIR-2593-8f91b939",
-          "MR-2566-cc8d4abd",
-          "CIR-2566-0c3c8ce9",
-          "MR-2564-d15ba78a",
-          "MR-2563-fea11f2b",
-          "MR-2563-2ed2d1bb",
-          "CIR-2563-f68f4f92",
-          "CIR-2563-ce75a659",
-          "CIR-2563-396b9333",
-          "MR-2561-c7b6239c",
-          "CIR-2560-06aadca7",
-          "CIR-2560-bb6d0c14",
-          "CIR-2560-e6ae7d23",
-          "CIR-2560-731a95cc",
-          "MR-2561-7db31401",
-          "MR-2561-d82c2984",
-          "MR-2560-4c716756"
-        ],
-        "inactive": [
-          "CIR-2563-21af55a3",
-          "MR-2561-c27ba3a5",
-          "MR-2560-acbdfb43"
-        ]
-      },
-      "การขึ้นทะเบียนผู้ประกอบการ": {
-        "active": [
-          "MR-2569-26042fa2",
-          "CIR-2569-25e31f92",
-          "GUIDE-SUB-CONTRACT-2569",
-          "REG-2569-2498d07c",
-          "CIR-2569-4930c9a1",
-          "CIR-2566-74c14331",
-          "MR-2564-d15ba78a",
-          "CIR-2563-71dcd002",
-          "CIR-2563-76afdd76",
-          "MR-2561-c7b6239c",
-          "MR-2560-adbbb1f2",
-          "MR-2560-e85d3ff9",
-          "CIR-2560-9e8191d6",
-          "LAW-2468-1b991d3c",
-          "MR-2560-3d313a56",
-          "MR-2560-3c1ec767"
-        ],
-        "inactive": []
-      },
       "การทิ้งงาน": {
         "active": [
           "MR-2569-5fa2c834",
@@ -526,6 +472,25 @@
         "inactive": [
           "CIR-0000-597d1276"
         ]
+      },
+      "การขึ้นทะเบียนผู้ประกอบการ": {
+        "active": [
+          "MR-2569-26042fa2",
+          "CIR-2569-25e31f92",
+          "GUIDE-SUB-CONTRACT-2569",
+          "REG-2569-2498d07c",
+          "CIR-2569-4930c9a1",
+          "CIR-2566-74c14331",
+          "MR-2564-d15ba78a",
+          "CIR-2563-71dcd002",
+          "CIR-2563-76afdd76",
+          "MR-2561-c7b6239c",
+          "MR-2560-adbbb1f2",
+          "MR-2560-e85d3ff9",
+          "CIR-2560-9e8191d6",
+          "LAW-2468-1b991d3c"
+        ],
+        "inactive": []
       },
       "การอุทธรณ์และร้องเรียน": {
         "active": [
@@ -551,6 +516,29 @@
           "CIR-0000-eb855390"
         ]
       },
+      "พัสดุที่รัฐต้องการส่งเสริมหรือสนับสนุน": {
+        "active": [
+          "CIR-2593-8f91b939",
+          "MR-2566-cc8d4abd",
+          "CIR-2566-0c3c8ce9",
+          "MR-2564-d15ba78a",
+          "MR-2563-fea11f2b",
+          "MR-2563-2ed2d1bb",
+          "CIR-2563-f68f4f92",
+          "CIR-2563-ce75a659",
+          "CIR-2563-396b9333",
+          "MR-2561-c7b6239c",
+          "CIR-2560-06aadca7",
+          "CIR-2560-bb6d0c14",
+          "CIR-2560-e6ae7d23",
+          "CIR-2560-731a95cc"
+        ],
+        "inactive": [
+          "CIR-2563-21af55a3",
+          "MR-2561-c27ba3a5",
+          "MR-2560-acbdfb43"
+        ]
+      },
       "งานจ้างออกแบบและควบคุมงานก่อสร้าง": {
         "active": [
           "CIR-2568-3e10f320",
@@ -562,29 +550,13 @@
           "CIR-2560-e55abee7",
           "CIR-2560-05b1b94e",
           "CIR-2560-d940e300",
-          "CIR-2560-593e3f12",
-          "MR-2560-fd4dbd64"
+          "CIR-2560-593e3f12"
         ],
         "inactive": [
           "MR-2560-ace11d1c",
           "CIR-2565-56a43734",
           "CIR-2563-40c1b276"
         ]
-      },
-      "หน่วยงานของรัฐและขอบเขตบังคับใช้": {
-        "active": [
-          "MR-2568-a6241762",
-          "REG-2567-b7661fee",
-          "REG-2562-9361e1a3",
-          "MR-2561-c7b6239c",
-          "LAW-2561-c7cc2ea2",
-          "MR-2560-bec6a911",
-          "ACT-2560-f764eeef",
-          "LAW-2534-9c2fa598",
-          "MR-2561-7db31401",
-          "MR-2560-7da89597"
-        ],
-        "inactive": []
       },
       "การเช่าและการแลกเปลี่ยนพัสดุ": {
         "active": [
@@ -600,6 +572,19 @@
         "inactive": [
           "CIR-0000-5c04a7ba"
         ]
+      },
+      "หน่วยงานของรัฐและขอบเขตบังคับใช้": {
+        "active": [
+          "MR-2568-a6241762",
+          "REG-2567-b7661fee",
+          "REG-2562-9361e1a3",
+          "MR-2561-c7b6239c",
+          "LAW-2561-c7cc2ea2",
+          "MR-2560-bec6a911",
+          "ACT-2560-f764eeef",
+          "LAW-2534-9c2fa598"
+        ],
+        "inactive": []
       },
       "ข้อตกลงคุณธรรมและความโปร่งใส": {
         "active": [
@@ -632,8 +617,7 @@
           "MR-2560-adbbb1f2",
           "CIR-2560-8b4bdfa9",
           "CIR-2560-647d2347",
-          "CIR-2560-c19c5d85",
-          "MR-2560-3c1ec767"
+          "CIR-2560-c19c5d85"
         ],
         "inactive": [
           "CIR-2563-40c1b276"
@@ -644,8 +628,7 @@
           "GUIDE-COMMITTEES-RULES-2569",
           "CIR-2560-fec01355",
           "LAW-2560-beec6897",
-          "CIR-2549-79c0e049",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2549-79c0e049"
         ],
         "inactive": [
           "CIR-2563-02733ac5",
@@ -664,22 +647,19 @@
     "sections": {
       "มาตรา 1": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 2": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 3": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
@@ -696,9 +676,7 @@
           "CIR-2560-da8b655a",
           "CIR-2560-9356b935",
           "CIR-2560-4db2991b",
-          "CIR-2560-f577b56c",
-          "MR-2560-7da89597",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2560-f577b56c"
         ],
         "inactive": [
           "CIR-2569-163614f4",
@@ -729,15 +707,7 @@
           "MR-2560-e85d3ff9",
           "MR-2560-bec6a911",
           "ACT-2560-f764eeef",
-          "REG-2560-04245445",
-          "MR-2561-7db31401",
-          "MR-2561-d82c2984",
-          "MR-2560-3d313a56",
-          "MR-2560-3c1ec767",
-          "MR-2560-fd4dbd64",
-          "MR-2560-4c716756",
-          "MR-2560-7da89597",
-          "ACT-2560-cb6ae8e9"
+          "REG-2560-04245445"
         ],
         "inactive": [
           "MR-2560-876c8a8a",
@@ -746,15 +716,13 @@
       },
       "มาตรา 6": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 7": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
@@ -766,8 +734,7 @@
           "ACT-2560-f764eeef",
           "CIR-2560-647d2347",
           "CIR-2560-170edbf7",
-          "CIR-2560-474fc8a5",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2560-474fc8a5"
         ],
         "inactive": []
       },
@@ -776,15 +743,13 @@
           "CIR-2560-45f6c0f9",
           "ACT-2560-f764eeef",
           "CIR-2560-647d2347",
-          "CIR-2560-474fc8a5",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2560-474fc8a5"
         ],
         "inactive": []
       },
       "มาตรา 10": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
@@ -794,8 +759,7 @@
           "REG-2560-04245445",
           "CIR-2560-09718da3",
           "CIR-2560-474fc8a5",
-          "CIR-2560-785995bd",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2560-785995bd"
         ],
         "inactive": []
       },
@@ -803,8 +767,7 @@
         "active": [
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
-          "CIR-2560-20ddf489",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2560-20ddf489"
         ],
         "inactive": []
       },
@@ -812,30 +775,26 @@
         "active": [
           "GUIDE-COMMITTEES-RULES-2569",
           "CIR-2560-307eeddd",
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 14": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 15": {
         "active": [
           "ACT-2560-f764eeef",
-          "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9"
+          "REG-2560-04245445"
         ],
         "inactive": []
       },
       "มาตรา 16": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
@@ -843,8 +802,7 @@
         "active": [
           "CIR-2568-69a11f1d",
           "CIR-2560-43adea42",
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
@@ -852,8 +810,7 @@
         "active": [
           "CIR-2568-69a11f1d",
           "CIR-2560-43adea42",
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
@@ -861,36 +818,31 @@
         "active": [
           "CIR-2568-69a11f1d",
           "CIR-2560-43adea42",
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 20": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 21": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 22": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 23": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
@@ -957,8 +909,7 @@
           "CIR-2560-731a95cc",
           "CIR-2560-4db2991b",
           "CIR-2560-d940e300",
-          "CIR-2560-593e3f12",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2560-593e3f12"
         ],
         "inactive": [
           "CIR-2569-163614f4",
@@ -970,30 +921,26 @@
         "active": [
           "CIR-2560-d89f6861",
           "ACT-2560-f764eeef",
-          "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9"
+          "REG-2560-04245445"
         ],
         "inactive": []
       },
       "มาตรา 26": {
         "active": [
           "CIR-2560-307eeddd",
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 27": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 28": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
@@ -1105,8 +1052,7 @@
           "CIR-2560-4db2991b",
           "CIR-2560-d940e300",
           "CIR-2560-593e3f12",
-          "CIR-2505-78467b9e",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2505-78467b9e"
         ],
         "inactive": [
           "CIR-2569-163614f4",
@@ -1121,115 +1067,99 @@
       },
       "มาตรา 30": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 31": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 32": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 33": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 34": {
         "active": [
           "ACT-2560-f764eeef",
-          "CIR-2560-bff55e28",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2560-bff55e28"
         ],
         "inactive": []
       },
       "มาตรา 35": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 36": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 37": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 38": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 39": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 40": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 41": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 42": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 43": {
         "active": [
           "ACT-2560-f764eeef",
-          "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9"
+          "REG-2560-04245445"
         ],
         "inactive": []
       },
       "มาตรา 44": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 45": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
@@ -1237,8 +1167,7 @@
         "active": [
           "CIR-2593-8f91b939",
           "CIR-2560-82b7e60f",
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
@@ -1247,15 +1176,13 @@
           "CIR-2560-feb8607b",
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
-          "CIR-2560-d252d4bb",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2560-d252d4bb"
         ],
         "inactive": []
       },
       "มาตรา 48": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
@@ -1263,15 +1190,13 @@
         "active": [
           "REG-2567-b7661fee",
           "REG-2562-9361e1a3",
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 50": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
@@ -1281,9 +1206,7 @@
           "MR-2568-a6241762",
           "MR-2560-e85d3ff9",
           "CIR-2560-9e8191d6",
-          "ACT-2560-f764eeef",
-          "MR-2560-3d313a56",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
@@ -1292,9 +1215,7 @@
           "MR-2569-26042fa2",
           "MR-2568-a6241762",
           "MR-2560-e85d3ff9",
-          "ACT-2560-f764eeef",
-          "MR-2560-3d313a56",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
@@ -1304,17 +1225,14 @@
           "CIR-2563-76afdd76",
           "MR-2560-e85d3ff9",
           "CIR-2560-9e8191d6",
-          "ACT-2560-f764eeef",
-          "MR-2560-3d313a56",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 54": {
         "active": [
           "ACT-2560-f764eeef",
-          "CIR-2560-474fc8a5",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2560-474fc8a5"
         ],
         "inactive": []
       },
@@ -1326,8 +1244,7 @@
           "ACT-2560-f764eeef",
           "CIR-2560-ef3321d1",
           "CIR-2560-474fc8a5",
-          "CIR-2560-4db2991b",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2560-4db2991b"
         ],
         "inactive": []
       },
@@ -1367,11 +1284,7 @@
           "CIR-2560-4db2991b",
           "CIR-2560-785995bd",
           "CIR-2535-b831d827",
-          "CIR-2522-e4aed613",
-          "MR-2561-7db31401",
-          "MR-2561-d82c2984",
-          "MR-2560-4c716756",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2522-e4aed613"
         ],
         "inactive": [
           "MR-2560-876c8a8a"
@@ -1380,55 +1293,48 @@
       "มาตรา 57": {
         "active": [
           "ACT-2560-f764eeef",
-          "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9"
+          "REG-2560-04245445"
         ],
         "inactive": []
       },
       "มาตรา 58": {
         "active": [
           "ACT-2560-f764eeef",
-          "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9"
+          "REG-2560-04245445"
         ],
         "inactive": []
       },
       "มาตรา 59": {
         "active": [
           "ACT-2560-f764eeef",
-          "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9"
+          "REG-2560-04245445"
         ],
         "inactive": []
       },
       "มาตรา 60": {
         "active": [
           "ACT-2560-f764eeef",
-          "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9"
+          "REG-2560-04245445"
         ],
         "inactive": []
       },
       "มาตรา 61": {
         "active": [
           "ACT-2560-f764eeef",
-          "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9"
+          "REG-2560-04245445"
         ],
         "inactive": []
       },
       "มาตรา 62": {
         "active": [
           "ACT-2560-f764eeef",
-          "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9"
+          "REG-2560-04245445"
         ],
         "inactive": []
       },
       "มาตรา 63": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
@@ -1437,10 +1343,7 @@
           "MR-2568-a6241762",
           "MR-2560-adbbb1f2",
           "MR-2560-e85d3ff9",
-          "ACT-2560-f764eeef",
-          "MR-2560-3d313a56",
-          "MR-2560-3c1ec767",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
@@ -1455,10 +1358,7 @@
           "REG-2560-04245445",
           "CIR-2560-170edbf7",
           "CIR-2560-474fc8a5",
-          "CIR-2560-d940e300",
-          "MR-2561-d82c2984",
-          "MR-2560-4c716756",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2560-d940e300"
         ],
         "inactive": []
       },
@@ -1470,8 +1370,7 @@
           "CIR-2560-474fc8a5",
           "CIR-2560-20ddf489",
           "CIR-2560-0dacfde9",
-          "CIR-2560-785995bd",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2560-785995bd"
         ],
         "inactive": [
           "CIR-2567-244cba03",
@@ -1483,8 +1382,7 @@
           "CIR-2560-e6eb42de",
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
-          "CIR-2560-21d05135",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2560-21d05135"
         ],
         "inactive": []
       },
@@ -1493,16 +1391,14 @@
           "REG-2564-30b2077c",
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
-          "CIR-2560-474fc8a5",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2560-474fc8a5"
         ],
         "inactive": []
       },
       "มาตรา 69": {
         "active": [
           "ACT-2560-f764eeef",
-          "CIR-2560-647d2347",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2560-647d2347"
         ],
         "inactive": []
       },
@@ -1512,10 +1408,7 @@
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
           "CIR-2560-647d2347",
-          "CIR-2560-474fc8a5",
-          "MR-2561-d82c2984",
-          "MR-2560-4c716756",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2560-474fc8a5"
         ],
         "inactive": [
           "MR-2560-876c8a8a"
@@ -1524,33 +1417,28 @@
       "มาตรา 71": {
         "active": [
           "ACT-2560-f764eeef",
-          "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9"
+          "REG-2560-04245445"
         ],
         "inactive": []
       },
       "มาตรา 72": {
         "active": [
           "ACT-2560-f764eeef",
-          "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9"
+          "REG-2560-04245445"
         ],
         "inactive": []
       },
       "มาตรา 73": {
         "active": [
           "MR-2560-adbbb1f2",
-          "ACT-2560-f764eeef",
-          "MR-2560-3c1ec767",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 74": {
         "active": [
           "ACT-2560-f764eeef",
-          "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9"
+          "REG-2560-04245445"
         ],
         "inactive": []
       },
@@ -1560,10 +1448,7 @@
           "MR-2563-fea11f2b",
           "MR-2563-2ed2d1bb",
           "ACT-2560-f764eeef",
-          "CIR-2560-647d2347",
-          "MR-2561-d82c2984",
-          "MR-2560-4c716756",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2560-647d2347"
         ],
         "inactive": []
       },
@@ -1571,16 +1456,14 @@
         "active": [
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
-          "CIR-2560-647d2347",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2560-647d2347"
         ],
         "inactive": []
       },
       "มาตรา 77": {
         "active": [
           "ACT-2560-f764eeef",
-          "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9"
+          "REG-2560-04245445"
         ],
         "inactive": []
       },
@@ -1590,30 +1473,26 @@
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
           "CIR-2560-647d2347",
-          "CIR-2560-474fc8a5",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2560-474fc8a5"
         ],
         "inactive": []
       },
       "มาตรา 79": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 80": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 81": {
         "active": [
           "ACT-2560-f764eeef",
-          "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9"
+          "REG-2560-04245445"
         ],
         "inactive": []
       },
@@ -1621,8 +1500,7 @@
         "active": [
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
-          "CIR-2560-474fc8a5",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2560-474fc8a5"
         ],
         "inactive": [
           "MR-2560-876c8a8a"
@@ -1630,39 +1508,34 @@
       },
       "มาตรา 83": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 84": {
         "active": [
           "ACT-2560-f764eeef",
-          "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9"
+          "REG-2560-04245445"
         ],
         "inactive": []
       },
       "มาตรา 85": {
         "active": [
           "ACT-2560-f764eeef",
-          "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9"
+          "REG-2560-04245445"
         ],
         "inactive": []
       },
       "มาตรา 86": {
         "active": [
           "ACT-2560-f764eeef",
-          "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9"
+          "REG-2560-04245445"
         ],
         "inactive": []
       },
       "มาตรา 87": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
@@ -1670,16 +1543,14 @@
         "active": [
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
-          "CIR-2560-05b1b94e",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2560-05b1b94e"
         ],
         "inactive": []
       },
       "มาตรา 89": {
         "active": [
           "ACT-2560-f764eeef",
-          "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9"
+          "REG-2560-04245445"
         ],
         "inactive": []
       },
@@ -1687,9 +1558,7 @@
         "active": [
           "MR-2562-4f0d4b1f",
           "ACT-2560-f764eeef",
-          "REG-2560-04245445",
-          "MR-2560-fd4dbd64",
-          "ACT-2560-cb6ae8e9"
+          "REG-2560-04245445"
         ],
         "inactive": [
           "MR-2560-ace11d1c"
@@ -1698,8 +1567,7 @@
       "มาตรา 91": {
         "active": [
           "ACT-2560-f764eeef",
-          "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9"
+          "REG-2560-04245445"
         ],
         "inactive": []
       },
@@ -1707,8 +1575,7 @@
         "active": [
           "REG-2564-30b2077c",
           "ACT-2560-f764eeef",
-          "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9"
+          "REG-2560-04245445"
         ],
         "inactive": []
       },
@@ -1717,23 +1584,20 @@
           "CIR-2560-154f090e",
           "CIR-2560-98e2bd58",
           "ACT-2560-f764eeef",
-          "CIR-2560-500b348f",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2560-500b348f"
         ],
         "inactive": []
       },
       "มาตรา 94": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 95": {
         "active": [
           "GUIDE-CONTRACT-INSPECTION-2569",
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
@@ -1743,8 +1607,7 @@
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
           "CIR-2560-647d2347",
-          "CIR-2560-474fc8a5",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2560-474fc8a5"
         ],
         "inactive": [
           "MR-2560-876c8a8a"
@@ -1759,23 +1622,20 @@
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
           "CIR-2560-647d2347",
-          "CIR-2560-474fc8a5",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2560-474fc8a5"
         ],
         "inactive": []
       },
       "มาตรา 98": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 99": {
         "active": [
           "ACT-2560-f764eeef",
-          "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9"
+          "REG-2560-04245445"
         ],
         "inactive": []
       },
@@ -1785,8 +1645,7 @@
           "GUIDE-COMMITTEES-RULES-2569",
           "CIR-2566-0e69abff",
           "ACT-2560-f764eeef",
-          "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9"
+          "REG-2560-04245445"
         ],
         "inactive": [
           "MR-2560-876c8a8a"
@@ -1795,8 +1654,7 @@
       "มาตรา 101": {
         "active": [
           "ACT-2560-f764eeef",
-          "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9"
+          "REG-2560-04245445"
         ],
         "inactive": []
       },
@@ -1812,8 +1670,7 @@
           "REG-2560-04245445",
           "CIR-2560-647d2347",
           "CIR-2560-bfb9a7f1",
-          "CIR-2560-474fc8a5",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2560-474fc8a5"
         ],
         "inactive": []
       },
@@ -1832,15 +1689,13 @@
           "REG-2560-04245445",
           "CIR-2560-647d2347",
           "CIR-2560-ef3321d1",
-          "CIR-2560-474fc8a5",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2560-474fc8a5"
         ],
         "inactive": []
       },
       "มาตรา 104": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
@@ -1848,8 +1703,7 @@
         "active": [
           "REG-2564-30b2077c",
           "ACT-2560-f764eeef",
-          "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9"
+          "REG-2560-04245445"
         ],
         "inactive": []
       },
@@ -1864,17 +1718,13 @@
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
           "CIR-2560-647d2347",
-          "CIR-2560-474fc8a5",
-          "MR-2560-3d313a56",
-          "MR-2560-3c1ec767",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2560-474fc8a5"
         ],
         "inactive": []
       },
       "มาตรา 107": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
@@ -1883,9 +1733,7 @@
           "REG-2569-2498d07c",
           "MR-2560-adbbb1f2",
           "ACT-2560-f764eeef",
-          "REG-2560-04245445",
-          "MR-2560-3c1ec767",
-          "ACT-2560-cb6ae8e9"
+          "REG-2560-04245445"
         ],
         "inactive": []
       },
@@ -1903,9 +1751,7 @@
           "CIR-2560-647d2347",
           "CIR-2560-05b1b94e",
           "CIR-2560-474fc8a5",
-          "CIR-2560-fe3f4076",
-          "MR-2560-3d313a56",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2560-fe3f4076"
         ],
         "inactive": []
       },
@@ -1913,30 +1759,26 @@
         "active": [
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
-          "CIR-2560-b2a13f83",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2560-b2a13f83"
         ],
         "inactive": []
       },
       "มาตรา 111": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 112": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 113": {
         "active": [
           "ACT-2560-f764eeef",
-          "REG-2560-04245445",
-          "ACT-2560-cb6ae8e9"
+          "REG-2560-04245445"
         ],
         "inactive": []
       },
@@ -1944,24 +1786,21 @@
         "active": [
           "CIR-2566-fe76d3c9",
           "CIR-2560-e2fab5a5",
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 115": {
         "active": [
           "MR-2568-a6241762",
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 116": {
         "active": [
           "CIR-2566-fe76d3c9",
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
@@ -1971,79 +1810,68 @@
           "CIR-2560-6cfb6789",
           "ACT-2560-f764eeef",
           "CIR-2560-647d2347",
-          "CIR-2560-474fc8a5",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2560-474fc8a5"
         ],
         "inactive": []
       },
       "มาตรา 118": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 119": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 120": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 121": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 122": {
         "active": [
           "ACT-2560-f764eeef",
-          "CIR-2560-500b348f",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2560-500b348f"
         ],
         "inactive": []
       },
       "มาตรา 123": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 124": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 125": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 126": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 127": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
@@ -2052,37 +1880,32 @@
           "CIR-2564-34d1b9f5",
           "ACT-2560-f764eeef",
           "CIR-2560-24efc51b",
-          "CIR-2535-aa6e6cb3",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2535-aa6e6cb3"
         ],
         "inactive": []
       },
       "มาตรา 129": {
         "active": [
           "CIR-2560-9e8191d6",
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 130": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 131": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
       "มาตรา 132": {
         "active": [
-          "ACT-2560-f764eeef",
-          "ACT-2560-cb6ae8e9"
+          "ACT-2560-f764eeef"
         ],
         "inactive": []
       },
@@ -2378,9 +2201,7 @@
           "MR-2561-c7b6239c",
           "CIR-2561-b7698d26",
           "LAW-2561-c7cc2ea2",
-          "CIR-2561-ba660ab0",
-          "MR-2561-7db31401",
-          "MR-2561-d82c2984"
+          "CIR-2561-ba660ab0"
         ],
         "inactive": [
           "MR-2561-c27ba3a5"
@@ -2474,13 +2295,7 @@
           "CIR-2560-500b348f",
           "CIR-2560-f577b56c",
           "CIR-2560-785995bd",
-          "CIR-2560-593e3f12",
-          "MR-2560-3d313a56",
-          "MR-2560-3c1ec767",
-          "MR-2560-fd4dbd64",
-          "MR-2560-4c716756",
-          "MR-2560-7da89597",
-          "ACT-2560-cb6ae8e9"
+          "CIR-2560-593e3f12"
         ],
         "inactive": [
           "MR-2560-876c8a8a",
@@ -2837,19 +2652,6 @@
         ]
       },
       {
-        "base_id": "MR-2560-4c716756",
-        "base_title": "Ministerial Regulation Prescribing of Supplies that the State needs to Promote or Support and Prescribing of Procurement Method by the Selection and Specific Methods B.E. 2560 (A.D. 2017)",
-        "amended_by": [
-          {
-            "id": "MR-2561-d82c2984",
-            "title": "Ministerial Regulation Prescribing of Supplies that the State Needs to Promote or Support and Prescribing of Procurement Procedures by the Selection Method and the Specific Method (No. 2) B.E. 2561 (A.D. 2018)",
-            "year_be": 2561,
-            "effective_date": "",
-            "amendment_details": []
-          }
-        ]
-      },
-      {
         "base_id": "MR-2560-acbdfb43",
         "base_title": "กฎกระทรวงกำหนดพัสดุที่รัฐต้องการส่งเสริมหรือสนับสนุนและกำหนดวิธีการจัดซื้อจัดจ้างพัสดุโดยวิธีคัดเลือกและวิธีเฉพาะเจาะจง พ.ศ. 2560 (ยกเลิก)",
         "amended_by": [
@@ -3036,8 +2838,7 @@
       "CIR-2535-b831d827",
       "CIR-2535-aa6e6cb3",
       "CIR-2522-e4aed613",
-      "CIR-2505-78467b9e",
-      "ACT-2560-cb6ae8e9"
+      "CIR-2505-78467b9e"
     ]
   },
   "nodes": {
@@ -3209,8 +3010,7 @@
       "superseded_by": [],
       "related": [
         "ACT-2560-f764eeef",
-        "MR-2560-3d313a56",
-        "MR-2560-3c1ec767",
+        "MR-2560-adbbb1f2",
         "REG-2569-2498d07c"
       ],
       "ai_enriched": true,
@@ -5202,8 +5002,8 @@
         "MR-2567-e0532186",
         "MR-2567-32393af7",
         "MR-2568-0f14b3e2",
+        "MR-2560-acbdfb43",
         "MR-2564-d15ba78a",
-        "MR-2560-4c716756",
         "ACT-2560-f764eeef"
       ],
       "ai_enriched": true,
@@ -5643,7 +5443,6 @@
       "superseded_by": [],
       "related": [
         "ACT-2560-f764eeef",
-        "MR-2561-7db31401",
         "MR-2566-cc8d4abd"
       ],
       "ai_enriched": true,
@@ -5706,7 +5505,7 @@
       "superseded_by": [],
       "related": [
         "MR-2566-cc8d4abd",
-        "MR-2561-d82c2984",
+        "MR-2561-c27ba3a5",
         "ACT-2560-f764eeef"
       ],
       "ai_enriched": true,
@@ -6393,10 +6192,10 @@
       "supersedes": [],
       "superseded_by": [],
       "related": [
+        "MR-2560-acbdfb43",
+        "MR-2561-c27ba3a5",
         "MR-2566-cc8d4abd",
         "MR-2564-d15ba78a",
-        "MR-2560-4c716756",
-        "MR-2561-d82c2984",
         "ACT-2560-f764eeef"
       ],
       "ai_enriched": true,
@@ -7270,8 +7069,7 @@
       "supersedes": [],
       "superseded_by": [],
       "related": [
-        "MR-2561-d82c2984",
-        "MR-2561-7db31401",
+        "MR-2561-c27ba3a5",
         "MR-2568-a6241762",
         "ACT-2560-f764eeef"
       ],
@@ -7338,15 +7136,15 @@
       "superseded_by": [],
       "related": [
         "MR-2561-234b4d8e",
-        "MR-2561-d82c2984",
-        "MR-2560-4c716756",
+        "MR-2561-c27ba3a5",
+        "MR-2560-acbdfb43",
+        "MR-2560-e85d3ff9",
         "LAW-2561-c7cc2ea2",
         "CIR-2569-25e599e9",
         "MR-2568-a6241762",
         "CIR-2561-b7698d26",
         "CIR-2560-bb6d0c14",
         "CIR-2560-09718da3",
-        "MR-2560-3d313a56",
         "ACT-2560-f764eeef"
       ],
       "ai_enriched": true,
@@ -7594,14 +7392,11 @@
       ],
       "related": [
         "ACT-2560-f764eeef",
-        "MR-2560-3d313a56",
-        "MR-2560-3c1ec767",
-        "MR-2560-fd4dbd64",
-        "MR-2560-4c716756",
-        "MR-2560-7da89597",
-        "MR-2560-adbbb1f2",
         "MR-2560-e85d3ff9",
+        "MR-2560-adbbb1f2",
         "MR-2560-ace11d1c",
+        "MR-2560-acbdfb43",
+        "MR-2560-bec6a911",
         "MR-2569-5fa2c834",
         "MR-2568-a6241762",
         "CIR-2568-0231868b",
@@ -7666,7 +7461,7 @@
       "supersedes": [],
       "superseded_by": [],
       "related": [
-        "MR-2560-3c1ec767",
+        "MR-2569-26042fa2",
         "MR-2560-876c8a8a",
         "MR-2560-e85d3ff9",
         "ACT-2560-f764eeef"
@@ -7730,10 +7525,10 @@
       "superseded_by": [],
       "related": [
         "ACT-2560-f764eeef",
-        "MR-2560-3c1ec767",
         "MR-2560-adbbb1f2",
-        "MR-2560-3d313a56",
-        "MR-2560-876c8a8a"
+        "MR-2560-876c8a8a",
+        "MR-2561-c7b6239c",
+        "MR-2560-acbdfb43"
       ],
       "ai_enriched": true,
       "ai_model": "typhoon-v2.5-30b-a3b-instruct"
@@ -7789,10 +7584,9 @@
         "MR-2562-4f0d4b1f"
       ],
       "related": [
-        "MR-2560-fd4dbd64",
+        "MR-2560-acbdfb43",
         "MR-2562-4f0d4b1f",
-        "MR-2560-876c8a8a",
-        "MR-2560-4c716756"
+        "MR-2560-876c8a8a"
       ],
       "ai_enriched": true,
       "ai_model": "typhoon-v2.5-30b-a3b-instruct"
@@ -7844,8 +7638,9 @@
       "supersedes": [],
       "superseded_by": [],
       "related": [
-        "MR-2560-7da89597",
+        "MR-2560-1c5ee6c6",
         "LAW-2561-c7cc2ea2",
+        "MR-2560-876c8a8a",
         "ACT-2560-f764eeef"
       ],
       "ai_enriched": true,
@@ -10576,7 +10371,6 @@
       "supersedes": [],
       "superseded_by": [],
       "related": [
-        "ACT-2560-cb6ae8e9",
         "REG-2560-04245445",
         "MR-2560-876c8a8a",
         "LAW-2468-0bacc244",
@@ -10655,9 +10449,6 @@
         "LAW-2539-3ddbf706",
         "LAW-2539-9fe2014d",
         "LAW-2534-9c2fa598",
-        "MR-2561-7db31401",
-        "MR-2560-3d313a56",
-        "MR-2560-4c716756",
         "CIR-2569-163614f4",
         "MR-2568-0f14b3e2",
         "MR-2567-e0532186",
@@ -14037,8 +13828,7 @@
         "GUIDE-ASSIGN-CLAIM-2562",
         "CIR-2560-5fb6a299",
         "CIR-2560-9ed92cc3",
-        "CIR-2535-aa6e6cb3",
-        "MR-2560-3c1ec767"
+        "CIR-2535-aa6e6cb3"
       ],
       "ai_enriched": true,
       "ai_model": "antigravity-direct"
@@ -14163,608 +13953,6 @@
       ],
       "ai_enriched": true,
       "ai_model": "antigravity-direct"
-    },
-    "MR-2561-7db31401": {
-      "id": "MR-2561-7db31401",
-      "uuid": "7db31401-0d45-4fe7-80e0-83377ea9c874",
-      "note_name": "Ministerial Regulation Prescribing of Procurement Cases by the Specific Methods B.E. 2561 (A.D. 2018)",
-      "title": "Ministerial Regulation Prescribing of Procurement Cases by the Specific Methods B.E. 2561 (A.D. 2018)",
-      "vault_path": "01_เอกสาร/ministerial_regulations/Ministerial Regulation Prescribing of Procurement Cases by the Specific Methods B.E. 2561 (A.D. 2018).md",
-      "category": "ministerial_regulations",
-      "doc_type": "กฎกระทรวง",
-      "lang": "en",
-      "status": "active",
-      "doc_no": "",
-      "doc_date": "2018-01-30",
-      "effective_date": "",
-      "year_be": 2561,
-      "edition": null,
-      "pages": 4,
-      "source_url": "https://www.gprocurement.go.th/wps/wcm/connect/7db31401-0d45-4fe7-80e0-83377ea9c874/10_Ministerial+Regulation_Prescribing+of+Procurement+Cases+by+the+Specific+Methods.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-7db31401-0d45-4fe7-80e0-83377ea9c874-mvADoLb",
-      "summary_1line": "กฎกระทรวงฉบับนี้กำหนดกรณีการจัดซื้อจัดจ้างพัสดุด้วยวิธีเฉพาะเจาะจง ได้แก่ พัสดุเกี่ยวกับพิธีถวายพระเพลิงพระบรมศพ ช่วยเหลือผู้ประสบภัย หรือพัสดุที่ต้องใช้เร่งด่วนเพื่อป้องกันความเสียหายต่อรัฐหรือประโยชน์สาธารณะ",
-      "key_points": [
-        "วิธีเฉพาะเจาะจงใช้ได้กับพัสดุเกี่ยวกับพิธีถวายพระเพลิงพระบรมศพ",
-        "สามารถใช้วิธีเฉพาะเจาะจงในการจัดซื้อช่วยเหลือผู้ประสบภัยในสถานการณ์ฉุกเฉิน",
-        "พัสดุที่เกี่ยวกับเสถียรภาพสถาบันกษัตริย์สามารถจัดซื้อด้วยวิธีเฉพาะเจาะจง",
-        "การจัดซื้อจากองค์กรรัฐหรือบุคคลนิติบุคคลภายใต้หน่วยงานเดียวกันสามารถใช้วิธีเฉพาะเจาะจงได้",
-        "กรณีพัสดุที่ต้องใช้เร่งด่วน หากใช้วิธีคัดเลือกหรือเชิญชวนอาจทำให้เกิดความเสียหาย จึงใช้วิธีเฉพาะเจาะจงได้"
-      ],
-      "practical_notes": [
-        "ต้องตรวจสอบว่าพัสดุที่จะจัดซื้อเข้าข่ายกรณีที่กฎหมายอนุญาตให้ใช้วิธีเฉพาะเจาะจงตามมาตรา 56 วรรคสอง (h) ของ พ.ร.บ. ว่าด้วยการจัดซื้อจัดจ้างฯ พ.ศ. 2560",
-        "หากใช้วิธีเฉพาะเจาะจง ต้องมีเหตุผลชัดเจนว่าการใช้วิธีอื่นอาจทำให้เกิดความเสียหายต่อรัฐหรือประโยชน์สาธารณะ"
-      ],
-      "amendment_details": [],
-      "cancelled_reason": "",
-      "override_applied": false,
-      "override_reason": "",
-      "stale_warnings": [],
-      "topics": [
-        "วิธีเฉพาะเจาะจง",
-        "พัสดุที่รัฐต้องการส่งเสริมหรือสนับสนุน",
-        "วงเงินจัดซื้อจัดจ้าง",
-        "หน่วยงานของรัฐและขอบเขตบังคับใช้"
-      ],
-      "cites_sections": [
-        "มาตรา 5",
-        "มาตรา 56"
-      ],
-      "cites_clauses": [],
-      "cites_circulars": [],
-      "amends": [],
-      "amended_by": [],
-      "supersedes": [],
-      "superseded_by": [],
-      "related": [
-        "ACT-2560-f764eeef",
-        "MR-2561-234b4d8e",
-        "MR-2561-d82c2984",
-        "MR-2561-c27ba3a5",
-        "MR-2564-423fb4a0"
-      ],
-      "ai_enriched": true,
-      "ai_model": "typhoon-v2.5-30b-a3b-instruct"
-    },
-    "MR-2561-d82c2984": {
-      "id": "MR-2561-d82c2984",
-      "uuid": "d82c2984-109d-46f2-aa57-531ece028a0b",
-      "note_name": "Ministerial Regulation Prescribing of Supplies that the State Needs to Promote or Support and Prescribing of Proc (No. 2) B.E. 2561 [d82c29]",
-      "title": "Ministerial Regulation Prescribing of Supplies that the State Needs to Promote or Support and Prescribing of Procurement Procedures by the Selection Method and the Specific Method (No. 2) B.E. 2561 (A.D. 2018)",
-      "vault_path": "01_เอกสาร/ministerial_regulations/Ministerial Regulation Prescribing of Supplies that the State Needs to Promote or Support and Prescribing of Proc (No. 2) B.E. 2561 [d82c29].md",
-      "category": "ministerial_regulations",
-      "doc_type": "กฎกระทรวง",
-      "lang": "en",
-      "status": "active",
-      "doc_no": "",
-      "doc_date": "2018-08-20",
-      "effective_date": "",
-      "year_be": 2561,
-      "edition": 2,
-      "pages": 4,
-      "source_url": "https://www.gprocurement.go.th/wps/wcm/connect/d82c2984-109d-46f2-aa57-531ece028a0b/5_Ministerial+Regulation_Prescribing+of+Supplies+that+the+State+needs+to+Promote+or+Support+and+Prescribing+of+Procurement+Method+by+the+Selection+and+Specific+Methods2.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-d82c2984-109d-46f2-aa57-531ece028a0b-mvAA6rN",
-      "summary_1line": "กฎกระทรวงฉบับนี้กำหนดพัสดุที่รัฐต้องการส่งเสริมหรือสนับสนุน ได้แก่ งานวิจัยและบริการทางวิชาการของสถาบันวิจัยต่าง ๆ และกำหนดวิธีจัดซื้อจัดจ้างโดยวิธีเฉพาะเจาะจง วิธีคัดเลือก หรือวิธีเชิญชวนทั่วไป",
-      "key_points": [
-        "พัสดุที่รัฐต้องการส่งเสริม ได้แก่ งานวิจัยและบริการทางวิชาการของ NSTDA, มหาวิทยาลัยรัฐ, สถาบันวิจัยต่าง ๆ",
-        "หน่วยงานของรัฐสามารถจัดซื้อพัสดุดังกล่าวได้โดยวิธีเฉพาะเจาะจง หรือเลือกใช้วิธีคัดเลือกหรือเชิญชวนทั่วไปแทน",
-        "การจัดซื้อจัดจ้างพัสดุดังกล่าวต้องอยู่ภายใต้กรอบกฎหมายการจัดซื้อจัดจ้างภาครัฐ พ.ศ. 2560",
-        "ฉบับนี้ยกเลิกและแก้ไขข้อความเดิมในกฎกระทรวง พ.ศ. 2560 ฉบับที่ 1",
-        "มีผลบังคับใช้ตั้งแต่วันที่ 20 สิงหาคม 2561"
-      ],
-      "practical_notes": [
-        "หน่วยงานของรัฐต้องตรวจสอบว่าพัสดุที่จะจัดซื้ออยู่ในรายการที่ระบุในกฎกระทรวงฉบับนี้ก่อนดำเนินการจัดซื้อจัดจ้าง",
-        "หากไม่ประสงค์ใช้วิธีเฉพาะเจาะจง อาจใช้วิธีคัดเลือกหรือเชิญชวนทั่วไปได้ แต่ต้องปฏิบัติตามข้อกำหนดของกฎหมาย"
-      ],
-      "amendment_details": [],
-      "cancelled_reason": "",
-      "override_applied": false,
-      "override_reason": "",
-      "stale_warnings": [],
-      "topics": [
-        "พัสดุที่รัฐต้องการส่งเสริมหรือสนับสนุน",
-        "วิธีเฉพาะเจาะจง",
-        "วิธีคัดเลือกและเชิญชวนทั่วไป"
-      ],
-      "cites_sections": [
-        "มาตรา 5",
-        "มาตรา 56",
-        "มาตรา 65",
-        "มาตรา 70",
-        "มาตรา 75"
-      ],
-      "cites_clauses": [],
-      "cites_circulars": [],
-      "amends": [
-        "MR-2560-4c716756"
-      ],
-      "amended_by": [],
-      "supersedes": [],
-      "superseded_by": [],
-      "related": [
-        "MR-2561-c27ba3a5",
-        "MR-2564-d15ba78a",
-        "MR-2563-2ed2d1bb",
-        "MR-2561-234b4d8e",
-        "MR-2561-c7b6239c",
-        "MR-2561-7db31401"
-      ],
-      "ai_enriched": true,
-      "ai_model": "typhoon-v2.5-30b-a3b-instruct"
-    },
-    "MR-2560-3d313a56": {
-      "id": "MR-2560-3d313a56",
-      "uuid": "3d313a56-ff50-4c22-b4bf-e2d3a02e298d",
-      "note_name": "Ministerial Regulation Prescribing of Criteria Concerning Persons Eligible for Registration of Business Operators B.E. 2560 (A.D. 2017)",
-      "title": "Ministerial Regulation Prescribing of Criteria Concerning Persons Eligible for Registration of Business Operators B.E. 2560 (A.D. 2017)",
-      "vault_path": "01_เอกสาร/ministerial_regulations/Ministerial Regulation Prescribing of Criteria Concerning Persons Eligible for Registration of Business Operators B.E. 2560 (A.D. 2017).md",
-      "category": "ministerial_regulations",
-      "doc_type": "กฎกระทรวง",
-      "lang": "en",
-      "status": "active",
-      "doc_no": "",
-      "doc_date": "2017-08-23",
-      "effective_date": "",
-      "year_be": 2560,
-      "edition": null,
-      "pages": 9,
-      "source_url": "https://www.gprocurement.go.th/wps/wcm/connect/3d313a56-ff50-4c22-b4bf-e2d3a02e298d/3_Ministerial+Regulation_Prescribing+of+Criteria+Concerning+Persons+Eligible+for+Registration+of+Business+Operators.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-3d313a56-ff50-4c22-b4bf-e2d3a02e298d-mvAyFha",
-      "summary_1line": "กฎกระทรวงฉบับนี้กำหนดเกณฑ์ วิธีการ และเงื่อนไขสำหรับผู้ประสงค์ขอขึ้นทะเบียนเป็นผู้ประกอบการก่อสร้างหรือผู้ประกอบการรายอื่นที่จะเสนอราคาต่อหน่วยงานของรัฐ",
-      "key_points": [
-        "ผู้ขอขึ้นทะเบียนต้องมีสถานะนิติบุคคลในประเทศไทย มีสำนักงานตั้งอยู่ในประเทศ และมีกรรมการครึ่งหนึ่งเป็นคนไทย",
-        "ห้ามมีลักษณะเป็นผู้ล้มละลาย หรืออยู่ระหว่างปิดกิจการ หรือถูกเพิกถอนสิทธิจากหน่วยงานรัฐ",
-        "ต้องมีคุณสมบัติด้านการเงิน ผลงาน บุคลากร และอุปกรณ์ตามเกณฑ์ที่คณะกรรมการราคาหลักกำหนด",
-        "ต้องแจ้งเปลี่ยนแปลงข้อมูลที่ส่งผลต่อคุณสมบัติภายใน 30 วัน และดำเนินการเปลี่ยนแปลงภายใน 90 วัน",
-        "มีการตรวจสอบคุณสมบัติทุก 2 ปี และหากไม่เป็นไปตามเกณฑ์จะถูกถอนชื่อออกจากรายชื่อ"
-      ],
-      "practical_notes": [
-        "หน่วยงานรัฐต้องตรวจสอบคุณสมบัติผู้ประกอบการก่อนรับข้อเสนอ โดยต้องอยู่ในระบบขึ้นทะเบียนที่ถูกต้อง",
-        "หากผู้ประกอบการไม่แจ้งเปลี่ยนแปลงข้อมูลภายในกำหนด อาจถูกถอนชื่อโดยอัตโนมัติ แม้ยังคงดำเนินงานต่อ"
-      ],
-      "amendment_details": [],
-      "cancelled_reason": "",
-      "override_applied": false,
-      "override_reason": "",
-      "stale_warnings": [],
-      "topics": [
-        "การขึ้นทะเบียนผู้ประกอบการ"
-      ],
-      "cites_sections": [
-        "มาตรา 5",
-        "มาตรา 51",
-        "มาตรา 52",
-        "มาตรา 53",
-        "มาตรา 64",
-        "มาตรา 106",
-        "มาตรา 109"
-      ],
-      "cites_clauses": [],
-      "cites_circulars": [],
-      "amends": [],
-      "amended_by": [],
-      "supersedes": [],
-      "superseded_by": [],
-      "related": [
-        "ACT-2560-f764eeef",
-        "MR-2560-3c1ec767",
-        "MR-2560-876c8a8a",
-        "MR-2561-c7b6239c",
-        "MR-2560-acbdfb43",
-        "MR-2560-e85d3ff9",
-        "MR-2569-26042fa2"
-      ],
-      "ai_enriched": true,
-      "ai_model": "typhoon-v2.5-30b-a3b-instruct"
-    },
-    "MR-2560-3c1ec767": {
-      "id": "MR-2560-3c1ec767",
-      "uuid": "3c1ec767-101e-4231-8322-d692851318b2",
-      "note_name": "Ministerial Regulation Prescribing of Criteria, Procedures and Conditions for Registration as Consultants B.E. 2560 (A.D. 2017)",
-      "title": "Ministerial Regulation Prescribing of Criteria, Procedures and Conditions for Registration as Consultants B.E. 2560 (A.D. 2017)",
-      "vault_path": "01_เอกสาร/ministerial_regulations/Ministerial Regulation Prescribing of Criteria, Procedures and Conditions for Registration as Consultants B.E. 2560 (A.D. 2017).md",
-      "category": "ministerial_regulations",
-      "doc_type": "กฎกระทรวง",
-      "lang": "en",
-      "status": "active",
-      "doc_no": "",
-      "doc_date": "2017-08-23",
-      "effective_date": "",
-      "year_be": 2560,
-      "edition": null,
-      "pages": 10,
-      "source_url": "https://www.gprocurement.go.th/wps/wcm/connect/3c1ec767-101e-4231-8322-d692851318b2/7_Ministerial+Regulation_Prescribing+of+Criteria%2C+Procedures+and+Conditions+for+Registration+as+Consultants.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-3c1ec767-101e-4231-8322-d692851318b2-mvAC4MC",
-      "summary_1line": "กฎกระทรวงฉบับนี้กำหนดหลักเกณฑ์ วิธีการ และเงื่อนไขการขึ้นทะเบียนที่ปรึกษา แบ่งเป็นทั้งบุคคลธรรมดาและนิติบุคคล พร้อมกำหนดระดับและสาขาความเชี่ยวชาญ",
-      "key_points": [
-        "การขึ้นทะเบียนที่ปรึกษาแบ่งเป็น 2 ประเภท คือ บุคคลธรรมดาและนิติบุคคล",
-        "บุคคลธรรมดาต้องมีวุฒิการศึกษาและประสบการณ์ตามเกณฑ์ที่กำหนด ไม่มีตำแหน่งในหน่วยงานรัฐ",
-        "นิติบุคคลต้องมีทุนจดทะเบียนไม่น้อยกว่า 1 ล้านบาท มีผู้เชี่ยวชาญอย่างน้อย 2 คน",
-        "มีการแบ่งระดับที่ปรึกษาเป็น 3 ระดับ ขึ้นอยู่กับประสบการณ์และโครงการที่ทำ",
-        "สามารถอุทธรณ์ผลการพิจารณาขึ้นทะเบียนภายใน 15 วัน ได้ทั้งบุคคลธรรมดาและนิติบุคคล"
-      ],
-      "practical_notes": [
-        "ผู้ที่ขึ้นทะเบียนมาก่อนวันที่กฎกระทรวงนี้มีผลบังคับใช้ ต้องยื่นขอขึ้นทะเบียนใหม่ภายใน 120 วัน",
-        "ใบรับรองเดิมยังใช้ได้จนกว่าจะออกใบรับรองใหม่ แต่ต้องดำเนินการให้เสร็จสิ้นภายใน 180 วัน"
-      ],
-      "amendment_details": [],
-      "cancelled_reason": "",
-      "override_applied": false,
-      "override_reason": "",
-      "stale_warnings": [],
-      "topics": [
-        "ที่ปรึกษาและการขึ้นทะเบียนที่ปรึกษา",
-        "การขึ้นทะเบียนผู้ประกอบการ"
-      ],
-      "cites_sections": [
-        "มาตรา 5",
-        "มาตรา 64",
-        "มาตรา 73",
-        "มาตรา 106",
-        "มาตรา 108"
-      ],
-      "cites_clauses": [],
-      "cites_circulars": [],
-      "amends": [],
-      "amended_by": [],
-      "supersedes": [],
-      "superseded_by": [],
-      "related": [
-        "MR-2560-adbbb1f2",
-        "LAW-2468-1b991d3c",
-        "MR-2569-26042fa2",
-        "MR-2560-876c8a8a",
-        "MR-2560-e85d3ff9",
-        "MR-2560-3d313a56"
-      ],
-      "ai_enriched": true,
-      "ai_model": "typhoon-v2.5-30b-a3b-instruct"
-    },
-    "MR-2560-fd4dbd64": {
-      "id": "MR-2560-fd4dbd64",
-      "uuid": "fd4dbd64-7051-4e23-a838-337e0c0e0f2e",
-      "note_name": "Ministerial Regulation Prescribing of Fees for Design or Construction Work Supervision B.E. 2560 (A.D. 2017)",
-      "title": "Ministerial Regulation Prescribing of Fees for Design or Construction Work Supervision B.E. 2560 (A.D. 2017)",
-      "vault_path": "01_เอกสาร/ministerial_regulations/Ministerial Regulation Prescribing of Fees for Design or Construction Work Supervision B.E. 2560 (A.D. 2017).md",
-      "category": "ministerial_regulations",
-      "doc_type": "กฎกระทรวง",
-      "lang": "en",
-      "status": "active",
-      "doc_no": "",
-      "doc_date": "2017-08-23",
-      "effective_date": "",
-      "year_be": 2560,
-      "edition": null,
-      "pages": 5,
-      "source_url": "https://www.gprocurement.go.th/wps/wcm/connect/fd4dbd64-7051-4e23-a838-337e0c0e0f2e/8_Ministerial+Regulation_Prescribing+of+Fees+for+Design+or+Construction+Work+Supervision.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-fd4dbd64-7051-4e23-a838-337e0c0e0f2e-mvACslb",
-      "summary_1line": "กฎกระทรวงฉบับนี้กำหนดอัตราค่าจ้างผู้ให้บริการงานจ้างออกแบบหรือควบคุมงานก่อสร้างตามขนาดและลักษณะความซับซ้อนของโครงการ",
-      "key_points": [
-        "อัตราค่าจ้างออกแบบหรือควบคุมงานก่อสร้างขึ้นอยู่กับขนาดโครงการ (มูลค่าโครงการเป็นล้านบาท)",
-        "แบ่งระดับความซับซ้อนเป็น 3 ระดับ ได้แก่ ธรรมดา, ซับซ้อน, และซับซ้อนมาก",
-        "อัตราค่าจ้างสูงสุดสำหรับโครงการซับซ้อนมากคือ 8.5% ของมูลค่างานก่อสร้าง",
-        "โครงการที่จัดว่าเป็นซับซ้อนมาก เช่น โรงพยาบาล, ศาลาว่าการ, พิพิธภัณฑ์, สนามบิน",
-        "โครงการที่จัดว่าเป็นธรรมดา เช่น โกดัง, ร้านค้า, อาคารพาณิชย์, สวนสาธารณะทั่วไป"
-      ],
-      "practical_notes": [
-        "ต้องตรวจสอบลักษณะความซับซ้อนของโครงการก่อนกำหนดอัตราค่าจ้าง เพื่อหลีกเลี่ยงความคลาดเคลื่อนในการคำนวณ",
-        "หากโครงการมีลักษณะผสมหลายระดับ ควรใช้ระดับที่สูงกว่าเป็นเกณฑ์"
-      ],
-      "amendment_details": [],
-      "cancelled_reason": "",
-      "override_applied": false,
-      "override_reason": "",
-      "stale_warnings": [],
-      "topics": [
-        "งานจ้างออกแบบและควบคุมงานก่อสร้าง",
-        "ราคากลางและงานก่อสร้าง"
-      ],
-      "cites_sections": [
-        "มาตรา 5",
-        "มาตรา 90"
-      ],
-      "cites_clauses": [],
-      "cites_circulars": [],
-      "amends": [],
-      "amended_by": [],
-      "supersedes": [],
-      "superseded_by": [],
-      "related": [
-        "MR-2560-ace11d1c",
-        "MR-2560-876c8a8a"
-      ],
-      "ai_enriched": true,
-      "ai_model": "typhoon-v2.5-30b-a3b-instruct"
-    },
-    "MR-2560-4c716756": {
-      "id": "MR-2560-4c716756",
-      "uuid": "4c716756-3072-4e2e-ade3-e7c4600f9a5d",
-      "note_name": "Ministerial Regulation Prescribing of Supplies that the State needs to Promote or Support and Prescribing of Procurement B.E. 2560 [4c7167]",
-      "title": "Ministerial Regulation Prescribing of Supplies that the State needs to Promote or Support and Prescribing of Procurement Method by the Selection and Specific Methods B.E. 2560 (A.D. 2017)",
-      "vault_path": "01_เอกสาร/ministerial_regulations/Ministerial Regulation Prescribing of Supplies that the State needs to Promote or Support and Prescribing of Procurement B.E. 2560 [4c7167].md",
-      "category": "ministerial_regulations",
-      "doc_type": "กฎกระทรวง",
-      "lang": "en",
-      "status": "amended",
-      "doc_no": "",
-      "doc_date": "2017-08-23",
-      "effective_date": "",
-      "year_be": 2560,
-      "edition": null,
-      "pages": 12,
-      "source_url": "https://www.gprocurement.go.th/wps/wcm/connect/4c716756-3072-4e2e-ade3-e7c4600f9a5d/4_Ministerial+Regulation_Prescribing+of+Supplies+that+the+State+needs+to+Promote+or+Support+and+Prescribing+of+Procurement+Method+by+the+Selection+and+Specific+Methods.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-4c716756-3072-4e2e-ade3-e7c4600f9a5d-mvAz3qF",
-      "summary_1line": "กฎกระทรวงฉบับนี้กำหนดพัสดุที่รัฐต้องการส่งเสริมหรือสนับสนุน และวิธีการจัดซื้อจัดจ้างพัสดุดังกล่าวโดยวิธีเฉพาะเจาะจง วิธีคัดเลือก หรือวิธีเชิญชวนทั่วไป",
-      "key_points": [
-        "พัสดุที่รัฐต้องการส่งเสริม ได้แก่ ผลิตภัณฑ์เกษตร ผลิตภัณฑ์จากกลุ่มผู้ประกอบการรายย่อย ผู้พิการ และหน่วยงานรัฐวิสาหกิจ",
-        "การจัดซื้อพัสดุที่รัฐส่งเสริม อาจใช้วิธีเฉพาะเจาะจง วิธีคัดเลือก หรือวิธีเชิญชวนทั่วไป ขึ้นอยู่กับประเภทพัสดุ",
-        "หากหน่วยงานไม่ประสงค์ใช้วิธีเฉพาะเจาะจง สามารถใช้วิธีอื่นได้ภายใต้ข้อยกเว้น",
-        "การจัดซื้อจากองค์กรที่รัฐส่งเสริมต้องดำเนินการตามหลักเกณฑ์ที่ระบุไว้ในกฎกระทรวงนี้",
-        "กฎกระทรวงนี้มีผลบังคับใช้ตั้งแต่วันที่ 23 สิงหาคม 2560"
-      ],
-      "practical_notes": [
-        "หน่วยงานต้องตรวจสอบว่าพัสดุที่จะจัดซื้ออยู่ในรายการที่รัฐส่งเสริมหรือไม่ ก่อนเลือกวิธีการจัดซื้อ",
-        "หากไม่ใช้วิธีเฉพาะเจาะจง ต้องมีเหตุผลชัดเจนและบันทึกไว้ในเอกสารการจัดซื้อจัดจ้าง"
-      ],
-      "amendment_details": [],
-      "cancelled_reason": "",
-      "override_applied": false,
-      "override_reason": "",
-      "stale_warnings": [],
-      "topics": [
-        "พัสดุที่รัฐต้องการส่งเสริมหรือสนับสนุน",
-        "วิธีเฉพาะเจาะจง",
-        "วิธีคัดเลือกและเชิญชวนทั่วไป"
-      ],
-      "cites_sections": [
-        "มาตรา 5",
-        "มาตรา 56",
-        "มาตรา 65",
-        "มาตรา 70",
-        "มาตรา 75"
-      ],
-      "cites_clauses": [],
-      "cites_circulars": [],
-      "amends": [],
-      "amended_by": [
-        "MR-2561-d82c2984"
-      ],
-      "supersedes": [],
-      "superseded_by": [],
-      "related": [
-        "ACT-2560-f764eeef",
-        "MR-2561-d82c2984",
-        "MR-2566-cc8d4abd",
-        "MR-2560-acbdfb43",
-        "MR-2561-c27ba3a5",
-        "MR-2560-ace11d1c",
-        "MR-2560-876c8a8a",
-        "MR-2563-2ed2d1bb",
-        "MR-2561-c7b6239c"
-      ],
-      "ai_enriched": true,
-      "ai_model": "typhoon-v2.5-30b-a3b-instruct"
-    },
-    "MR-2560-7da89597": {
-      "id": "MR-2560-7da89597",
-      "uuid": "7da89597-3743-407c-89f5-42bf5c548cf7",
-      "note_name": "Ministerial Regulation Prescribing that Other Agencies shall be State Agencies According to the Act on Public Procurement B.E. 2560 [7da895]",
-      "title": "Ministerial Regulation Prescribing that Other Agencies shall be State Agencies According to the Act on Public Procurement and Supplies Administration, B.E. 2560 (A.D. 2017)",
-      "vault_path": "01_เอกสาร/ministerial_regulations/Ministerial Regulation Prescribing that Other Agencies shall be State Agencies According to the Act on Public Procurement B.E. 2560 [7da895].md",
-      "category": "ministerial_regulations",
-      "doc_type": "กฎกระทรวง",
-      "lang": "en",
-      "status": "active",
-      "doc_no": "",
-      "doc_date": "2017-08-23",
-      "effective_date": "",
-      "year_be": 2560,
-      "edition": null,
-      "pages": 3,
-      "source_url": "https://www.gprocurement.go.th/wps/wcm/connect/7da89597-3743-407c-89f5-42bf5c548cf7/2_Ministerial+Regulation_Prescribing+that+Other+Agencies+shall+be+State+Agencies.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-7da89597-3743-407c-89f5-42bf5c548cf7-mvAoz.K",
-      "summary_1line": "กฎกระทรวงฉบับนี้กำหนดให้หน่วยงานที่มีสถานะเป็นนิติบุคคลตามพระราชบัญญัติการบริหารกระแสเงินทุน ถือเป็นหน่วยงานของรัฐตาม พ.ร.บ. การจัดซื้อจัดจ้างและการบริหารพัสดุภาครัฐ พ.ศ. 2560",
-      "key_points": [
-        "หน่วยงานที่มีสถานะเป็นนิติบุคคลตาม พ.ร.บ. การบริหารกระแสเงินทุน ถือเป็นหน่วยงานของรัฐภายใต้ พ.ร.บ. จัดซื้อจัดจ้าง พ.ศ. 2560",
-        "หน่วยงานดังกล่าวต้องดำเนินการจัดซื้อจัดจ้างตามกฎหมายเดียวกันกับหน่วยงานของรัฐทั่วไป",
-        "การจัดตั้งหน่วยงานนี้ต้องอยู่ภายใต้การกำกับดูแลของกระทรวงการคลัง",
-        "มีผลบังคับใช้ตั้งแต่วันประกาศในราชกิจจานุเบกษา"
-      ],
-      "practical_notes": [
-        "หน่วยงานที่ได้รับการจัดตั้งตาม พ.ร.บ. การบริหารกระแสเงินทุน ต้องนำร่องดำเนินการจัดซื้อจัดจ้างตาม พ.ร.บ. จัดซื้อจัดจ้าง พ.ศ. 2560 ทันที",
-        "ต้องตรวจสอบว่าหน่วยงานนั้นอยู่ในขอบเขตการกำกับดูแลของกระทรวงการคลัง เพื่อให้มั่นใจว่าเข้าข่ายหน่วยงานของรัฐ"
-      ],
-      "amendment_details": [],
-      "cancelled_reason": "",
-      "override_applied": false,
-      "override_reason": "",
-      "stale_warnings": [],
-      "topics": [
-        "หน่วยงานของรัฐและขอบเขตบังคับใช้"
-      ],
-      "cites_sections": [
-        "มาตรา 4",
-        "มาตรา 5"
-      ],
-      "cites_clauses": [],
-      "cites_circulars": [],
-      "amends": [],
-      "amended_by": [],
-      "supersedes": [],
-      "superseded_by": [],
-      "related": [
-        "MR-2560-1c5ee6c6",
-        "MR-2560-876c8a8a",
-        "MR-2560-bec6a911"
-      ],
-      "ai_enriched": true,
-      "ai_model": "typhoon-v2.5-30b-a3b-instruct"
-    },
-    "ACT-2560-cb6ae8e9": {
-      "id": "ACT-2560-cb6ae8e9",
-      "uuid": "cb6ae8e9-ddb3-4640-9393-04d9fc09b5af",
-      "note_name": "PUBLIC PROCUREMENT AND SUPPLIES ADMINISTRATION ACT, B.E.2560 (2017) - Tentative Translation",
-      "title": "PUBLIC PROCUREMENT AND SUPPLIES ADMINISTRATION ACT, B.E.2560 (2017) - Tentative Translation",
-      "vault_path": "01_เอกสาร/พระราชบัญญัติ/PUBLIC PROCUREMENT AND SUPPLIES ADMINISTRATION ACT, B.E.2560 (2017) - Tentative Translation.md",
-      "category": "พระราชบัญญัติ",
-      "doc_type": "พ.ร.บ.",
-      "lang": "en",
-      "status": "active",
-      "doc_no": "",
-      "doc_date": "2017-02-24",
-      "effective_date": "",
-      "year_be": 2560,
-      "edition": null,
-      "pages": 60,
-      "source_url": "https://www.gprocurement.go.th/wps/wcm/connect/cb6ae8e9-ddb3-4640-9393-04d9fc09b5af/PUBLIC%2BPROCUREMENT%2BAND%2BSUPPLIES%2BADMINISTRATION%2BACT%2C%2BB.E.%2B2560%2B%282017%29.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-cb6ae8e9-ddb3-4640-9393-04d9fc09b5af-mLvSLpp",
-      "summary_1line": "",
-      "key_points": [],
-      "practical_notes": [],
-      "amendment_details": [],
-      "cancelled_reason": "",
-      "override_applied": false,
-      "override_reason": "",
-      "stale_warnings": [],
-      "topics": [
-        "แนวทางปฏิบัติและข้อหารือทั่วไป"
-      ],
-      "cites_sections": [
-        "มาตรา 1",
-        "มาตรา 2",
-        "มาตรา 3",
-        "มาตรา 4",
-        "มาตรา 5",
-        "มาตรา 6",
-        "มาตรา 7",
-        "มาตรา 8",
-        "มาตรา 9",
-        "มาตรา 10",
-        "มาตรา 11",
-        "มาตรา 12",
-        "มาตรา 13",
-        "มาตรา 14",
-        "มาตรา 15",
-        "มาตรา 16",
-        "มาตรา 17",
-        "มาตรา 18",
-        "มาตรา 19",
-        "มาตรา 20",
-        "มาตรา 21",
-        "มาตรา 22",
-        "มาตรา 23",
-        "มาตรา 24",
-        "มาตรา 25",
-        "มาตรา 26",
-        "มาตรา 27",
-        "มาตรา 28",
-        "มาตรา 29",
-        "มาตรา 30",
-        "มาตรา 31",
-        "มาตรา 32",
-        "มาตรา 33",
-        "มาตรา 34",
-        "มาตรา 35",
-        "มาตรา 36",
-        "มาตรา 37",
-        "มาตรา 38",
-        "มาตรา 39",
-        "มาตรา 40",
-        "มาตรา 41",
-        "มาตรา 42",
-        "มาตรา 43",
-        "มาตรา 44",
-        "มาตรา 45",
-        "มาตรา 46",
-        "มาตรา 47",
-        "มาตรา 48",
-        "มาตรา 49",
-        "มาตรา 50",
-        "มาตรา 51",
-        "มาตรา 52",
-        "มาตรา 53",
-        "มาตรา 54",
-        "มาตรา 55",
-        "มาตรา 56",
-        "มาตรา 57",
-        "มาตรา 58",
-        "มาตรา 59",
-        "มาตรา 60",
-        "มาตรา 61",
-        "มาตรา 62",
-        "มาตรา 63",
-        "มาตรา 64",
-        "มาตรา 65",
-        "มาตรา 66",
-        "มาตรา 67",
-        "มาตรา 68",
-        "มาตรา 69",
-        "มาตรา 70",
-        "มาตรา 71",
-        "มาตรา 72",
-        "มาตรา 73",
-        "มาตรา 74",
-        "มาตรา 75",
-        "มาตรา 76",
-        "มาตรา 77",
-        "มาตรา 78",
-        "มาตรา 79",
-        "มาตรา 80",
-        "มาตรา 81",
-        "มาตรา 82",
-        "มาตรา 83",
-        "มาตรา 84",
-        "มาตรา 85",
-        "มาตรา 86",
-        "มาตรา 87",
-        "มาตรา 88",
-        "มาตรา 89",
-        "มาตรา 90",
-        "มาตรา 91",
-        "มาตรา 92",
-        "มาตรา 93",
-        "มาตรา 94",
-        "มาตรา 95",
-        "มาตรา 96",
-        "มาตรา 97",
-        "มาตรา 98",
-        "มาตรา 99",
-        "มาตรา 100",
-        "มาตรา 101",
-        "มาตรา 102",
-        "มาตรา 103",
-        "มาตรา 104",
-        "มาตรา 105",
-        "มาตรา 106",
-        "มาตรา 107",
-        "มาตรา 108",
-        "มาตรา 109",
-        "มาตรา 110",
-        "มาตรา 111",
-        "มาตรา 112",
-        "มาตรา 113",
-        "มาตรา 114",
-        "มาตรา 115",
-        "มาตรา 116",
-        "มาตรา 117",
-        "มาตรา 118",
-        "มาตรา 119",
-        "มาตรา 120",
-        "มาตรา 121",
-        "มาตรา 122",
-        "มาตรา 123",
-        "มาตรา 124",
-        "มาตรา 125",
-        "มาตรา 126",
-        "มาตรา 127",
-        "มาตรา 128",
-        "มาตรา 129",
-        "มาตรา 130",
-        "มาตรา 131",
-        "มาตรา 132"
-      ],
-      "cites_clauses": [],
-      "cites_circulars": [],
-      "amends": [],
-      "amended_by": [],
-      "supersedes": [],
-      "superseded_by": [],
-      "related": [
-        "ACT-2560-f764eeef"
-      ],
-      "ai_enriched": false,
-      "ai_model": ""
     },
     "CIR-2569-163614f4": {
       "id": "CIR-2569-163614f4",
@@ -15233,9 +14421,10 @@
       "supersedes": [],
       "superseded_by": [],
       "related": [
-        "MR-2561-7db31401",
-        "MR-2561-d82c2984",
-        "MR-2560-4c716756"
+        "MR-2561-c7b6239c",
+        "MR-2564-d15ba78a",
+        "MR-2563-2ed2d1bb",
+        "MR-2561-234b4d8e"
       ],
       "ai_enriched": false,
       "ai_model": ""
@@ -15280,8 +14469,13 @@
       "supersedes": [],
       "superseded_by": [],
       "related": [
-        "MR-2560-3d313a56",
-        "MR-2560-4c716756"
+        "MR-2560-e85d3ff9",
+        "MR-2566-cc8d4abd",
+        "MR-2560-ace11d1c",
+        "MR-2560-876c8a8a",
+        "MR-2561-c27ba3a5",
+        "MR-2563-2ed2d1bb",
+        "MR-2561-c7b6239c"
       ],
       "ai_enriched": false,
       "ai_model": ""
@@ -15322,7 +14516,7 @@
       "supersedes": [],
       "superseded_by": [],
       "related": [
-        "MR-2560-7da89597"
+        "MR-2560-bec6a911"
       ],
       "ai_enriched": false,
       "ai_model": ""
