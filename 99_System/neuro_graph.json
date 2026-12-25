@@ -1,17 +1,17 @@
 {
   "version": 2,
-  "built_at": "2026-12-25T02:25:44+00:00",
+  "built_at": "2026-12-25T02:55:05+00:00",
   "meta": {
-    "total_neurons": 232,
+    "total_neurons": 233,
     "ai_enriched_count": 74,
-    "total_synapses": 3778,
+    "total_synapses": 3818,
     "topic_hubs_count": 18,
     "section_hubs_count": 149,
     "year_hubs_count": 24,
     "needs_review_count": 5,
     "override_count": 1,
     "status_counts": {
-      "active": 179,
+      "active": 180,
       "amended": 12,
       "superseded": 3,
       "cancelled": 38
@@ -19,7 +19,7 @@
     "type_counts": {
       "หนังสือเวียน": 171,
       "กฎกระทรวง": 30,
-      "บทวิเคราะห์และคู่มือ": 2,
+      "บทวิเคราะห์และคู่มือ": 3,
       "ระเบียบ": 6,
       "กฎหมายที่เกี่ยวข้อง": 21,
       "พ.ร.บ.": 2
@@ -30,6 +30,7 @@
       "สัญญาและการบริหารสัญญา": {
         "active": [
           "GUIDE-SUB-CONTRACT-2569",
+          "GUIDE-PARCELS-MANAGE-2569",
           "CIR-2569-50db9f6e",
           "CIR-2569-84d76123",
           "CIR-2569-cb201884",
@@ -606,6 +607,19 @@
         ],
         "inactive": []
       },
+      "การจำหน่ายพัสดุและควบคุมพัสดุ": {
+        "active": [
+          "GUIDE-PARCELS-MANAGE-2569",
+          "CIR-2569-f078e3c8",
+          "CIR-2560-feb8607b",
+          "CIR-2560-d252d4bb",
+          "CIR-2560-7c06a5e4",
+          "CIR-2560-27f1550f"
+        ],
+        "inactive": [
+          "CIR-2560-355100de"
+        ]
+      },
       "ที่ปรึกษาและการขึ้นทะเบียนที่ปรึกษา": {
         "active": [
           "MR-2563-2ed2d1bb",
@@ -617,18 +631,6 @@
         ],
         "inactive": [
           "CIR-2563-40c1b276"
-        ]
-      },
-      "การจำหน่ายพัสดุและควบคุมพัสดุ": {
-        "active": [
-          "CIR-2569-f078e3c8",
-          "CIR-2560-feb8607b",
-          "CIR-2560-d252d4bb",
-          "CIR-2560-7c06a5e4",
-          "CIR-2560-27f1550f"
-        ],
-        "inactive": [
-          "CIR-2560-355100de"
         ]
       },
       "แนวทางปฏิบัติและข้อหารือทั่วไป": {
@@ -677,6 +679,7 @@
       },
       "มาตรา 4": {
         "active": [
+          "GUIDE-PARCELS-MANAGE-2569",
           "CIR-2569-25e599e9",
           "MR-2560-bec6a911",
           "CIR-2560-833d3299",
@@ -890,6 +893,7 @@
       },
       "มาตรา 24": {
         "active": [
+          "GUIDE-PARCELS-MANAGE-2569",
           "CIR-2569-f078e3c8",
           "CIR-2569-cb201884",
           "CIR-2569-25e599e9",
@@ -994,6 +998,7 @@
       "มาตรา 29": {
         "active": [
           "GUIDE-SUB-CONTRACT-2569",
+          "GUIDE-PARCELS-MANAGE-2569",
           "CIR-2569-50db9f6e",
           "CIR-2569-84d76123",
           "CIR-2569-f078e3c8",
@@ -1845,6 +1850,7 @@
       "มาตรา 103": {
         "active": [
           "GUIDE-SUB-CONTRACT-2569",
+          "GUIDE-PARCELS-MANAGE-2569",
           "REG-2569-2498d07c",
           "CIR-2566-0e69abff",
           "CIR-2565-d7b9d557",
@@ -2253,6 +2259,7 @@
           "MR-2569-26042fa2",
           "CIR-2569-25e31f92",
           "GUIDE-SUB-CONTRACT-2569",
+          "GUIDE-PARCELS-MANAGE-2569",
           "CIR-2569-26fdda05",
           "CIR-2569-50db9f6e",
           "CIR-2569-84d76123",
@@ -2913,6 +2920,7 @@
     ],
     "unenriched_active_neurons": [
       "GUIDE-SUB-CONTRACT-2569",
+      "GUIDE-PARCELS-MANAGE-2569",
       "CIR-2568-bb6f4c74",
       "CIR-2568-e1a334c3",
       "CIR-2568-e2c69f32",
@@ -3303,7 +3311,11 @@
         "มาตรา 106",
         "มาตรา 109"
       ],
-      "cites_clauses": [],
+      "cites_clauses": [
+        "ข้อ 1",
+        "ข้อ 5",
+        "ข้อ 190"
+      ],
       "cites_circulars": [],
       "amends": [],
       "amended_by": [],
@@ -3315,6 +3327,81 @@
         "MR-2569-5fa2c834",
         "CIR-2569-25e31f92",
         "ACT-2560-f764eeef"
+      ],
+      "ai_enriched": false,
+      "ai_model": ""
+    },
+    "GUIDE-PARCELS-MANAGE-2569": {
+      "id": "GUIDE-PARCELS-MANAGE-2569",
+      "uuid": "guide-parcels-manage-2569",
+      "note_name": "การบริหารพัสดุ_การตรวจสอบประจำปี_และการจำหน่ายพัสดุภาครัฐ",
+      "title": "การบริหารพัสดุ การตรวจสอบพัสดุประจำปี และการจำหน่ายพัสดุภาครัฐ — เจาะลึกหมวด 9 ข้อ 202–219 หนังสือเวียน กวจ. และแนวคำตอบ FAQ กรมบัญชีกลาง",
+      "vault_path": "02_บทวิเคราะห์และคู่มือ/การบริหารพัสดุ_การตรวจสอบประจำปี_และการจำหน่ายพัสดุภาครัฐ.md",
+      "category": "02_บทวิเคราะห์และคู่มือ",
+      "doc_type": "บทวิเคราะห์และคู่มือ",
+      "lang": "th",
+      "status": "active",
+      "doc_no": "",
+      "doc_date": "2026-12-25",
+      "effective_date": "",
+      "year_be": 2569,
+      "edition": null,
+      "pages": 1,
+      "source_url": "https://www.gprocurement.go.th/wps/portal/egp/faq/FAQ-Parcels-Manage",
+      "summary_1line": "คู่มือปฏิบัติการบริหารพัสดุหมวด 9 (ข้อ 202–219): การตรวจสอบประจำปี การตั้ง กก.สอบหาข้อเท็จจริง ขายทอดตลาด ว 187/2569 โอน/บริจาค ขายแท็บเล็ต-PC ข้อ 215(1)(ค) และการจำหน่ายเป็นสูญ",
+      "key_points": [],
+      "practical_notes": [],
+      "amendment_details": [],
+      "cancelled_reason": "",
+      "override_applied": false,
+      "override_reason": "",
+      "stale_warnings": [],
+      "topics": [
+        "การจำหน่ายพัสดุและควบคุมพัสดุ",
+        "สัญญาและการบริหารสัญญา"
+      ],
+      "cites_sections": [
+        "มาตรา 4",
+        "มาตรา 24",
+        "มาตรา 29",
+        "มาตรา 103"
+      ],
+      "cites_clauses": [
+        "ข้อ 26",
+        "ข้อ 27",
+        "ข้อ 202",
+        "ข้อ 203",
+        "ข้อ 213",
+        "ข้อ 214",
+        "ข้อ 215",
+        "ข้อ 216",
+        "ข้อ 217",
+        "ข้อ 218",
+        "ข้อ 219"
+      ],
+      "cites_circulars": [],
+      "amends": [],
+      "amended_by": [],
+      "supersedes": [],
+      "superseded_by": [],
+      "related": [
+        "ACT-2560-f764eeef",
+        "REG-2560-04245445",
+        "CIR-2560-7c06a5e4",
+        "CIR-2560-feb8607b",
+        "CIR-2560-27f1550f",
+        "CIR-2569-f078e3c8",
+        "CIR-2560-d252d4bb",
+        "LAW-2468-e380bdb7",
+        "LAW-2539-3ddbf706",
+        "LAW-2561-c7cc2ea2",
+        "CIR-2569-84d76123",
+        "CIR-2563-40c1b276",
+        "LAW-2468-0bacc244",
+        "LAW-2468-1b991d3c",
+        "LAW-2468-3e087b6b",
+        "LAW-2468-7eb8f050",
+        "LAW-2468-a18fd9e9"
       ],
       "ai_enriched": false,
       "ai_model": ""
@@ -3485,7 +3572,8 @@
       "related": [
         "ACT-2560-f764eeef",
         "REG-2569-2498d07c",
-        "GUIDE-SUB-CONTRACT-2569"
+        "GUIDE-SUB-CONTRACT-2569",
+        "GUIDE-PARCELS-MANAGE-2569"
       ],
       "ai_enriched": true,
       "ai_model": "antigravity-direct"
@@ -3549,7 +3637,8 @@
         "ACT-2560-f764eeef",
         "REG-2560-04245445",
         "CIR-2560-27f1550f",
-        "CIR-2560-feb8607b"
+        "CIR-2560-feb8607b",
+        "GUIDE-PARCELS-MANAGE-2569"
       ],
       "ai_enriched": true,
       "ai_model": "antigravity-direct"
@@ -6630,7 +6719,9 @@
         "มาตรา 24",
         "มาตรา 29"
       ],
-      "cites_clauses": [],
+      "cites_clauses": [
+        "ข้อ 12"
+      ],
       "cites_circulars": [],
       "amends": [],
       "amended_by": [],
@@ -7234,6 +7325,7 @@
         "ACT-2560-f764eeef",
         "REG-2560-04245445",
         "LAW-2562-09aa22e9",
+        "GUIDE-PARCELS-MANAGE-2569",
         "CIR-2568-e1a334c3",
         "REG-2562-9361e1a3",
         "LAW-2562-cb7ae5f0",
@@ -9206,6 +9298,7 @@
         "CIR-2560-d252d4bb",
         "CIR-2560-27f1550f",
         "CIR-2560-7c06a5e4",
+        "GUIDE-PARCELS-MANAGE-2569",
         "CIR-2569-f078e3c8"
       ],
       "ai_enriched": false,
@@ -10338,6 +10431,7 @@
         "MR-2569-5fa2c834",
         "MR-2569-26042fa2",
         "GUIDE-SUB-CONTRACT-2569",
+        "GUIDE-PARCELS-MANAGE-2569",
         "CIR-2569-50db9f6e",
         "CIR-2569-84d76123",
         "CIR-2569-f078e3c8",
@@ -10684,6 +10778,7 @@
       "related": [
         "ACT-2560-f764eeef",
         "CIR-2569-25e31f92",
+        "GUIDE-PARCELS-MANAGE-2569",
         "CIR-2569-50db9f6e",
         "CIR-2569-f078e3c8",
         "CIR-2569-cb201884",
@@ -11044,7 +11139,8 @@
         "REG-2560-04245445",
         "CIR-2560-feb8607b",
         "CIR-2560-27f1550f",
-        "CIR-2560-7c06a5e4"
+        "CIR-2560-7c06a5e4",
+        "GUIDE-PARCELS-MANAGE-2569"
       ],
       "ai_enriched": false,
       "ai_model": ""
@@ -11574,7 +11670,8 @@
         "CIR-2560-27f1550f",
         "CIR-2560-d252d4bb",
         "CIR-2560-feb8607b",
-        "LAW-2468-e380bdb7"
+        "LAW-2468-e380bdb7",
+        "GUIDE-PARCELS-MANAGE-2569"
       ],
       "ai_enriched": false,
       "ai_model": ""
@@ -12173,6 +12270,7 @@
         "CIR-2569-f078e3c8",
         "CIR-2560-feb8607b",
         "CIR-2560-7c06a5e4",
+        "GUIDE-PARCELS-MANAGE-2569",
         "CIR-2560-d252d4bb"
       ],
       "ai_enriched": false,
@@ -13075,6 +13173,7 @@
       "related": [
         "ACT-2560-f764eeef",
         "REG-2560-04245445",
+        "GUIDE-PARCELS-MANAGE-2569",
         "LAW-2562-09aa22e9"
       ],
       "ai_enriched": true,
@@ -13566,6 +13665,7 @@
       "related": [
         "ACT-2560-f764eeef",
         "REG-2560-04245445",
+        "GUIDE-PARCELS-MANAGE-2569",
         "CIR-2563-551f4e01",
         "GUIDE-ASSIGN-CLAIM-2562",
         "CIR-2560-5fb6a299",
@@ -13629,6 +13729,7 @@
       "related": [
         "ACT-2560-f764eeef",
         "REG-2560-04245445",
+        "GUIDE-PARCELS-MANAGE-2569",
         "GUIDE-ASSIGN-CLAIM-2562",
         "CIR-2560-5fb6a299",
         "CIR-2560-9ed92cc3",
@@ -13694,6 +13795,7 @@
       "related": [
         "ACT-2560-f764eeef",
         "REG-2560-04245445",
+        "GUIDE-PARCELS-MANAGE-2569",
         "GUIDE-ASSIGN-CLAIM-2562",
         "CIR-2562-c3959e51",
         "CIR-2560-5fb6a299",
@@ -13756,6 +13858,7 @@
       "related": [
         "ACT-2560-f764eeef",
         "REG-2560-04245445",
+        "GUIDE-PARCELS-MANAGE-2569",
         "GUIDE-ASSIGN-CLAIM-2562",
         "CIR-2560-5fb6a299",
         "CIR-2560-9ed92cc3",
@@ -13816,6 +13919,7 @@
       "related": [
         "ACT-2560-f764eeef",
         "REG-2560-04245445",
+        "GUIDE-PARCELS-MANAGE-2569",
         "GUIDE-ASSIGN-CLAIM-2562",
         "CIR-2560-5fb6a299",
         "CIR-2560-9ed92cc3",
@@ -13874,6 +13978,7 @@
       "related": [
         "ACT-2560-f764eeef",
         "REG-2560-04245445",
+        "GUIDE-PARCELS-MANAGE-2569",
         "GUIDE-ASSIGN-CLAIM-2562",
         "CIR-2560-5fb6a299",
         "CIR-2560-9ed92cc3",
@@ -14868,6 +14973,7 @@
       "supersedes": [],
       "superseded_by": [],
       "related": [
+        "GUIDE-PARCELS-MANAGE-2569",
         "CIR-2560-7c06a5e4"
       ],
       "ai_enriched": false,
