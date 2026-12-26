@@ -25,7 +25,8 @@ amends: []
 amended_by: []
 supersedes: []
 superseded_by: []
-related: []
+related:
+- '[[การบันทึกรหัสข้อมูลงบประมาณ สำหรับหน่วยงานที [7311c5]]]'
 tags:
 - status/active
 - type/หนังสือเวียน
@@ -45,6 +46,7 @@ ai_model: ''
 
 - **จุดศูนย์กลางสมอง:** [[BRAIN_MAP|🧠 แผนที่สมอง (BRAIN_MAP)]]
 - **หัวข้อ (Topics):** [[ระบบ_e-GP_และวิธีการทางอิเล็กทรอนิกส์]], [[ราคากลางและงานก่อสร้าง]]
+- **เอกสารที่เกี่ยวข้อง / ฉบับแปล (Related):** [[การบันทึกรหัสข้อมูลงบประมาณ สำหรับหน่วยงานที [7311c5]]]
 - **ลิงก์ PDF ต้นฉบับ:** [เปิดไฟล์จาก gprocurement.go.th](https://www.gprocurement.go.th/wps/wcm/connect/8eaafcb1-c495-4a34-b73b-380f9fb1e6f4/%E0%B8%81%E0%B8%84+0433.4-%E0%B8%A7468.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-8eaafcb1-c495-4a34-b73b-380f9fb1e6f4-pw8n4LJ)
 
 <!-- AUTO_SYNAPSE_END -->

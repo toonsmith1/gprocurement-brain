@@ -29,6 +29,13 @@
       }
     },
     {
+      "query": "tag:#type/กฎหมายที่เกี่ยวข้อง",
+      "color": {
+        "a": 1,
+        "rgb": 440020
+      }
+    },
+    {
       "query": "tag:#status/amended",
       "color": {
         "a": 1,
