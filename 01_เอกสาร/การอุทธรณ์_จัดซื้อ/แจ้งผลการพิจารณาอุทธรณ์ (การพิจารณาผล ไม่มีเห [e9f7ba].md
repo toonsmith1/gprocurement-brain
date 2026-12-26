@@ -1,15 +1,15 @@
 ---
-id: DOC-2560-e9f7ba78
+id: APL-2568-e9f7ba78
 uuid: e9f7ba78-bdb0-4ef8-b187-7c283cb0e2e7
 title: แจ้งผลการพิจารณาอุทธรณ์ (การพิจารณาผล / ไม่มีเหตุผลอันเป็นเหตุแห่งการอุทธรณ์ / การจัดซื้อ)
-doc_type: เอกสารอื่น
+doc_type: คำวินิจฉัยอุทธรณ์
 category: การอุทธรณ์_จัดซื้อ
 lang: th
 status: active
 doc_no: ด่วนที่สุด ที่ กค (กอร) 0405.5/24416
 doc_date: '2025-06-19'
 effective_date: ''
-year_be: 2560
+year_be: 2568
 edition: null
 pages: 2
 source_url: https://www.gprocurement.go.th/wps/wcm/connect/e9f7ba78-bdb0-4ef8-b187-7c283cb0e2e7/01_%E0%B8%81%E0%B8%AD%E0%B8%A3_24416_190668_%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B8%9C%E0%B8%A5%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9E%E0%B8%B4%E0%B8%88%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B2%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B8%A3%E0%B8%93%E0%B9%8C+%28PDPA%29.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-e9f7ba78-bdb0-4ef8-b187-7c283cb0e2e7-pwcr7Cj
@@ -29,10 +29,13 @@ amends: []
 amended_by: []
 supersedes: []
 superseded_by: []
-related: []
+related:
+- '[[แนวคำวินิจฉัยอุทธรณ์การจัดซื้อจัดจ้างภาครัฐ]]'
+- '[[พระราชบัญญัติการจัดซื้อจัดจ้างและการบริ พ.ศ. 2560 [f764ee]]]'
+- '[[กำหนดแบบแจ้งผลการจัดซื้อจัดจ้างและแบบแจ้งเห [fe76d3]]]'
 tags:
 - status/active
-- type/เอกสารอื่น
+- type/คำวินิจฉัยอุทธรณ์
 - lang/th
 - topic/การอุทธรณ์และร้องเรียน
 - topic/ระบบ_e-GP_และวิธีการทางอิเล็กทรอนิกส์
@@ -51,6 +54,7 @@ ai_model: ''
 - **จุดศูนย์กลางสมอง:** [[BRAIN_MAP|🧠 แผนที่สมอง (BRAIN_MAP)]]
 - **หัวข้อ (Topics):** [[การอุทธรณ์และร้องเรียน]], [[ระบบ_e-GP_และวิธีการทางอิเล็กทรอนิกส์]], [[สัญญาและการบริหารสัญญา]]
 - **อาศัยอำนาจ / อ้างถึงมาตรา:** [[มาตรา_114|มาตรา 114]], [[มาตรา_116|มาตรา 116]], [[มาตรา_118|มาตรา 118]]
+- **เอกสารที่เกี่ยวข้อง / ฉบับแปล (Related):** [[แนวคำวินิจฉัยอุทธรณ์การจัดซื้อจัดจ้างภาครัฐ]], [[พระราชบัญญัติการจัดซื้อจัดจ้างและการบริ พ.ศ. 2560 [f764ee]]], [[กำหนดแบบแจ้งผลการจัดซื้อจัดจ้างและแบบแจ้งเห [fe76d3]]]
 - **ลิงก์ PDF ต้นฉบับ:** [เปิดไฟล์จาก gprocurement.go.th](https://www.gprocurement.go.th/wps/wcm/connect/e9f7ba78-bdb0-4ef8-b187-7c283cb0e2e7/01_%E0%B8%81%E0%B8%AD%E0%B8%A3_24416_190668_%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B8%9C%E0%B8%A5%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9E%E0%B8%B4%E0%B8%88%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B2%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B8%A3%E0%B8%93%E0%B9%8C+%28PDPA%29.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-e9f7ba78-bdb0-4ef8-b187-7c283cb0e2e7-pwcr7Cj)
 
 <!-- AUTO_SYNAPSE_END -->

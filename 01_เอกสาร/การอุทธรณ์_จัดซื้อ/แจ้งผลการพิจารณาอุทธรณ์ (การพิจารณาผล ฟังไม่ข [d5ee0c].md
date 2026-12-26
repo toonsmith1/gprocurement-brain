@@ -1,15 +1,15 @@
 ---
-id: DOC-2560-d5ee0c67
+id: APL-2568-d5ee0c67
 uuid: d5ee0c67-3479-42d1-9101-537ad5519b59
 title: แจ้งผลการพิจารณาอุทธรณ์ (การพิจารณาผล / ฟังไม่ขึ้น / การจัดซื้อ)
-doc_type: เอกสารอื่น
+doc_type: คำวินิจฉัยอุทธรณ์
 category: การอุทธรณ์_จัดซื้อ
 lang: th
 status: active
 doc_no: ด่วนที่สุด ที่ กค (กอร) 0405.5/28380
 doc_date: '2025-07-16'
 effective_date: ''
-year_be: 2560
+year_be: 2568
 edition: null
 pages: 4
 source_url: https://www.gprocurement.go.th/wps/wcm/connect/d5ee0c67-3479-42d1-9101-537ad5519b59/02_%E0%B8%81%E0%B8%AD%E0%B8%A3_28380_160768_%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B8%9C%E0%B8%A5%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9E%E0%B8%B4%E0%B8%88%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B2%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B8%A3%E0%B8%93%E0%B9%8C+%28PDPA%29.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-d5ee0c67-3479-42d1-9101-537ad5519b59-pyCsEue
@@ -28,10 +28,12 @@ amends: []
 amended_by: []
 supersedes: []
 superseded_by: []
-related: []
+related:
+- '[[แนวคำวินิจฉัยอุทธรณ์การจัดซื้อจัดจ้างภาครัฐ]]'
+- '[[พระราชบัญญัติการจัดซื้อจัดจ้างและการบริ พ.ศ. 2560 [f764ee]]]'
 tags:
 - status/active
-- type/เอกสารอื่น
+- type/คำวินิจฉัยอุทธรณ์
 - lang/th
 - topic/การอุทธรณ์และร้องเรียน
 - topic/วิธีคัดเลือกและเชิญชวนทั่วไป
@@ -50,6 +52,7 @@ ai_model: ''
 - **จุดศูนย์กลางสมอง:** [[BRAIN_MAP|🧠 แผนที่สมอง (BRAIN_MAP)]]
 - **หัวข้อ (Topics):** [[การอุทธรณ์และร้องเรียน]], [[วิธีคัดเลือกและเชิญชวนทั่วไป]], [[ระบบ_e-GP_และวิธีการทางอิเล็กทรอนิกส์]]
 - **อาศัยอำนาจ / อ้างถึงมาตรา:** [[มาตรา_118|มาตรา 118]], [[มาตรา_119|มาตรา 119]]
+- **เอกสารที่เกี่ยวข้อง / ฉบับแปล (Related):** [[แนวคำวินิจฉัยอุทธรณ์การจัดซื้อจัดจ้างภาครัฐ]], [[พระราชบัญญัติการจัดซื้อจัดจ้างและการบริ พ.ศ. 2560 [f764ee]]]
 - **ลิงก์ PDF ต้นฉบับ:** [เปิดไฟล์จาก gprocurement.go.th](https://www.gprocurement.go.th/wps/wcm/connect/d5ee0c67-3479-42d1-9101-537ad5519b59/02_%E0%B8%81%E0%B8%AD%E0%B8%A3_28380_160768_%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B8%9C%E0%B8%A5%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9E%E0%B8%B4%E0%B8%88%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B2%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B8%A3%E0%B8%93%E0%B9%8C+%28PDPA%29.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-d5ee0c67-3479-42d1-9101-537ad5519b59-pyCsEue)
 
 <!-- AUTO_SYNAPSE_END -->
