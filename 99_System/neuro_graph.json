@@ -1,17 +1,17 @@
 {
   "version": 2,
-  "built_at": "2026-12-27T03:54:41+00:00",
+  "built_at": "2026-12-27T04:14:29+00:00",
   "meta": {
-    "total_neurons": 489,
+    "total_neurons": 490,
     "ai_enriched_count": 122,
-    "total_synapses": 7766,
-    "topic_hubs_count": 18,
-    "section_hubs_count": 159,
+    "total_synapses": 7850,
+    "topic_hubs_count": 21,
+    "section_hubs_count": 173,
     "year_hubs_count": 27,
     "needs_review_count": 11,
     "override_count": 1,
     "status_counts": {
-      "active": 424,
+      "active": 425,
       "amended": 12,
       "superseded": 3,
       "cancelled": 50
@@ -19,7 +19,7 @@
     "type_counts": {
       "หนังสือเวียน": 248,
       "กฎกระทรวง": 23,
-      "บทวิเคราะห์และคู่มือ": 6,
+      "บทวิเคราะห์และคู่มือ": 7,
       "คู่มือ": 14,
       "ระเบียบ": 5,
       "คำวินิจฉัยอุทธรณ์": 158,
@@ -347,6 +347,7 @@
           "APL-2569-94be4984",
           "APL-2569-a205b0b8",
           "APL-2569-e1d7d82c",
+          "GUIDE-ADMINCOURT-2560-2569",
           "GUIDE-APPEAL-CASELAW-2569",
           "CIR-2569-1c38886d",
           "MR-2568-a6241762",
@@ -797,6 +798,7 @@
       "วิธีคัดเลือกและเชิญชวนทั่วไป": {
         "active": [
           "APL-2569-c07e858f",
+          "GUIDE-ADMINCOURT-2560-2569",
           "GUIDE-APPEAL-CASELAW-2569",
           "CIR-2569-25e599e9",
           "CIR-2569-57821ff4",
@@ -1127,6 +1129,7 @@
       },
       "ข้อตกลงคุณธรรมและความโปร่งใส": {
         "active": [
+          "GUIDE-ADMINCOURT-2560-2569",
           "GUIDE-APPEAL-CASELAW-2569",
           "CIR-2568-f10e0cdf",
           "CIR-2568-8eaafcb1",
@@ -1290,6 +1293,24 @@
           "CIR-0000-4657b4bd",
           "CIR-0000-9e502293"
         ]
+      },
+      "การทิ้งงานและเพิกถอน": {
+        "active": [
+          "GUIDE-ADMINCOURT-2560-2569"
+        ],
+        "inactive": []
+      },
+      "การบริหารสัญญาและตรวจรับ": {
+        "active": [
+          "GUIDE-ADMINCOURT-2560-2569"
+        ],
+        "inactive": []
+      },
+      "คดีปกครองและเขตอำนาจศาล": {
+        "active": [
+          "GUIDE-ADMINCOURT-2560-2569"
+        ],
+        "inactive": []
       }
     },
     "sections": {
@@ -1393,6 +1414,7 @@
           "APL-2569-91455c90",
           "APL-2569-e8670a2d",
           "APL-2569-a205b0b8",
+          "GUIDE-ADMINCOURT-2560-2569",
           "GUIDE-APPEAL-CASELAW-2569",
           "APL-2568-15dade69",
           "APL-2568-58c389bb",
@@ -1440,6 +1462,7 @@
           "APL-2569-f547b473",
           "APL-2569-91455c90",
           "APL-2569-a205b0b8",
+          "GUIDE-ADMINCOURT-2560-2569",
           "GUIDE-APPEAL-CASELAW-2569",
           "APL-2568-15dade69",
           "APL-2568-58c389bb",
@@ -1987,6 +2010,7 @@
       },
       "มาตรา 55": {
         "active": [
+          "GUIDE-ADMINCOURT-2560-2569",
           "CIR-2564-af99d306",
           "CIR-2563-396b9333",
           "CIR-2560-bb6d0c14",
@@ -2000,6 +2024,7 @@
       "มาตรา 56": {
         "active": [
           "APL-2569-c07e858f",
+          "GUIDE-ADMINCOURT-2560-2569",
           "GUIDE-APPEAL-CASELAW-2569",
           "CIR-2569-25e599e9",
           "CIR-2569-1c38886d",
@@ -2132,6 +2157,7 @@
       },
       "มาตรา 66": {
         "active": [
+          "GUIDE-ADMINCOURT-2560-2569",
           "CIR-2567-766f92c4",
           "CIR-2563-f004042c",
           "CIR-2560-e2fab5a5",
@@ -2151,6 +2177,7 @@
       },
       "มาตรา 67": {
         "active": [
+          "GUIDE-ADMINCOURT-2560-2569",
           "CIR-2560-e6eb42de",
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
@@ -2391,6 +2418,7 @@
       "มาตรา 97": {
         "active": [
           "GUIDE-CONTRACT-INSPECTION-2569",
+          "GUIDE-ADMINCOURT-2560-2569",
           "CIR-2563-40846d6c",
           "CIR-2563-ce75a659",
           "CIR-2560-89d76459",
@@ -2421,6 +2449,7 @@
         "active": [
           "GUIDE-CONTRACT-INSPECTION-2569",
           "GUIDE-COMMITTEES-RULES-2569",
+          "GUIDE-ADMINCOURT-2560-2569",
           "CIR-2566-0e69abff",
           "ACT-2560-f764eeef",
           "REG-2560-04245445"
@@ -2439,6 +2468,7 @@
       "มาตรา 102": {
         "active": [
           "GUIDE-CONTRACT-INSPECTION-2569",
+          "GUIDE-ADMINCOURT-2560-2569",
           "CIR-2568-0231868b",
           "CIR-2563-551f4e01",
           "CIR-2563-2356b392",
@@ -2458,6 +2488,7 @@
           "GUIDE-PARCELS-MANAGE-2569",
           "GUIDE-CONTRACT-INSPECTION-2569",
           "REG-2569-2498d07c",
+          "GUIDE-ADMINCOURT-2560-2569",
           "CIR-2566-0e69abff",
           "CIR-2565-d7b9d557",
           "CIR-2563-40846d6c",
@@ -2522,6 +2553,7 @@
           "GUIDE-CONTRACT-INSPECTION-2569",
           "GUIDE-COMMITTEES-RULES-2569",
           "APL-2569-169d9031",
+          "GUIDE-ADMINCOURT-2560-2569",
           "CIR-2563-551f4e01",
           "MR-2560-e85d3ff9",
           "CIR-2560-cf3fbd19",
@@ -2536,6 +2568,7 @@
       },
       "มาตรา 110": {
         "active": [
+          "GUIDE-ADMINCOURT-2560-2569",
           "ACT-2560-f764eeef",
           "REG-2560-04245445",
           "CIR-2560-b2a13f83"
@@ -2544,6 +2577,7 @@
       },
       "มาตรา 111": {
         "active": [
+          "GUIDE-ADMINCOURT-2560-2569",
           "ACT-2560-f764eeef"
         ],
         "inactive": []
@@ -2574,6 +2608,7 @@
           "APL-2569-94be4984",
           "APL-2569-a205b0b8",
           "APL-2569-e1d7d82c",
+          "GUIDE-ADMINCOURT-2560-2569",
           "GUIDE-APPEAL-CASELAW-2569",
           "APL-2568-15dade69",
           "APL-2568-58c389bb",
@@ -2638,6 +2673,7 @@
       },
       "มาตรา 115": {
         "active": [
+          "GUIDE-ADMINCOURT-2560-2569",
           "GUIDE-APPEAL-CASELAW-2569",
           "MR-2568-a6241762",
           "APL-2565-2ae19a34",
@@ -2658,6 +2694,7 @@
           "APL-2569-94be4984",
           "APL-2569-a205b0b8",
           "APL-2569-e1d7d82c",
+          "GUIDE-ADMINCOURT-2560-2569",
           "GUIDE-APPEAL-CASELAW-2569",
           "APL-2568-15dade69",
           "APL-2568-58c389bb",
@@ -2716,6 +2753,7 @@
       },
       "มาตรา 117": {
         "active": [
+          "GUIDE-ADMINCOURT-2560-2569",
           "GUIDE-APPEAL-CASELAW-2569",
           "APL-2561-64df0313",
           "CIR-2560-e2fab5a5",
@@ -2745,6 +2783,7 @@
           "APL-2569-e8670a2d",
           "APL-2569-47a62fd1",
           "APL-2569-4b4670a1",
+          "GUIDE-ADMINCOURT-2560-2569",
           "GUIDE-APPEAL-CASELAW-2569",
           "APL-2568-58c389bb",
           "APL-2568-2e2a4417",
@@ -2815,6 +2854,7 @@
           "APL-2569-e8670a2d",
           "APL-2569-f51a638c",
           "APL-2569-fb9fdec1",
+          "GUIDE-ADMINCOURT-2560-2569",
           "GUIDE-APPEAL-CASELAW-2569",
           "APL-2568-15dade69",
           "APL-2568-58c389bb",
@@ -3014,6 +3054,7 @@
       },
       "ป.พ.พ. มาตรา 8": {
         "active": [
+          "GUIDE-ADMINCOURT-2560-2569",
           "CIR-2563-551f4e01",
           "CIR-2560-eec68adc",
           "LAW-2468-7eb8f050"
@@ -3029,6 +3070,7 @@
       },
       "ป.พ.พ. มาตรา 169": {
         "active": [
+          "GUIDE-ADMINCOURT-2560-2569",
           "LAW-2468-7eb8f050",
           "LAW-2468-3e087b6b"
         ],
@@ -3037,6 +3079,7 @@
       "ป.พ.พ. มาตรา 193/3": {
         "active": [
           "GUIDE-CONTRACT-INSPECTION-2569",
+          "GUIDE-ADMINCOURT-2560-2569",
           "LAW-2468-7eb8f050"
         ],
         "inactive": []
@@ -3062,9 +3105,23 @@
         ],
         "inactive": []
       },
+      "ป.พ.พ. มาตรา 204": {
+        "active": [
+          "GUIDE-ADMINCOURT-2560-2569",
+          "LAW-2468-a18fd9e9"
+        ],
+        "inactive": []
+      },
       "ป.พ.พ. มาตรา 223": {
         "active": [
           "LAW-2468-3e087b6b",
+          "LAW-2468-a18fd9e9"
+        ],
+        "inactive": []
+      },
+      "ป.พ.พ. มาตรา 224": {
+        "active": [
+          "GUIDE-ADMINCOURT-2560-2569",
           "LAW-2468-a18fd9e9"
         ],
         "inactive": []
@@ -3098,11 +3155,40 @@
         ],
         "inactive": []
       },
+      "ป.พ.พ. มาตรา 381": {
+        "active": [
+          "GUIDE-ADMINCOURT-2560-2569",
+          "LAW-2468-3e087b6b"
+        ],
+        "inactive": []
+      },
+      "ป.พ.พ. มาตรา 383": {
+        "active": [
+          "GUIDE-ADMINCOURT-2560-2569",
+          "LAW-2468-3e087b6b"
+        ],
+        "inactive": []
+      },
       "ป.พ.พ. มาตรา 391": {
         "active": [
           "GUIDE-CONTRACT-INSPECTION-2569",
+          "GUIDE-ADMINCOURT-2560-2569",
           "CIR-2560-ef3321d1",
           "LAW-2468-3e087b6b"
+        ],
+        "inactive": []
+      },
+      "ป.พ.พ. มาตรา 438": {
+        "active": [
+          "GUIDE-ADMINCOURT-2560-2569",
+          "LAW-2468-3e087b6b"
+        ],
+        "inactive": []
+      },
+      "ป.พ.พ. มาตรา 602": {
+        "active": [
+          "GUIDE-ADMINCOURT-2560-2569",
+          "LAW-2468-0bacc244"
         ],
         "inactive": []
       },
@@ -3155,6 +3241,27 @@
         ],
         "inactive": []
       },
+      "พ.ร.บ.วิ.ปกครอง มาตรา 40": {
+        "active": [
+          "GUIDE-ADMINCOURT-2560-2569",
+          "LAW-2539-9fe2014d"
+        ],
+        "inactive": []
+      },
+      "พ.ร.บ.วิ.ปกครอง มาตรา 44": {
+        "active": [
+          "GUIDE-ADMINCOURT-2560-2569",
+          "LAW-2539-9fe2014d"
+        ],
+        "inactive": []
+      },
+      "พ.ร.บ.วิ.ปกครอง มาตรา 64": {
+        "active": [
+          "GUIDE-ADMINCOURT-2560-2569",
+          "LAW-2539-9fe2014d"
+        ],
+        "inactive": []
+      },
       "พ.ร.บ.วิธีการงบประมาณ มาตรา 12": {
         "active": [
           "LAW-2561-c7cc2ea2",
@@ -3166,9 +3273,45 @@
           "CIR-2560-8b51e180"
         ]
       },
+      "พ.ร.บ.ศาลปกครอง มาตรา 3": {
+        "active": [
+          "GUIDE-ADMINCOURT-2560-2569",
+          "LAW-2542-4d8a60b2"
+        ],
+        "inactive": []
+      },
       "พ.ร.บ.ศาลปกครอง มาตรา 9": {
         "active": [
+          "GUIDE-ADMINCOURT-2560-2569",
           "GUIDE-APPEAL-CASELAW-2569",
+          "LAW-2542-4d8a60b2"
+        ],
+        "inactive": []
+      },
+      "พ.ร.บ.ศาลปกครอง มาตรา 42": {
+        "active": [
+          "GUIDE-ADMINCOURT-2560-2569",
+          "LAW-2542-4d8a60b2"
+        ],
+        "inactive": []
+      },
+      "พ.ร.บ.ศาลปกครอง มาตรา 49": {
+        "active": [
+          "GUIDE-ADMINCOURT-2560-2569",
+          "LAW-2542-4d8a60b2"
+        ],
+        "inactive": []
+      },
+      "พ.ร.บ.ศาลปกครอง มาตรา 51": {
+        "active": [
+          "GUIDE-ADMINCOURT-2560-2569",
+          "LAW-2542-4d8a60b2"
+        ],
+        "inactive": []
+      },
+      "พ.ร.บ.ศาลปกครอง มาตรา 72": {
+        "active": [
+          "GUIDE-ADMINCOURT-2560-2569",
           "LAW-2542-4d8a60b2"
         ],
         "inactive": []
@@ -3242,6 +3385,7 @@
           "APL-2569-94be4984",
           "APL-2569-a205b0b8",
           "APL-2569-e1d7d82c",
+          "GUIDE-ADMINCOURT-2560-2569",
           "GUIDE-APPEAL-CASELAW-2569",
           "CIR-2569-25e599e9",
           "CIR-2569-1c38886d",
@@ -4156,6 +4300,7 @@
       "APL-2569-94be4984",
       "APL-2569-a205b0b8",
       "APL-2569-e1d7d82c",
+      "GUIDE-ADMINCOURT-2560-2569",
       "GUIDE-APPEAL-CASELAW-2569",
       "CIR-2568-f10e0cdf",
       "CIR-2568-197859b7",
@@ -4559,6 +4704,7 @@
         "MR-2560-876c8a8a",
         "GUIDE-SUB-CONTRACT-2569",
         "REG-2569-2498d07c",
+        "GUIDE-ADMINCOURT-2560-2569",
         "LAW-2560-87090141"
       ],
       "ai_enriched": true,
@@ -4787,7 +4933,8 @@
         "REG-2569-2498d07c",
         "MR-2569-5fa2c834",
         "CIR-2569-25e31f92",
-        "ACT-2560-f764eeef"
+        "ACT-2560-f764eeef",
+        "GUIDE-ADMINCOURT-2560-2569"
       ],
       "ai_enriched": false,
       "ai_model": ""
@@ -4954,6 +5101,7 @@
         "LAW-2468-1b991d3c",
         "LAW-2468-a18fd9e9",
         "LAW-2468-e380bdb7",
+        "GUIDE-ADMINCOURT-2560-2569",
         "CIR-2568-64ee47be",
         "CIR-2566-74c14331",
         "LAW-2561-8b9236e0",
@@ -5206,6 +5354,7 @@
         "LAW-2468-a18fd9e9",
         "LAW-2468-e380bdb7",
         "LAW-2563-bb3e5823",
+        "GUIDE-ADMINCOURT-2560-2569",
         "LAW-2561-8b9236e0",
         "LAW-2560-23f8d0f6"
       ],
@@ -5512,6 +5661,7 @@
         "CIR-2569-25e31f92",
         "GUIDE-SUB-CONTRACT-2569",
         "CIR-2569-84d76123",
+        "GUIDE-ADMINCOURT-2560-2569",
         "CIR-2569-4930c9a1",
         "CIR-2569-37db7ba9"
       ],
@@ -7466,6 +7616,123 @@
       "ai_enriched": false,
       "ai_model": ""
     },
+    "GUIDE-ADMINCOURT-2560-2569": {
+      "id": "GUIDE-ADMINCOURT-2560-2569",
+      "uuid": "guide-admincourt-2560-2569",
+      "note_name": "แนวคำพิพากษาศาลปกครองสูงสุด_จัดซื้อจัดจ้าง_2560",
+      "title": "แนวคำพิพากษาศาลปกครองสูงสุด — คดีจัดซื้อจัดจ้างภายใต้ พ.ร.บ. 2560 และเกราะป้องกันกับดักระเบียบฯ 2535",
+      "vault_path": "02_บทวิเคราะห์และคู่มือ/แนวคำพิพากษาศาลปกครองสูงสุด_จัดซื้อจัดจ้าง_2560.md",
+      "category": "02_บทวิเคราะห์และคู่มือ",
+      "doc_type": "บทวิเคราะห์และคู่มือ",
+      "lang": "th",
+      "status": "active",
+      "doc_no": "",
+      "doc_date": "2026-12-27",
+      "effective_date": "",
+      "year_be": 2569,
+      "edition": null,
+      "pages": 1,
+      "source_url": "",
+      "summary_1line": "รวมคำพิพากษาและคำสั่งศาลปกครองสูงสุด (พ.ศ. 2561–2569) ที่วินิจฉัยบนฐาน พ.ร.บ. จัดซื้อจัดจ้างฯ พ.ศ. 2560 โดยตรง แยกชั้นชัดเจนจากคดีที่ใช้ระเบียบฯ 2535 เดิม พร้อมตารางกับดัก 9 จุดตาย 2535 vs 2560",
+      "key_points": [],
+      "practical_notes": [],
+      "amendment_details": [],
+      "cancelled_reason": "",
+      "override_applied": false,
+      "override_reason": "",
+      "stale_warnings": [],
+      "topics": [
+        "การอุทธรณ์และร้องเรียน",
+        "การบริหารสัญญาและตรวจรับ",
+        "การทิ้งงานและเพิกถอน",
+        "วิธีคัดเลือกและเชิญชวนทั่วไป",
+        "ข้อตกลงคุณธรรมและความโปร่งใส",
+        "คดีปกครองและเขตอำนาจศาล"
+      ],
+      "cites_sections": [
+        "มาตรา 8",
+        "มาตรา 9",
+        "มาตรา 55",
+        "มาตรา 56",
+        "มาตรา 66",
+        "มาตรา 67",
+        "มาตรา 97",
+        "มาตรา 100",
+        "มาตรา 102",
+        "มาตรา 103",
+        "มาตรา 109",
+        "มาตรา 110",
+        "มาตรา 111",
+        "มาตรา 114",
+        "มาตรา 115",
+        "มาตรา 116",
+        "มาตรา 117",
+        "มาตรา 118",
+        "มาตรา 119",
+        "พ.ร.บ.ศาลปกครอง มาตรา 3",
+        "พ.ร.บ.ศาลปกครอง มาตรา 9",
+        "พ.ร.บ.ศาลปกครอง มาตรา 42",
+        "พ.ร.บ.ศาลปกครอง มาตรา 49",
+        "พ.ร.บ.ศาลปกครอง มาตรา 51",
+        "พ.ร.บ.ศาลปกครอง มาตรา 72",
+        "พ.ร.บ.วิ.ปกครอง มาตรา 40",
+        "พ.ร.บ.วิ.ปกครอง มาตรา 44",
+        "พ.ร.บ.วิ.ปกครอง มาตรา 64",
+        "ป.พ.พ. มาตรา 8",
+        "ป.พ.พ. มาตรา 169",
+        "ป.พ.พ. มาตรา 193/3",
+        "ป.พ.พ. มาตรา 204",
+        "ป.พ.พ. มาตรา 224",
+        "ป.พ.พ. มาตรา 381",
+        "ป.พ.พ. มาตรา 383",
+        "ป.พ.พ. มาตรา 391",
+        "ป.พ.พ. มาตรา 438",
+        "ป.พ.พ. มาตรา 602"
+      ],
+      "cites_clauses": [
+        "ข้อ 20",
+        "ข้อ 45",
+        "ข้อ 46",
+        "ข้อ 47",
+        "ข้อ 53",
+        "ข้อ 55",
+        "ข้อ 175",
+        "ข้อ 176",
+        "ข้อ 181",
+        "ข้อ 182",
+        "ข้อ 183",
+        "ข้อ 187"
+      ],
+      "cites_circulars": [],
+      "amends": [],
+      "amended_by": [],
+      "supersedes": [],
+      "superseded_by": [],
+      "related": [
+        "ACT-2560-f764eeef",
+        "REG-2560-04245445",
+        "REG-2564-30b2077c",
+        "REG-2569-2498d07c",
+        "MR-2568-a6241762",
+        "MR-2569-5fa2c834",
+        "LAW-2542-4d8a60b2",
+        "LAW-2539-9fe2014d",
+        "LAW-2539-3ddbf706",
+        "LAW-2561-8b9236e0",
+        "LAW-2468-7eb8f050",
+        "LAW-2468-3e087b6b",
+        "LAW-2468-a18fd9e9",
+        "LAW-2468-0bacc244",
+        "GUIDE-CONTRACT-INSPECTION-2569",
+        "GUIDE-COMMITTEES-RULES-2569",
+        "GUIDE-SUB-CONTRACT-2569",
+        "CIR-2563-1be81304",
+        "LAW-2481-100884fd",
+        "LAW-2534-db88339d"
+      ],
+      "ai_enriched": false,
+      "ai_model": ""
+    },
     "GUIDE-APPEAL-CASELAW-2569": {
       "id": "GUIDE-APPEAL-CASELAW-2569",
       "uuid": "guide-appeal-caselaw-2569",
@@ -8144,6 +8411,7 @@
         "MR-2561-c7b6239c",
         "MR-2561-234b4d8e",
         "MR-2560-088e6f93",
+        "GUIDE-ADMINCOURT-2560-2569",
         "GUIDE-APPEAL-CASELAW-2569",
         "APL-2568-2da9969f",
         "APL-2567-c6da6dac",
@@ -16586,7 +16854,8 @@
       "superseded_by": [],
       "related": [
         "ACT-2560-f764eeef",
-        "GUIDE-COMMITTEES-RULES-2569"
+        "GUIDE-COMMITTEES-RULES-2569",
+        "GUIDE-ADMINCOURT-2560-2569"
       ],
       "ai_enriched": true,
       "ai_model": "antigravity-direct"
@@ -18249,6 +18518,7 @@
         "APL-2569-fb44a274",
         "APL-2569-91455c90",
         "APL-2569-a205b0b8",
+        "GUIDE-ADMINCOURT-2560-2569",
         "GUIDE-APPEAL-CASELAW-2569",
         "APL-2568-15dade69",
         "APL-2568-58c389bb",
@@ -20180,6 +20450,7 @@
         "LAW-2560-23f8d0f6",
         "LAW-2560-87090141",
         "APL-2569-169d9031",
+        "GUIDE-ADMINCOURT-2560-2569",
         "CIR-2568-f10e0cdf",
         "APL-2568-61ed482e",
         "CIR-2568-052de03f",
@@ -24870,6 +25141,7 @@
         "APL-2569-94be4984",
         "APL-2569-a205b0b8",
         "APL-2569-e1d7d82c",
+        "GUIDE-ADMINCOURT-2560-2569",
         "GUIDE-APPEAL-CASELAW-2569",
         "CIR-2569-25e599e9",
         "CIR-2569-1c38886d",
@@ -25426,6 +25698,7 @@
         "APL-2569-47a62fd1",
         "APL-2569-4b4670a1",
         "APL-2569-a205b0b8",
+        "GUIDE-ADMINCOURT-2560-2569",
         "GUIDE-APPEAL-CASELAW-2569",
         "CIR-2569-25e599e9",
         "CIR-2569-1c38886d",
@@ -28599,7 +28872,12 @@
         "การทิ้งงาน"
       ],
       "cites_sections": [
-        "พ.ร.บ.ศาลปกครอง มาตรา 9"
+        "พ.ร.บ.ศาลปกครอง มาตรา 3",
+        "พ.ร.บ.ศาลปกครอง มาตรา 9",
+        "พ.ร.บ.ศาลปกครอง มาตรา 42",
+        "พ.ร.บ.ศาลปกครอง มาตรา 49",
+        "พ.ร.บ.ศาลปกครอง มาตรา 51",
+        "พ.ร.บ.ศาลปกครอง มาตรา 72"
       ],
       "cites_clauses": [],
       "cites_circulars": [],
@@ -28610,6 +28888,7 @@
       "related": [
         "ACT-2560-f764eeef",
         "REG-2560-04245445",
+        "GUIDE-ADMINCOURT-2560-2569",
         "GUIDE-APPEAL-CASELAW-2569",
         "LAW-2561-8b9236e0"
       ],
@@ -28781,6 +29060,7 @@
         "LAW-2468-a18fd9e9",
         "LAW-2468-e380bdb7",
         "GUIDE-PARCELS-MANAGE-2569",
+        "GUIDE-ADMINCOURT-2560-2569",
         "LAW-2562-09aa22e9",
         "LAW-2561-76ae4736",
         "LAW-2561-8b9236e0",
@@ -28830,7 +29110,10 @@
       "cites_sections": [
         "พ.ร.บ.วิ.ปกครอง มาตรา 13",
         "พ.ร.บ.วิ.ปกครอง มาตรา 16",
-        "พ.ร.บ.วิ.ปกครอง มาตรา 37"
+        "พ.ร.บ.วิ.ปกครอง มาตรา 37",
+        "พ.ร.บ.วิ.ปกครอง มาตรา 40",
+        "พ.ร.บ.วิ.ปกครอง มาตรา 44",
+        "พ.ร.บ.วิ.ปกครอง มาตรา 64"
       ],
       "cites_clauses": [],
       "cites_circulars": [],
@@ -28843,6 +29126,7 @@
         "REG-2560-04245445",
         "LAW-2468-1b991d3c",
         "GUIDE-COMMITTEES-RULES-2569",
+        "GUIDE-ADMINCOURT-2560-2569",
         "GUIDE-APPEAL-CASELAW-2569",
         "LAW-2565-527e4373",
         "LAW-2561-8b9236e0"
@@ -29112,6 +29396,7 @@
         "LAW-2562-09aa22e9",
         "REG-2560-04245445",
         "GUIDE-PARCELS-MANAGE-2569",
+        "GUIDE-ADMINCOURT-2560-2569",
         "CIR-2568-f10e0cdf",
         "CIR-2560-feb8607b",
         "CIR-2560-d252d4bb",
@@ -29399,6 +29684,7 @@
         "LAW-2468-a18fd9e9",
         "LAW-2468-e380bdb7",
         "GUIDE-PARCELS-MANAGE-2569",
+        "GUIDE-ADMINCOURT-2560-2569",
         "CIR-2561-55f6c32f",
         "CIR-2560-feb8607b",
         "CIR-2560-d252d4bb",
@@ -29466,6 +29752,7 @@
         "GUIDE-PARCELS-MANAGE-2569",
         "GUIDE-CONTRACT-INSPECTION-2569",
         "GUIDE-COMMITTEES-RULES-2569",
+        "GUIDE-ADMINCOURT-2560-2569",
         "CIR-2568-64ee47be",
         "CIR-2563-551f4e01",
         "GUIDE-ASSIGN-CLAIM-2562",
@@ -29525,7 +29812,10 @@
         "ป.พ.พ. มาตรา 195",
         "ป.พ.พ. มาตรา 223",
         "ป.พ.พ. มาตรา 373",
-        "ป.พ.พ. มาตรา 391"
+        "ป.พ.พ. มาตรา 381",
+        "ป.พ.พ. มาตรา 383",
+        "ป.พ.พ. มาตรา 391",
+        "ป.พ.พ. มาตรา 438"
       ],
       "cites_clauses": [],
       "cites_circulars": [],
@@ -29539,6 +29829,7 @@
         "GUIDE-PARCELS-MANAGE-2569",
         "GUIDE-CONTRACT-INSPECTION-2569",
         "GUIDE-COMMITTEES-RULES-2569",
+        "GUIDE-ADMINCOURT-2560-2569",
         "CIR-2563-551f4e01",
         "GUIDE-ASSIGN-CLAIM-2562",
         "CIR-2562-c3959e51",
@@ -29596,7 +29887,9 @@
         "ป.พ.พ. มาตรา 15",
         "ป.พ.พ. มาตรา 193/27",
         "ป.พ.พ. มาตรา 195",
+        "ป.พ.พ. มาตรา 204",
         "ป.พ.พ. มาตรา 223",
+        "ป.พ.พ. มาตรา 224",
         "ป.พ.พ. มาตรา 308",
         "ป.พ.พ. มาตรา 331",
         "ป.พ.พ. มาตรา 333",
@@ -29614,6 +29907,7 @@
         "GUIDE-PARCELS-MANAGE-2569",
         "GUIDE-CONTRACT-INSPECTION-2569",
         "GUIDE-COMMITTEES-RULES-2569",
+        "GUIDE-ADMINCOURT-2560-2569",
         "CIR-2563-551f4e01",
         "GUIDE-ASSIGN-CLAIM-2562",
         "CIR-2562-c3959e51",
@@ -29744,6 +30038,7 @@
       ],
       "cites_sections": [
         "ป.พ.พ. มาตรา 1",
+        "ป.พ.พ. มาตรา 602",
         "ป.พ.พ. มาตรา 631"
       ],
       "cites_clauses": [],
@@ -29758,6 +30053,7 @@
         "GUIDE-PARCELS-MANAGE-2569",
         "GUIDE-CONTRACT-INSPECTION-2569",
         "GUIDE-COMMITTEES-RULES-2569",
+        "GUIDE-ADMINCOURT-2560-2569",
         "CIR-2563-551f4e01",
         "GUIDE-ASSIGN-CLAIM-2562",
         "CIR-2562-c3959e51",
