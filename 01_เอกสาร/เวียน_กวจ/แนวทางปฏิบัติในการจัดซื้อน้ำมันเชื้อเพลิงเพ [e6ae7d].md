@@ -1,5 +1,5 @@
 ---
-id: CIR-2560-e6ae7d23
+id: CIR-2561-e6ae7d23
 uuid: e6ae7d23-08e6-40f2-b902-0f0f521ab15a
 title: แนวทางปฏิบัติในการจัดซื้อน้ำมันเชื้อเพลิงเพื่อใช้ในการปฏิบัติงานตามภารกิจของหน่วยงานของรัฐ
 doc_type: หนังสือเวียน
@@ -9,7 +9,7 @@ status: active
 doc_no: ด่วนที่สุด ที่ กค (กวจ) 0405.2/ว179
 doc_date: '2018-04-09'
 effective_date: ''
-year_be: 2560
+year_be: 2561
 edition: null
 pages: 8
 source_url: https://www.gprocurement.go.th/wps/wcm/connect/e6ae7d23-08e6-40f2-b902-0f0f521ab15a/%E0%B8%81%E0%B8%84+%28%E0%B8%81%E0%B8%A7%E0%B8%88%29+0405.2-%E0%B8%A7179.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-e6ae7d23-08e6-40f2-b902-0f0f521ab15a-mbw-APv

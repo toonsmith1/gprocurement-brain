@@ -1,5 +1,5 @@
 ---
-id: CIR-2522-e4aed613
+id: CIR-2561-e4aed613
 uuid: e4aed613-d2dc-4cdd-b483-7ea488a60baf
 title: แนวทางปฏิบัติในการจัดซื้อวัตถุออกฤทธิ์ในประเภท 2 หรือยาเสพติดให้โทษในประเภท 2
 doc_type: หนังสือเวียน
@@ -9,7 +9,7 @@ status: active
 doc_no: ด่วนที่สุด ที่ กค (กวจ) 0405.2/ว242
 doc_date: '2018-05-22'
 effective_date: ''
-year_be: 2522
+year_be: 2561
 edition: null
 pages: 2
 source_url: https://www.gprocurement.go.th/wps/wcm/connect/e4aed613-d2dc-4cdd-b483-7ea488a60baf/%E0%B8%81%E0%B8%84+%28%E0%B8%81%E0%B8%A7%E0%B8%88%29+0405.2-%E0%B8%A7242.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-e4aed613-d2dc-4cdd-b483-7ea488a60baf-mefZCpJ

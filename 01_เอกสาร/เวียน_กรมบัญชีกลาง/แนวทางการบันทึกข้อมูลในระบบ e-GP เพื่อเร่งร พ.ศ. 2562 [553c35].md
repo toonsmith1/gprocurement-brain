@@ -1,5 +1,5 @@
 ---
-id: CIR-2562-553c354c
+id: CIR-2561-553c354c
 uuid: 553c354c-40d9-4555-b219-7a64a66167bc
 title: แนวทางการบันทึกข้อมูลในระบบ e-GP เพื่อเร่งรัดการจัดซื้อจัดจ้างตามพระราชบัญญัติงบประมาณรายจ่ายประจำปีงบประมาณ พ.ศ. 2562
 doc_type: หนังสือเวียน
@@ -9,7 +9,7 @@ status: active
 doc_no: ด่วนที่สุด ที่ กค 0405.2.4/ว460
 doc_date: '2018-10-09'
 effective_date: ''
-year_be: 2562
+year_be: 2561
 edition: null
 pages: 2
 source_url: https://www.gprocurement.go.th/wps/wcm/connect/553c354c-40d9-4555-b219-7a64a66167bc/%E0%B8%81%E0%B8%840405.4_%E0%B8%A7460_9-10-2561.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-553c354c-40d9-4555-b219-7a64a66167bc-mpyFpZR

@@ -1,5 +1,5 @@
 ---
-id: CIR-2560-43adea42
+id: CIR-2562-43adea42
 uuid: 43adea42-9a18-4058-87d2-9437cb057c55
 title: ซ้อมความเข้าใจการกำหนดเรื่อง ข้อตกลงคุณธรรมหรือนโยบายและแนวทางการป้องกันการทุจริตในการจัดซื้อจัดจ้าง และตัดคุณสมบัติของผู้ยื่นข้อเสนอตามที่คณะกรรมการ ป.ป.ช.กำหนด ออกจากแบบประกาศ และเอกสารเชิญชวน
 doc_type: หนังสือเวียน
@@ -9,7 +9,7 @@ status: active
 doc_no: ด่วนที่สุด ที่ กค (กวจ) 0405.2/ว54
 doc_date: '2019-02-01'
 effective_date: ''
-year_be: 2560
+year_be: 2562
 edition: null
 pages: 2
 source_url: https://www.gprocurement.go.th/wps/wcm/connect/43adea42-9a18-4058-87d2-9437cb057c55/%E0%B8%A754.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-43adea42-9a18-4058-87d2-9437cb057c55-myYEDMh

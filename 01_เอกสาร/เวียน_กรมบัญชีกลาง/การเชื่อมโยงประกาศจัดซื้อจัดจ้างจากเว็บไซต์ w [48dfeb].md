@@ -1,5 +1,5 @@
 ---
-id: CIR-2560-48dfebf7
+id: CIR-2561-48dfebf7
 uuid: 48dfebf7-71b7-4ec4-bcf3-47b8c6e8f7d5
 title: การเชื่อมโยงประกาศจัดซื้อจัดจ้างจากเว็บไซต์ www.gprocurement.go.th ไปยังเว็บไซต์ของหน่วยงานของรัฐ
 doc_type: หนังสือเวียน
@@ -9,7 +9,7 @@ status: active
 doc_no: กค 0433/ว 37
 doc_date: '2018-01-22'
 effective_date: ''
-year_be: 2560
+year_be: 2561
 edition: null
 pages: 10
 source_url: https://www.gprocurement.go.th/wps/wcm/connect/48dfebf7-71b7-4ec4-bcf3-47b8c6e8f7d5/%E0%B8%A737.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-48dfebf7-71b7-4ec4-bcf3-47b8c6e8f7d5-m50Y3lq
@@ -28,7 +28,6 @@ supersedes: []
 superseded_by: []
 related:
 - '[[พระราชบัญญัติการจัดซื้อจัดจ้างและการบริ พ.ศ. 2560 [f764ee]]]'
-- '[[แนวทางปฏิบัติในการเชื่อมโยงข้อมูลจัดซื้อจัด [a4511d]]]'
 tags:
 - status/active
 - type/หนังสือเวียน
@@ -49,7 +48,7 @@ ai_model: ''
 - **หัวข้อ (Topics):** [[ระบบ_e-GP_และวิธีการทางอิเล็กทรอนิกส์]]
 - **อาศัยอำนาจ / อ้างถึงมาตรา:** [[มาตรา_62|มาตรา 62]], [[มาตรา_66|มาตรา 66]]
 - **อ้างถึงข้อระเบียบ:** ข้อ 3
-- **เอกสารที่เกี่ยวข้อง / ฉบับแปล (Related):** [[พระราชบัญญัติการจัดซื้อจัดจ้างและการบริ พ.ศ. 2560 [f764ee]]], [[แนวทางปฏิบัติในการเชื่อมโยงข้อมูลจัดซื้อจัด [a4511d]]]
+- **เอกสารที่เกี่ยวข้อง / ฉบับแปล (Related):** [[พระราชบัญญัติการจัดซื้อจัดจ้างและการบริ พ.ศ. 2560 [f764ee]]]
 - **ลิงก์ PDF ต้นฉบับ:** [เปิดไฟล์จาก gprocurement.go.th](https://www.gprocurement.go.th/wps/wcm/connect/48dfebf7-71b7-4ec4-bcf3-47b8c6e8f7d5/%E0%B8%A737.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-48dfebf7-71b7-4ec4-bcf3-47b8c6e8f7d5-m50Y3lq)
 
 <!-- AUTO_SYNAPSE_END -->
